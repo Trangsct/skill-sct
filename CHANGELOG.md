@@ -1,3 +1,11 @@
+## 29/11/2026 (lần 5) — hc-sct-vn 1.15.0, pccc-sct-vn 1.7.0, dat-dai-sct-vn 1.4.0, kccn-sct-vn 1.72.3, xd-sct-vn 1.10.4 — Văn bản gốc từ hồ sơ kho chứa hóa chất Bát Xát
+
+- **hc-sct-vn 1.15.0**: lưu bản gốc QCVN 05A:2020/BCT (bản 2020); reference 05 thêm mục kho tồn trữ dùng công-ten-nơ, kho dạng bãi (đối chiếu Sửa đổi 1:2024, NĐ 26/2026, QCVN 06:2022/BXD).
+- **pccc-sct-vn 1.7.0**: lưu bản gốc QCVN 06:2022/BXD; reference 09 ghi phạm vi áp dụng với nhà kho, cơ sở lưu trữ công-ten-nơ.
+- **dat-dai-sct-vn 1.4.0**: lưu bản gốc NQ 08/2026/NQ-HĐND, NQ 36/2026/NQ-HĐND (sửa Bảng giá đất), QĐ 56/2025/QĐ-UBND; reference 12 ghi quy tắc vị trí, chiều sâu, tuyến đường còn lại.
+- **kccn-sct-vn 1.72.3**: lưu bản gốc QĐ 409/QĐ-BXD ngày 11/4/2025; reference 20 ghi hệ số vùng 1 và suất vốn kho chuyên dụng.
+- **xd-sct-vn 1.10.4**: lưu bản gốc TCVN 4604:2012.
+
 ## 29/11/2026 (lần 4) — bvmt-sct-vn 1.13.0, vbhc-vn 2.44.2, dacn-sct-vn 1.16.5 — Văn bản gốc từ hồ sơ bổ sung ngành nghề KCN Trấn Yên
 
 - **bvmt-sct-vn 1.13.0**: lưu bản gốc NĐ 05/2025/NĐ-CP ngày 06/01/2025 (sửa NĐ 08/2022; .txt OCR). Ref 03: GATE 0b bổ sung NQ 66.19 mục III khoản 3 phần A Phụ lục IX (KCN đang hoạt động tự quyết định bổ sung ngành nghề, tích hợp báo cáo BVMT định kỳ) và phần B mục II (phân quyền cấp GPMT cho Chủ tịch UBND tỉnh từ 01/7/2026); mục 4.2 ghi rõ khung Luật gốc tạm thời bị NQ 66.19 thay thế.

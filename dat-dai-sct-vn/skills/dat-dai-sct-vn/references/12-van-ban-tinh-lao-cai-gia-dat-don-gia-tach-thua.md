@@ -132,3 +132,17 @@ Chủ tịch UBND xã, phường quyết định thưởng; kinh phí từ kinh 
 - Giao đất, cho thuê đất, chuyển mục đích sử dụng đất: trình tự của tỉnh ở reference `13`; Đ4 NQ 254/2025/QH15; Đ44a NĐ 102/2024 (bổ sung tại NĐ 49/2026). Các Điều 44, 45, 48, 49 NĐ 102/2024 đã hết hiệu lực từ 01/7/2025 (điểm c k4 Đ21 NĐ 151/2025); Phần III Phụ lục I NĐ 151/2025 hết hiệu lực từ 31/01/2026 trừ khoản 6 Mục I; trình tự do UBND cấp tỉnh quy định theo Đ15 NĐ 49/2026.
 
 Khi có việc cụ thể về tiền thuê đất KCN, CCN hoặc thủ tục cho thuê đất, mở bản gốc đọc trực tiếp rồi bổ sung reference.
+
+## Bổ sung 29/11/2026 — sửa đổi Bảng giá đất và cách áp giá cho đất phi nông nghiệp
+
+Bản gốc Bạn gửi 29/11/2026 (thư mục `van-ban-goc/tinh/`):
+- `2026.06.29-08.2026.NQ.HDND-...` — **Nghị quyết số 08/2026/NQ-HĐND ngày 29/6/2026** sửa đổi, bổ sung các Phụ lục của Nghị quyết số 19/2025/NQ-HĐND.
+- `2026.10.15-36.2026.NQ.HDND-...` — **Nghị quyết số 36/2026/NQ-HĐND ngày 15/10/2026** sửa đổi, bổ sung các Phụ lục của Nghị quyết 19/2025 và Phụ lục II Nghị quyết 08/2026.
+- `2025.06.27-56.2025.QD.UBND-...` — **Quyết định số 56/2025/QĐ-UBND ngày 27/6/2025** ban hành định mức kinh tế - kỹ thuật xây dựng, điều chỉnh bảng giá đất và định giá đất cụ thể sử dụng ngân sách nhà nước.
+
+Quy tắc áp giá của Nghị quyết 19/2025/NQ-HĐND cần nhớ khi ước tiền thuê đất cho dự án:
+- Điều 5: vị trí 1 là thửa có cạnh tiếp giáp chỉ giới hành lang đường có tên trong Bảng giá; vị trí 2 là thửa trong ngõ rộng từ 3 m, cách đường không quá 50 m; còn lại là vị trí 3. Đường không có tên gọi chung là "các tuyến đường khác còn lại".
+- Điều 9: vị trí 2 bằng 40%, vị trí 3 bằng 20% giá vị trí 1. Thửa giáp đường có tên mà sâu hơn 20 m: 20 m đầu 100%; trên 20 đến 40 m 50%; trên 40 đến 60 m 30%; trên 60 m 20%. Giá theo vị trí hoặc theo chiều sâu không thấp hơn giá tuyến đường khác còn lại mà thửa tiếp giáp hoặc của thôn, xã đó (khoản 5).
+- Điều 6 khoản 4: việc tính theo chiều sâu chỉ áp dụng cho thửa giáp đường có tên (và trường hợp khoản 3, 5 Điều 5), không áp dụng cho tuyến "còn lại". Khoản 7: giá đất sử dụng có thời hạn tính tương ứng 70 năm.
+- Điều 10: giá đất thương mại dịch vụ, cơ sở sản xuất phi nông nghiệp ở Phụ lục II, III; giá đất khu, cụm công nghiệp ở Phụ lục IV áp dụng cho mọi vị trí trong khu, cụm.
+- Ví dụ xã Bát Xát (Phụ lục III): đường Quang Kim - Cốc San, đoạn từ ngã ba cầu treo Làng San đến hết địa phận xã Quang Kim: 600 - 360 - 300 nghìn đồng/m² (đất ở - thương mại dịch vụ - sản xuất phi nông nghiệp); dòng 81.4 do Nghị quyết 08/2026 bổ sung "các tuyến đường khác còn lại xã Quang Kim cũ": 200 - 120 - 100. Phụ lục I: đất rừng sản xuất nhóm các xã 15.000 đồng/m² (vị trí 1), 13.500 đồng/m² (vị trí 2).

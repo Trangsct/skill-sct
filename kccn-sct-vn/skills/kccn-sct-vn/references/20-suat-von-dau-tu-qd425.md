@@ -99,3 +99,9 @@ Suất vốn đầu tư hạ tầng kỹ thuật KCN, CCN, khu đô thị **chư
 5. **Quên kiểm tra UBND tỉnh đã công bố suất vốn riêng chưa** (mục V) — áp Bảng 51 khi tỉnh đã có bảng riêng là sai căn cứ.
 6. **Dùng suất vốn như định mức cứng để bác hồ sơ** — sai bản chất "cơ sở tham khảo".
 7. **Cộng chi phí xây dựng + thiết bị rồi coi là suất vốn** — thiếu phần chi phí khác.
+
+## Bổ sung 29/11/2026 — hệ số điều chỉnh vùng (QĐ 409/QĐ-BXD) và suất vốn kho chuyên dụng
+
+- QĐ 425/QĐ-BXD (mục 3.1.4, 3.1.5 phần thuyết minh) dẫn hệ số điều chỉnh vùng sang **Phần 4 Quyết định số 409/QĐ-BXD ngày 11/4/2025** (công bố suất vốn năm 2024). Bản gốc: `van-ban-goc/2025.04.11-409.QD.BXD-Suat-von-dau-tu-xay-dung-nam-2024.docx` + `.txt` (bản PDF quét 28 MB không đưa vào kho).
+- QĐ 409: Lào Cai, Yên Bái thuộc **Vùng 1**. Bảng 100 là hệ số cho suất vốn đầu tư, Bảng 101 cho suất chi phí xây dựng và giá bộ phận kết cấu. Bảng 101, Vùng 1: nhà xưởng và kho chuyên dụng 0,912; trụ sở, văn phòng làm việc 0,925; hạ tầng kỹ thuật khu công nghiệp, khu đô thị, cụm công nghiệp 0,902; đường bê tông xi măng 0,918; trạm biến áp 1,005.
+- QĐ 425 Bảng 46 (kho chuyên dụng loại nhỏ, sức chứa dưới 500 tấn; đơn vị 1.000 đồng/m², đã gồm thuế giá trị gia tăng 10%): mã 12610.25 kho hóa chất xây gạch, mái bằng — suất vốn 3.208, chi phí xây dựng 3.036; mã 12610.26 kho hóa chất xây gạch, mái ngói — 1.861 và 1.763. Bảng 25 mã 11250.01 trụ sở, văn phòng đến 5 tầng không hầm: 10.132; 7.839; 1.287.

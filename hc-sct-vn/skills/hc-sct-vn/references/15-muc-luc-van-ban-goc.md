@@ -106,3 +106,6 @@
 - **PDF** (`CV-813...`, `Huong-dan-lien-nganh-24-N2O...`): chạy GATE trích metadata (số/ngày/người ký) trước khi trích dẫn, không lấy từ hiển thị context.
 - **Số liệu hiện trạng trong ví dụ thực tế** (số cơ sở, khối lượng, tiến độ) là của kỳ cũ → **không dùng lại**; hỏi Bạn số hiện tại.
 - Bản dịch text các văn bản gốc phục vụ tra cứu nhanh; khi trích dẫn chính thức đối chiếu bản PDF/công báo gốc.
+
+## Bổ sung 29/11/2026
+- `04-qcvn-tcvn/2020.12.21-QCVN.05A.2020.BCT-An-toan-hoa-chat-nguy-hiem-kem-TT-48-2020-TT-BCT.docx` + `.txt` — toàn văn **QCVN 05A:2020/BCT** bản gốc năm 2020 (trước đây kho chỉ có Sửa đổi 1:2024). Đọc kèm `QCVN-05A-2020-BCT-SD1-2024` cho các điểm đã sửa. Ghi chú áp dụng cho kho dùng công-ten-nơ: reference 05.

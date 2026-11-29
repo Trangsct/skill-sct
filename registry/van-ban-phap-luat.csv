@@ -46,7 +46,7 @@ VBHN 63/VBHN-BNNMT,VBHN,1,2,qlks-sct-vn,,,,,,,
 VBHN 63/VBHN-VPQH,VBHN,1,3,xp-sct-vn,,,,,,,
 VBHN 64/VBHN-BNNMT,VBHN,1,1,qlks-sct-vn,,,,,,,
 VBHN 78/VBHN-VPQH,VBHN,3,9,hl-vlncn-sct-vn;kho-vlncn-sct-vn;sd-vlncn-sct-vn,hl-vlncn-sct-vn;kho-vlncn-sct-vn;sd-vlncn-sct-vn;xp-hc-vlncn-sct-vn;xp-sct-vn,,,,,,
-NĐ 101/2026,NĐ,1,1,kccn-sct-vn,,31/3/2026,,,,,chưa đối chiếu bản gốc; danh mục công nghệ hạn chế chuyển giao; dẫn tại 4176/SKHCN-QLCN
+NĐ 101/2026,NĐ,1,1,kccn-sct-vn,vbhc-vn,31/3/2026,,,,,chưa đối chiếu bản gốc; danh mục công nghệ hạn chế chuyển giao; dẫn tại 4176/SKHCN-QLCN
 NĐ 112/2026,NĐ,1,11,bvmt-sct-vn,bvmt-sct-vn,,,,,,
 NĐ 121/2026,NĐ,1,2,attp-sct-vn,,3/4/2026,,,,,"chưa đối chiếu bản gốc; thành lập, tổ chức lại, giải thể tổ chức hành chính; dẫn tại 394/KH-SYT"
 NĐ 133/2026,NĐ,2,16,atvsld-sct-vn;xp-sct-vn,xp-sct-vn,06/04/2026,25/5/2026,,,,Xử phạt điện lực — QLNL; hiệu lực máy trích từ ND-133-2026-NDCP-xu-phat-dien-luc.txt
@@ -160,7 +160,7 @@ NĐ 367/2025,NĐ,1,1,kccn-sct-vn,,,,,,,
 NĐ 370/2025,NĐ,2,6,qlks-sct-vn;sct-laocai-org-vn,,,,,,,
 NĐ 371/2025,NĐ,1,1,attp-sct-vn,,,,,,,
 NĐ 40/2025,NĐ,3,5,qlks-sct-vn;sct-laocai-org-vn;tkm-sct-vn,,,,,,,
-NĐ 5/2025,NĐ,2,17,bvmt-sct-vn;kccn-sct-vn,,,,,,,
+NĐ 5/2025,NĐ,2,18,bvmt-sct-vn;kccn-sct-vn,,,,,,,
 NĐ 56/2025,NĐ,1,1,quy-hoach-ct-vn,xp-hc-vlncn-sct-vn;xp-sct-vn,,,,,,
 NĐ 57/2025,NĐ,1,1,quy-hoach-ct-vn,,,,,,,
 NĐ 58/2025,NĐ,1,1,quy-hoach-ct-vn,,,,,,,
@@ -336,7 +336,7 @@ TT 65/2026,TT,2,9,hl-vlncn-sct-vn;ho-so-sct-vn,,,,,,,
 TT 66/2026,TT,1,5,dacn-sct-vn,attp-sct-vn;dat-dai-sct-vn;hnh-sct-vn;qlks-sct-vn;xd-sct-vn,06/10/2026,23/11/2026,,,,"TT-BCT kế hoạch, tổ chức thực hiện, quản lý kinh phí khuyến công quốc gia; thay TT 46/2012/TT-BCT (theo một nguồn); rà mạng 17/11/2026, nguồn chinhphu.vn, congthuong.vn, chưa đối chiếu bản gốc"
 TT 69/2026,TT,1,12,kccn-sct-vn,kccn-sct-vn,30/10/2026,18/12/2026,,,,Sửa đổi TT 14/2024/TT-BCT về CCN; bãi bỏ Điều 29 TT 38/2025/TT-BCT; bản gốc kccn-sct-vn/van-ban-goc (đối chiếu 05/11/2026)
 TT 70/2026,TT,1,2,quy-hoach-ct-vn,,,,,,,
-TT 9/2026,TT,4,32,attp-sct-vn;bvmt-sct-vn;hl-vlncn-sct-vn;sd-vlncn-sct-vn,bvmt-sct-vn;kccn-sct-vn;pccc-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,
+TT 9/2026,TT,4,33,attp-sct-vn;bvmt-sct-vn;hl-vlncn-sct-vn;sd-vlncn-sct-vn,bvmt-sct-vn;kccn-sct-vn;pccc-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,
 TT 1/2025,TT,1,1,bvmt-sct-vn,,,,,,,
 TT 10/2025,TT,2,3,qlks-sct-vn;tkm-sct-vn,hl-vlncn-sct-vn;kho-vlncn-sct-vn;sd-vlncn-sct-vn;tkm-sct-vn,,,,,,
 TT 102/2025,TT,1,1,qlks-sct-vn,,,,,,,
@@ -533,6 +533,7 @@ QĐ 2718/QĐ-UBND,QĐ,2,5,qlks-sct-vn;sct-laocai-org-vn,,,,,,,
 QĐ 2656/QĐ-UBND,QĐ,1,1,kccn-sct-vn,,,,,,,
 QĐ 2655/QĐ-UBND,QĐ,1,3,kccn-sct-vn,,,,,,,
 QĐ 2634/QĐ-TTG,QĐ,1,1,kccn-sct-vn,,,,,,,
+QĐ 2623/QĐ-BNNMT,QĐ,1,1,bvmt-sct-vn,,,,,,,
 QĐ 2614/QĐ-UBND,QĐ,1,1,kccn-sct-vn,,,,,,,
 QĐ 2609/QĐ-UBND,QĐ,1,1,sct-laocai-org-vn,,,,,,,
 QĐ 2598/QĐ-UBND,QĐ,1,1,dacn-sct-vn,,,,,,,
@@ -582,7 +583,7 @@ QĐ 2076/QĐ-UBND,QĐ,1,1,kccn-sct-vn,,,,,,,
 QĐ 2071/QĐ-UBND,QĐ,1,4,kccn-sct-vn,,15/06/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16478566&t=0&hxl=; chưa kiểm ngày hiệu lực; V/v phê duyệt điều chỉnh chủ trương đầu tư dự án Đường kết nối từ nút giao IC18 đến Cụm cô
 QĐ 2054/QĐ-BCT,QĐ,1,1,hc-sct-vn,,,,,,,
 QĐ 2031/QĐ-UBND,QĐ,1,4,kccn-sct-vn,,10/06/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16432182&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định của UBND tỉnh về việc Phân công trách nhiệm giữa cơ quan quản lý khu chức năng 
-QĐ 2030/QĐ-UBND,QĐ,1,1,kccn-sct-vn,hc-sct-vn;kccn-sct-vn;quy-hoach-ct-vn,10/06/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16427324&t=0&hxl=; chưa kiểm ngày hiệu lực; QĐ thành lập Ban Chỉ đạo phát triển các Khu công nghiệp Phú Xuân, Phú Xuân 1, Thống Nhất v"
+QĐ 2030/QĐ-UBND,QĐ,1,1,kccn-sct-vn,dacn-sct-vn;hc-sct-vn;kccn-sct-vn;quy-hoach-ct-vn,10/06/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16427324&t=0&hxl=; chưa kiểm ngày hiệu lực; QĐ thành lập Ban Chỉ đạo phát triển các Khu công nghiệp Phú Xuân, Phú Xuân 1, Thống Nhất v"
 QĐ 2029/QĐ-UBND,QĐ,1,6,kccn-sct-vn,kccn-sct-vn,10/06/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16427377&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định thành lập Ban Chỉ đạo phát triển các Khu công nghiệp Võ Lao, Bản Qua, tỉnh Lào "
 QĐ 1/2026/QĐ-UBND,QĐ,1,2,sct-laocai-org-vn,kccn-sct-vn,01/01/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=10807671&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy định một số nội dung về quản lý tổ chức và cán bộ, công chức, viên"
 QĐ 11/2026/QĐ-UBND,QĐ,7,33,dacn-sct-vn;kccn-sct-vn;kho-vlncn-sct-vn;pccc-sct-vn;tkm-sct-vn;xd-sct-vn;xp-sct-vn,bvmt-sct-vn;qlks-sct-vn;xd-sct-vn,29/01/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11280721&t=0&hxl=; chưa kiểm ngày hiệu lực; Ban hành Quy định một số nội dung về quản lý đầu tư và xây dựng trên địa bàn tỉnh Lào Cai
@@ -667,7 +668,7 @@ QĐ 1781/QĐ-BCT,QĐ,1,1,hnh-sct-vn,,,,,,,
 QĐ 1775/QĐ-TTG,QĐ,1,2,bvmt-sct-vn,bvmt-sct-vn,,,,,,
 QĐ 1758/QĐ-UBND,QĐ,1,2,kccn-sct-vn,,,,,,,
 QĐ 1751/QĐ-UBND,QĐ,1,1,kccn-sct-vn,,,,,,,
-QĐ 1710/QĐ-UBND,QĐ,1,1,dacn-sct-vn,,16/05/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=15658908&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành danh mục nhu cầu công nghệ tỉnh Lào Cai giai đoạn 2026-2030
+QĐ 1710/QĐ-UBND,QĐ,1,1,dacn-sct-vn,dacn-sct-vn,16/05/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=15658908&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành danh mục nhu cầu công nghệ tỉnh Lào Cai giai đoạn 2026-2030
 QĐ 1696/QĐ-UBND,QĐ,2,23,hnh-sct-vn;ho-so-sct-vn,hnh-sct-vn,,,,,,
 QĐ 1693/QĐ-UBND,QĐ,1,1,kccn-sct-vn,,,,,,,
 QĐ 1689/QĐ-UBND,QĐ,1,6,kccn-sct-vn,,,,,,,
@@ -906,7 +907,7 @@ NQ 66.11/2026/NQ-CP,NQ,1,2,dat-dai-sct-vn,dat-dai-sct-vn,06/01/2026,06/01/2026 �
 NQ 66.13/2026/NQ-CP,NQ,1,2,attp-sct-vn,attp-sct-vn,,,,,,
 NQ 66.16/2026/NQ-CP,NQ,1,6,attp-sct-vn,,,,,,,
 NQ 66.18/2026/NQ-CP,NQ,6,23,attp-sct-vn;hnh-sct-vn;kccn-sct-vn;kho-vlncn-sct-vn;pccc-sct-vn;xd-sct-vn,xd-sct-vn,,,,,,
-NQ 66.19/2026/NQ-CP,NQ,3,18,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn,qlks-sct-vn,,,,,,
+NQ 66.19/2026/NQ-CP,NQ,3,19,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn,qlks-sct-vn,,,,,,
 NQ 66.25/2026/NQ-CP,NQ,8,51,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn;quy-hoach-ct-vn;sct-laocai-org-vn;tkm-sct-vn;vbhc-vn;xp-sct-vn,qlks-sct-vn,04/9/2026,15/9/2026 → 28/02/2027,,,,"Chuyển chức năng QLNN địa chất, khoáng sản (Bộ NN&MT, Bộ XD; Sở NN&MT, Sở XD) và KCN (Bộ Tài chính) về Công Thương; cơ chế NQ 206/2025/QH15; bản gốc qlks-sct-vn/van-ban-goc; ref 23"
 NQ 9/2026/NQ-CP,NQ,1,3,attp-sct-vn,bvmt-sct-vn;kccn-sct-vn;pccc-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,
 NQ 9/2026/NQ-HĐND,NQ,1,2,quy-hoach-ct-vn,bvmt-sct-vn;kccn-sct-vn;pccc-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,

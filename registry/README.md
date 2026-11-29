@@ -1,6 +1,6 @@
 # Sổ đăng ký văn bản pháp luật dùng chung (tự sinh — không sửa tay file này)
 
-- Tổng số văn bản được trích dẫn trong 20 plugin: **976** (Luật 40, NĐ 258, TT 134, QĐ 456, NQ 44, khác 44).
+- Tổng số văn bản được trích dẫn trong 20 plugin: **977** (Luật 40, NĐ 258, TT 134, QĐ 457, NQ 44, khác 44).
 - Có trạng thái do người duy trì ghi (`trang-thai.csv`): **215**.
 - Dựng lại: `python3 scripts/build_registry.py`; kiểm dẫn chiếu văn bản đã bị thay thế: `--check`.
 

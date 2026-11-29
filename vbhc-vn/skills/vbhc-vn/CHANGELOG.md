@@ -1,5 +1,10 @@
 # CHANGELOG vbhc-vn
 
+## 2.44.2 — 29/11/2026 — Văn bản gốc NĐ 101/2026/NĐ-CP
+
+- Lưu bản gốc Nghị định số 101/2026/NĐ-CP ngày 31/3/2026 quy định chi tiết, hướng dẫn thi hành Luật Chuyển giao công nghệ (PDF + bản trích chữ OCR): `van-ban-goc/2026.03.31-101.2026.ND.CP-Huong-dan-Luat-Chuyen-giao-cong-nghe.pdf`. Văn bản ngoài lĩnh vực công thương, được Sở Khoa học và Công nghệ dẫn (Phụ lục II công nghệ hạn chế chuyển giao) khi góp ý ngành nghề thu hút vào khu công nghiệp.
+- `plugin.json` → 2.44.2.
+
 ## 2.41.0 — 17/11/2026 — Đánh số trang file từ 2 trang trở lên
 
 - Script mới `scripts/them_so_trang.py`: đánh số trang cho file Word từ 2 trang trở lên theo Nghị định 30/2020/NĐ-CP (cỡ 13, canh giữa lề trên, ẩn trang 1); `--check` để chỉ kiểm.

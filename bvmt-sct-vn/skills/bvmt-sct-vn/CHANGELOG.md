@@ -1,5 +1,11 @@
 # CHANGELOG bvmt-sct-vn
 
+## 1.13.0 — 29/11/2026 — NĐ 05/2025/NĐ-CP, NQ 66.19 bổ sung ngành nghề KCN và phân quyền GPMT
+
+- Lưu bản gốc Nghị định số 05/2025/NĐ-CP ngày 06/01/2025 (PDF + bản trích chữ OCR): `van-ban-goc/2025.01.06-05.2025.ND.CP-Sua-doi-ND-08-2022-bao-ve-moi-truong.pdf`. Đối chiếu: khoản 9 Điều 1 NĐ 05/2025 sửa khoản 2, 3 và bổ sung các khoản 4 đến 11 Điều 27 NĐ 08/2022 (khoản 7: tự đánh giá khi có thay đổi theo điểm b, c khoản 4 Điều 37 Luật).
+- Ref 03 GATE 0b: bổ sung NQ 66.19 mục III khoản 3 phần A Phụ lục IX (khu SXKD dịch vụ tập trung, CCN đang hoạt động tự quyết định bổ sung ngành nghề, tích hợp báo cáo công tác BVMT định kỳ) và phần B mục II (phân quyền cấp GPMT cho Chủ tịch UBND cấp tỉnh từ 01/7/2026). Mục 4.2: ghi rõ khung Điều 41 Luật đang bị NQ 66.19 thay thế đến hết 28/02/2027.
+- `plugin.json` → 1.13.0.
+
 ## 1.9.0 — 17/11/2026 — Thông tư 09/2026/TT-BNNMT, sổ lỗi tự ghi
 
 - Lưu bản gốc Thông tư số 09/2026/TT-BNNMT ngày 29/01/2026 (Word + PDF + bản trích chữ): `van-ban-goc/2026.01.29-09.2026.TT.BNNMT-Sua-doi-TT-02-2022-bao-ve-moi-truong.docx`; ghi vào INDEX.

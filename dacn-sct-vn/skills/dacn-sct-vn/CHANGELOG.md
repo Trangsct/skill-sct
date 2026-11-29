@@ -1,5 +1,9 @@
 # CHANGELOG — dacn-sct-vn
 
+## [1.16.5] - 29/11/2026 — Văn bản gốc QĐ 1710/QĐ-UBND
+- Lưu bản gốc Quyết định số 1710/QĐ-UBND ngày 16/5/2026 của UBND tỉnh Lào Cai ban hành danh mục nhu cầu công nghệ tỉnh Lào Cai giai đoạn 2026-2030 (PDF + bản trích chữ): `van-ban-goc/2026.05.16-1710.QD.UBND-Danh-muc-nhu-cau-cong-nghe-tinh-Lao-Cai-2026-2030.pdf`; dùng khi xét ưu tiên thu hút dự án công nghiệp.
+- `plugin.json` → 1.16.5.
+
 ## [1.13.0] - 03/11/2026 — Tính GTSX, tăng trưởng (ref 17): số liệu Sở Tài chính rà soát SXKD quý IV/2026, dữ liệu nền 2025
 - Dữ liệu 940 đơn vị, 595 công trình, 46 trọng điểm (chốt 26/10/2026) + 23 bảng nền Yên Bái cũ, Lào Cai cũ 2025 (đã ẩn danh); scripts `tinh_tang_truong.py`, `nap_sxkd_stc.py`, `xuat_bang_an_danh.py`; độ phủ ≈ 1/3 GTSXCN, vắng 20/37 DN CV 10349. Chi tiết: `CHANGELOG-v2026.11.03.md`.
 

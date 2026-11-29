@@ -1,6 +1,6 @@
 # Sổ đăng ký văn bản pháp luật dùng chung (tự sinh — không sửa tay file này)
 
-- Tổng số văn bản được trích dẫn trong 20 plugin: **977** (Luật 40, NĐ 258, TT 134, QĐ 457, NQ 44, khác 44).
+- Tổng số văn bản được trích dẫn trong 20 plugin: **982** (Luật 40, NĐ 258, TT 135, QĐ 458, NQ 46, khác 45).
 - Có trạng thái do người duy trì ghi (`trang-thai.csv`): **215**.
 - Dựng lại: `python3 scripts/build_registry.py`; kiểm dẫn chiếu văn bản đã bị thay thế: `--check`.
 
@@ -98,7 +98,7 @@
 - TT 11/2026 (3 plugin: attp-sct-vn, bvmt-sct-vn, qlks-sct-vn)
 - TT 34/2026 (5 plugin: attp-sct-vn, kccn-sct-vn, kho-vlncn-sct-vn, tkm-sct-vn, xd-sct-vn)
 - TT 39/2026 (3 plugin: attp-sct-vn, kho-vlncn-sct-vn, xd-sct-vn)
-- TT 55/2026 (3 plugin: dacn-sct-vn, kccn-sct-vn, quy-hoach-ct-vn)
+- TT 55/2026 (4 plugin: dacn-sct-vn, ho-so-sct-vn, kccn-sct-vn, quy-hoach-ct-vn)
 - TT 9/2026 (4 plugin: attp-sct-vn, bvmt-sct-vn, hl-vlncn-sct-vn, sd-vlncn-sct-vn)
 - TT 2/2025 (4 plugin: bvmt-sct-vn, kho-vlncn-sct-vn, tkm-sct-vn, xd-sct-vn)
 - TT 31/2025 (3 plugin: qlks-sct-vn, tkm-sct-vn, xp-sct-vn)
@@ -115,6 +115,7 @@
 - QĐ 1086/QĐ-TTG (3 plugin: dacn-sct-vn, kccn-sct-vn, quy-hoach-ct-vn)
 - QĐ 1050/QĐ-SCT (4 plugin: hl-vlncn-sct-vn, sd-vlncn-sct-vn, xp-hc-vlncn-sct-vn, xp-sct-vn)
 - QĐ 316/QĐ-TTG (3 plugin: kccn-sct-vn, qlks-sct-vn, quy-hoach-ct-vn)
+- QĐ 409/QĐ-BXD (4 plugin: ho-so-sct-vn, kccn-sct-vn, tkm-sct-vn, xd-sct-vn)
 - QĐ 53/QĐ-UBND (3 plugin: attp-sct-vn, dacn-sct-vn, sct-laocai-org-vn)
 - QĐ 767/QĐ-UBND (3 plugin: bpb-sct-vn, dacn-sct-vn, kccn-sct-vn)
 - QĐ 768/QĐ-TTG (3 plugin: dacn-sct-vn, kccn-sct-vn, quy-hoach-ct-vn)
@@ -124,7 +125,7 @@
 - NQ 25/NQ-HĐND (3 plugin: kccn-sct-vn, qlks-sct-vn, quy-hoach-ct-vn)
 - NQ 48/NQ-HĐND (3 plugin: dacn-sct-vn, kccn-sct-vn, sct-laocai-org-vn)
 - QCVN 40:2025/BTNMT (3 plugin: bvmt-sct-vn, kccn-sct-vn, qlks-sct-vn)
-- QCVN 06:2022/BXD (3 plugin: kccn-sct-vn, kho-vlncn-sct-vn, pccc-sct-vn)
+- QCVN 06:2022/BXD (4 plugin: hc-sct-vn, kccn-sct-vn, kho-vlncn-sct-vn, pccc-sct-vn)
 - QCVN 05A:2020/BCT (3 plugin: hc-sct-vn, pccc-sct-vn, xp-sct-vn)
 - QCVN 01:2019/BCT (11 plugin: cong-ty-tay-bac-vn, hl-vlncn-sct-vn, kho-vlncn-sct-vn, mau-dgrr-khuc-vlncn, pccc-sct-vn, qlks-sct-vn, sd-vlncn-sct-vn, tkm-sct-vn, xd-sct-vn, xp-hc-vlncn-sct-vn, xp-sct-vn)
 - QCVN 04:2017/BCT (3 plugin: qlks-sct-vn, sd-vlncn-sct-vn, tkm-sct-vn)

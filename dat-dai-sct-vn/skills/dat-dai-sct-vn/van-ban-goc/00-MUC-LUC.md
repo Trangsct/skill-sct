@@ -48,6 +48,12 @@ Số, ngày đọc từ phần đầu từng văn bản. Bản Word lấy từ c
 - Nghị quyết số 339/NQ-CP ngày 19/10/2025 của Chính phủ về dự thảo nghị quyết của Quốc hội: đã được thay bằng NQ 254/2025/QH15.
 - Một tệp mang số 43/2026/QĐ-UBND nhận ngày 02/10/2026 là quyết định của UBND tỉnh Sơn La về nội dung khác (đã có đúng bản của Lào Cai trong `tinh/`).
 
+## Bổ sung 29/11/2026 (thư mục `tinh/`)
+- `2026.06.29-08.2026.NQ.HDND-Sua-doi-bo-sung-bang-gia-dat-Lao-Cai.docx` + `.txt` — Nghị quyết số 08/2026/NQ-HĐND ngày 29/6/2026.
+- `2026.10.15-36.2026.NQ.HDND-Sua-doi-bo-sung-bang-gia-dat-Lao-Cai.docx` + `.txt` — Nghị quyết số 36/2026/NQ-HĐND ngày 15/10/2026.
+- `2025.06.27-56.2025.QD.UBND-Dinh-muc-KTKT-bang-gia-dat-dinh-gia-dat-cu-the.docx` + `.txt` — Quyết định số 56/2025/QĐ-UBND ngày 27/6/2025.
+- Tóm tắt cách áp giá: reference 12. Bản PDF quét của ba văn bản không đưa vào kho (đã có bản Word).
+
 ## Còn thiếu
 
 Danh sách ở `references/11` mục E.

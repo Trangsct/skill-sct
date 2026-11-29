@@ -206,3 +206,10 @@ Cơ sở sản xuất, kinh doanh hóa chất phải có Phiếu an toàn hóa c
 6. QCVN 05A:2020/BCT.
 7. QCVN 06:2022/BXD (an toàn cháy chung).
 8. Thông tư hướng dẫn của Bộ Công Thương.
+
+## Bổ sung 29/11/2026 — bản gốc QCVN 06:2022/BXD
+
+- Toàn văn **QCVN 06:2022/BXD** (kèm TT 06/2022/TT-BXD ngày 30/11/2022; thay QCVN 06:2021/BXD): `van-ban-goc/2022.11.30-QCVN.06.2022.BXD-An-toan-chay-cho-nha-va-cong-trinh-kem-TT-06-2022-TT-BXD.docx` + `.txt`. Bản này chưa gồm Sửa đổi 1:2023 — chưa có bản gốc Sửa đổi 1:2023 trong kho.
+- Điểm 1.1.2 c: áp dụng cho nhà sản xuất, nhà kho cao đến 50 m, không quá 1 tầng hầm. Điểm 1.1.5: các phần 2 đến 6 không áp dụng cho một số nhà có công năng đặc biệt. A.1.1.2 Phụ lục A: không áp dụng với kho hóa chất độc hại.
+- Chú thích 8 điểm 5.1.2.3: lưu lượng nước chữa cháy ngoài nhà cho cơ sở lưu trữ công-ten-nơ có hàng hóa theo số công-ten-nơ (30 đến 50: 15 L/s; 51 đến 100: 20 L/s; 101 đến 300: 25 L/s; 301 đến 1.000: 40 L/s).
+- Kho hóa chất dùng công-ten-nơ: xem hc-sct-vn reference 05.

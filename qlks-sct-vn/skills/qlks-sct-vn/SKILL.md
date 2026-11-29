@@ -29,7 +29,7 @@ Kích hoạt khi:
 **KHÔNG thuộc trọng tâm (dẫn sang plugin khác)** — chi tiết reference `11`:
 - Thẩm định thiết kế mỏ (TKCS/TKKT/TKBVTC, TT 31/2025) → **`tkm-sct-vn`**
 - Giấy phép sử dụng VLNCN, PANM → **`sd-vlncn-sct-vn`**; kho VLNCN → **`kho-vlncn-sct-vn`**; GCN huấn luyện KTAT **VLNCN** → **`hl-vlncn-sct-vn`** (lưu ý: GCN KTAT *khai thác khoáng sản* mỏ hầm lò theo TT 43/2025 thuộc plugin NÀY, khác GCN KTAT VLNCN theo NĐ 181/2024)
-- Quy hoạch khoáng sản (QĐ 866/QĐ-TTg, QĐ 1626/QĐ-TTg, QĐ 2581/QĐ-TTg, QĐ 525/QĐ-UBND, 6 mỏ đấu giá); toàn văn NQ 10-NQ/TW, NQ 88/NQ-CP, QĐ 334, QĐ 154 → **`quy-hoach-ct-vn`** (ref 10; plugin này giữ phần việc của Sở ở ref `24`)
+- Quy hoạch khoáng sản (QĐ 866/QĐ-TTg, QĐ 1626/QĐ-TTg, QĐ 2581/QĐ-TTg, QĐ 525/QĐ-UBND, 6 mỏ đấu giá; dự thảo trình phê duyệt điều chỉnh quy hoạch nhóm I bản 10/2026 — phần Lào Cai: reference `30` trỏ sang `quy-hoach-ct-vn` ref 16); toàn văn NQ 10-NQ/TW, NQ 88/NQ-CP, QĐ 334, QĐ 154 → **`quy-hoach-ct-vn`** (ref 10; plugin này giữ phần việc của Sở ở ref `24`)
 - ĐTM/GPMT, đóng cửa mỏ khía cạnh môi trường, ký quỹ PHMT → **`bvmt-sct-vn`**
 - Khung xây dựng (BCNCKT, khởi công, KTCTNT) → **`xd-sct-vn`**; PCCC → **`pccc-sct-vn`**
 - Thể thức, render docx → **`vbhc-vn`**; PDF đến → GATE **`vbhc-pdf-reader-vn`**; người ký/người soạn → **`sct-laocai-org-vn`**
@@ -221,6 +221,9 @@ references/   01 khung pháp lý + GATE · 02 phân vai · 03 phân nhóm + th�
                  trương đầu tư (NĐ 96/2026); góp ý 03 TT kỹ thuật thăm dò hạn 30/11; Sảng Pả hạn 30/11
               29 RANH GIỚI 123 khu vực quy hoạch khoáng sản nhóm I (KMZ 25/11/2026, 09 sơ đồ):
                  tệp, cách dùng (rà chồng lấn dự án, CCN, khu đấu giá), 10 khu vực lệch Phụ lục VI
+              30 DỰ THẢO trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (bản 10/2026, chưa ký) —
+                 bản trỏ: phần Lào Cai của 06 Phụ lục (trữ lượng, thăm dò, khai thác, chế biến, tọa độ
+                 149 khu vực, 1.433 điểm) nằm ở quy-hoach-ct-vn reference 16
 mau-van-ban/  01 CV hướng dẫn - đôn đốc DN · 02 KH + biên bản kiểm tra + BB làm việc chốt kết quả
               03 BC kết quả kiểm tra + tham mưu đình chỉ
               04 tham mưu phê duyệt KH rủi ro hầm lò + GCN KTAT

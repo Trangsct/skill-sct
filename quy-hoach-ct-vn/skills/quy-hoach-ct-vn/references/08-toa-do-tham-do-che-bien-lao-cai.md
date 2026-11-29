@@ -1,5 +1,7 @@
 # 08 — Tọa độ khép góc, thăm dò, chế biến khoáng sản nhóm I Lào Cai
 
+> **Cập nhật 29/11/2026:** đã có bản dự thảo trình phê duyệt (10/2026) mới hơn bản 3/2026 dùng trong tệp này — danh mục thăm dò, khai thác, chế biến và tọa độ khép góc phần Lào Cai theo bản mới: **ref 16**. Hai bản khác nhau thì lấy ref 16 làm bản dự thảo gần nhất (vẫn chưa ký).
+
 > **NGUỒN ĐẦY ĐỦ & CHÍNH XÁC:** Toàn bộ danh mục thăm dò (Phụ lục II), khai thác (III), chế biến (IV), tọa độ khép góc (VI) của TẤT CẢ khoáng sản nhóm I cả nước nằm trong file gốc đã đính kèm: **`sources/qd866-dieuchinh-2026-phuluc.txt`** (449 trang) và thuyết minh **`sources/qd866-dieuchinh-2026-thuyetminh.txt`**. Reference này chỉ trích sẵn phần Lào Cai để tra nhanh. Khi cần số liệu/tọa độ CHÍNH XÁC để đưa vào văn bản, **mở file nguồn và tra theo TÊN MỎ + TÊN XÃ** (xem hướng dẫn mục C).
 
 > ⚠️ Đây là **DỰ THẢO** điều chỉnh QĐ 866 (3/2026, chưa ký). Văn bản đã ký liên quan: QĐ 866/QĐ-TTg 18/7/2023 và QĐ 2581/QĐ-TTg 24/11/2025 (Tả Phời).

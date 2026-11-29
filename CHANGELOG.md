@@ -1,3 +1,8 @@
+## 29/11/2026 — quy-hoach-ct-vn 1.11.0, qlks-sct-vn 2.13.0 — Dự thảo trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (bản 10/2026): phần Lào Cai
+
+- **quy-hoach-ct-vn 1.11.0**: lưu bản gốc 06 Phụ lục (PDF + `.txt`) Bạn gửi 29/11/2026; tệp trích nguyên văn phần Lào Cai; CSV tọa độ khép góc 1.433 điểm, 149 khu vực; reference 16. Dự thảo, chưa ký — chỉ tham khảo, góp ý, rà chồng lấn.
+- **qlks-sct-vn 2.13.0**: reference 30 (bản trỏ sang quy-hoach-ct-vn ref 16).
+
 ## 27/11/2026 (lần 4) — kccn-sct-vn 1.72.2
 
 - Ref 60: thêm Tờ trình của UBND tỉnh xin ý kiến Thường trực, Ban Thường vụ Đảng ủy UBND tỉnh về thành lập CCN (bộ ba văn bản).

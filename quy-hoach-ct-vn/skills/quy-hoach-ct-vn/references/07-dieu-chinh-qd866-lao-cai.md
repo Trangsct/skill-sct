@@ -1,5 +1,7 @@
 # 07 — Điều chỉnh Quy hoạch khoáng sản nhóm I & danh mục mỏ Lào Cai
 
+> **Cập nhật 29/11/2026:** đã có bản dự thảo trình phê duyệt (10/2026) mới hơn bản 3/2026 dùng trong tệp này — danh mục thăm dò, khai thác, chế biến và tọa độ khép góc phần Lào Cai theo bản mới: **ref 16**. Hai bản khác nhau thì lấy ref 16 làm bản dự thảo gần nhất (vẫn chưa ký).
+
 Reference này bổ sung dữ liệu **danh mục mỏ khoáng sản nhóm I trên địa bàn Lào Cai**, từ hai nguồn:
 
 - **(A) QĐ 2581/QĐ-TTg ngày 24/11/2025** — **đã ký**, điều chỉnh QĐ 866 tại 03 khu vực của 03 tỉnh, trong đó Phụ lục II là **mỏ đồng Tả Phời (Lào Cai)**. Đã có toàn văn: `sources/qd2581-dieuchinh-qd866-toanvan.txt`.

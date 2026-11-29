@@ -1,5 +1,9 @@
 # CHANGELOG — quy-hoach-ct-vn
 
+## 1.11.0 — 29/11/2026 — Dự thảo trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (bản 10/2026): phần Lào Cai (ref 16)
+
+- Bản gốc 06 Phụ lục + `.txt`; tệp trích phần Lào Cai; CSV tọa độ 1.433 điểm, 149 khu vực; ref 16. Chi tiết: `CHANGELOG-v2026.11.29.md`.
+
 ## 1.10.0 — 25/11/2026 — Ranh giới số hóa 09 sơ đồ quy hoạch khoáng sản nhóm I Lào Cai (ref 15)
 
 - KMZ gốc, CSV 1.129 điểm, bảng Word trong `du-lieu/`; ref 15; script `tra_toa_do_quy_hoach.py`. Chi tiết: `CHANGELOG-v2026.11.25.md`.

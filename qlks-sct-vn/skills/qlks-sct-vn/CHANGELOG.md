@@ -1,5 +1,9 @@
 # CHANGELOG — qlks-sct-vn
 
+## v2.13.0 — 29/11/2026 — Bản trỏ dự thảo trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (ref 30)
+
+- Ref 30 trỏ sang `quy-hoach-ct-vn` ref 16. Chi tiết: `CHANGELOG-v2026.11.29.md`.
+
 ## v2.11.0 — 25/11/2026 — Ranh giới 123 khu vực quy hoạch khoáng sản nhóm I (ref 29)
 
 - KMZ gốc, CSV, bảng Word trong `du-lieu/`; ref 29; script `tra_toa_do_quy_hoach.py`. Chi tiết: `CHANGELOG-v2026.11.25.md`.

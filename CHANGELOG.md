@@ -1,3 +1,8 @@
+## 29/11/2026 (lần 6) — kccn-sct-vn 1.73.0, ho-so-sct-vn — Giấy phép môi trường CCN Phú Thịnh 1
+
+- **kccn-sct-vn 1.73.0**: lưu bản gốc ký số Giấy phép môi trường 4421/GPMT-UBND ngày 27/11/2026 (KT. Chủ tịch UBND tỉnh, PCT Phan Trung Bá) cấp Liên danh Đông Đô – Số 9 Bắc Giang cho hạ tầng CCN Phú Thịnh 1, kèm `.txt`; ref 61 tóm tắt nội dung cấp phép; rule `phu-thinh-1-da-co-gpmt`.
+- **trang-thai/ccn-phu-thinh-1**: thêm văn bản đã phát hành, bước đã xong.
+
 ## 29/11/2026 (lần 5) — hc-sct-vn 1.15.0, pccc-sct-vn 1.7.0, dat-dai-sct-vn 1.4.0, kccn-sct-vn 1.72.3, xd-sct-vn 1.10.4 — Văn bản gốc từ hồ sơ kho chứa hóa chất Bát Xát
 
 - **hc-sct-vn 1.15.0**: lưu bản gốc QCVN 05A:2020/BCT (bản 2020); reference 05 thêm mục kho tồn trữ dùng công-ten-nơ, kho dạng bãi (đối chiếu Sửa đổi 1:2024, NĐ 26/2026, QCVN 06:2022/BXD).

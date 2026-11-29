@@ -44,6 +44,14 @@ ALLOW_LINE = re.compile(
 
 RULES = [
     {
+        "id": "phu-thinh-1-da-co-gpmt",
+        # GPMT 4421/GPMT-UBND ngày 27/11/2026 cấp hạ tầng CCN Phú Thịnh 1 (kccn-sct-vn ref 61, Bạn gửi bản ký số 29/11/2026).
+        "pattern": r"^(?!.*(?:4421/GPMT|lịch sử|không viết|không còn viết|trước 27/11/2026)).*Phú Thịnh 1[^\n]{0,150}(?:đang trình|chưa có) (?:ĐTM|GPMT|giấy phép môi trường)",
+        "why": "Từ 27/11/2026 CCN Phú Thịnh 1 đã có Giấy phép môi trường 4421/GPMT-UBND (kccn-sct-vn ref 61).",
+        "since": "2026-11-27",
+        "level": "WARN",
+    },
+    {
         "id": "nd-45-2022-moi-truong-thay-boi-nd-412-2026",
         # NĐ 412/2026/NĐ-CP ngày 14/11/2026 (hiệu lực từ ngày ký) thay NĐ 45/2022/NĐ-CP (k2 Đ86); đối chiếu bản gốc 27/11/2026
         # (xp-sct-vn/van-ban-goc/moi-truong/2026.11.14-412...txt): Sở Công Thương không có chức danh xử phạt (Đ72), không lập biên bản (Đ80 k2).

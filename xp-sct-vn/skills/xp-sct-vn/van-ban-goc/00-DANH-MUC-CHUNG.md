@@ -7,7 +7,7 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 382 văn bản gốc (382 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 385 văn bản gốc (385 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
@@ -128,6 +128,7 @@ Thống kê: 382 văn bản gốc (382 có bản .txt) ở 20 plugin; 30 văn b�
 | 66.19/2026/NQ-CP | 18/05/2026 | Phu luc VIII phan quyen TTHC DCKS | qlks-sct-vn | `qlks-sct-vn/skills/qlks-sct-vn/van-ban-goc/NQ-66.19-2026-Phu-luc-VIII-phan-quyen-TTHC-DCKS.docx` | có |
 | 66.18/2026/NQ-CP | 18/05/2026 | phan quyen cat giam TTHC | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/NQ-18-2026-NQ-CP-phan-quyen-cat-giam-TTHC.docx` | có |
 | 66.18/2026/NQ-CP | 18/05/2026 | phan quyen cat giam TTHC DKKD | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/NQ-66.18-2026-NQ-CP-phan-quyen-cat-giam-TTHC-DKKD.docx` | có |
+| 1710/QĐ-UBND | 16/05/2026 | Danh muc nhu cau cong nghe tinh Lao Cai 2026 2030 | dacn-sct-vn | `dacn-sct-vn/skills/dacn-sct-vn/van-ban-goc/2026.05.16-1710.QD.UBND-Danh-muc-nhu-cau-cong-nghe-tinh-Lao-Cai-2026-2030.pdf` | có |
 | 1696/QĐ-UBND | 15/05/2026 | uy quyen | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/04-uy-quyen-quy-trinh/QD-1696-QD-UBND-uy-quyen-15-5-2026.pdf` | có |
 | 48/2026/TT-BTC | 12/05/2026 | giam sat giao dich san | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/TT-48-2026-TT-BTC-12-5-2026-giam-sat-giao-dich-san.txt` | có |
 | 3686/UBND-XD | 11/05/2026 | kien nghi BXD PCCC VLNCN | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/04-uy-quyen-quy-trinh/CV-3686-UBND-XD-kien-nghi-BXD-PCCC-VLNCN.pdf` | có |
@@ -143,6 +144,7 @@ Thống kê: 382 văn bản gốc (382 có bản .txt) ở 20 plugin; 30 văn b�
 | — | 06/04/2026 | VB giao tham gia phoi hop | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/04-uy-quyen-quy-trinh/VB-giao-tham-gia-phoi-hop.pdf` | có |
 | 133/2026/NĐ-CP | 06/04/2026 | xu phat dien luc | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/dien-luc/ND-133-2026-NDCP-xu-phat-dien-luc.docx` | có |
 | 112/2026/NĐ-CP | 01/04/2026 | trao doi quoc te tin chi | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/ND-112-2026-ND-CP-01-4-2026-trao-doi-quoc-te-tin-chi.txt` | có |
+| 101/2026/NĐ-CP | 31/03/2026 | Huong dan Luat Chuyen giao cong nghe | vbhc-vn | `vbhc-vn/skills/vbhc-vn/van-ban-goc/2026.03.31-101.2026.ND.CP-Huong-dan-Luat-Chuyen-giao-cong-nghe.pdf` | có (OCR) |
 | 425/QĐ-BXD | 30/03/2026 | suat von dau tu | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/QD-425-QD-BXD-30-3-2026-suat-von-dau-tu.docx` | có |
 | 597/HC-QLHC | 27/03/2026 | CucHoaChat | hc-sct-vn | `hc-sct-vn/skills/hc-sct-vn/van-ban-goc/06-danh-muc-cong-van/CV-597-HC-QLHC-CucHoaChat.docx` | có |
 | 78/VBHN-VPQH | 26/03/2026 | Luat Quan ly su dung vu khi VLN va CCHT HOP NHAT | hl-vlncn-sct-vn | `hl-vlncn-sct-vn/skills/hl-vlncn-sct-vn/van-ban-goc/2026.03.26-78.VBHN.VPQH-Luat-Quan-ly-su-dung-vu-khi-VLN-va-CCHT-HOP-NHAT.docx` | có |
@@ -259,6 +261,7 @@ Thống kê: 382 văn bản gốc (382 có bản .txt) ở 20 plugin; 30 văn b�
 | 24/2025/NĐ-CP | 21/02/2025 | sua doi ND 98 2020 | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/thuong-mai/ND-24-2025-NDCP-sua-doi-ND-98-2020.docx` | có |
 | 334/QĐ-BCT | 06/02/2025 | dinh chinh TT 38 | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/QD-334-QD-BCT-06-02-2025-dinh-chinh-TT-38.txt` | có |
 | 232/QĐ-TTg | 24/01/2025 | de an thi truong cac bon | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/QD-232-QD-TTg-24-01-2025-de-an-thi-truong-cac-bon.txt` | có |
+| 05/2025/NĐ-CP | 06/01/2025 | Sua doi ND 08 2022 bao ve moi truong | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/2025.01.06-05.2025.ND.CP-Sua-doi-ND-08-2022-bao-ve-moi-truong.pdf` | có (OCR) |
 | 181/2024/NĐ-CP | 31/12/2024 |  | hl-vlncn-sct-vn | `hl-vlncn-sct-vn/skills/hl-vlncn-sct-vn/van-ban-goc/ND-181-2024.docx` | có |
 | 181/2024/NĐ-CP | 31/12/2024 | Quy dinh chi tiet ve VLNCN va tien chat thuoc no | kho-vlncn-sct-vn | `kho-vlncn-sct-vn/skills/kho-vlncn-sct-vn/van-ban-goc/2024.12.31-181.2024.ND.CP-Quy-dinh-chi-tiet-ve-VLNCN-va-tien-chat-thuoc-no.docx` | có |
 | 181/2024/NĐ-CP | 31/12/2024 |  | sd-vlncn-sct-vn | `sd-vlncn-sct-vn/skills/sd-vlncn-sct-vn/van-ban-goc/ND-181-2024.docx` | có |

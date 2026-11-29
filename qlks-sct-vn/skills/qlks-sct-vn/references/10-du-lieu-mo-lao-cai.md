@@ -4,7 +4,7 @@
 
 **SỐ LIỆU CHÍNH THỨC ưu tiên trích dẫn** (nguồn: Báo cáo của UBND tỉnh về công tác QLNN về địa chất, khoáng sản năm 2025 — reference 13): đến 31/12/2025, toàn tỉnh có **178 GP khai thác còn hiệu lực** (Bộ NNMT cấp 70; Chủ tịch UBND tỉnh cấp 108) và **02 GP thăm dò còn hiệu lực** (đều là đá VLXDTT, tỉnh cấp). CSV dưới đây 208 dòng vì gồm cả GP đã hết hạn — khi cần con số "còn hiệu lực" dùng 178, khi cần tra chi tiết từng mỏ dùng CSV.
 
-## I. BA FILE DỮ LIỆU (thư mục `du-lieu/`)
+## I. CÁC FILE DỮ LIỆU (thư mục `du-lieu/`)
 
 ### 1. `ds-gp-khai-thac-31-10-2025.csv` — Danh sách GP khai thác toàn tỉnh, chốt 31/10/2025 (bảng theo dõi cập nhật đến 17/11/2025)
 
@@ -30,6 +30,64 @@ Cột theo dõi (dấu "a" = đã có/đã thực hiện tại thời điểm c�
 - `Tram_can` lắp trạm cân: 25/209 · `Camera`: 11/209
 - `Ky_quy_PHMT`: 70/209 · `QD_thue_dat`: 86/209 · `GP_VLN` giấy phép sử dụng VLNCN: 29/209
 (Ô trống = chưa có hoặc chưa cập nhật — không suy diễn "vi phạm" từ ô trống; chỉ dùng để LẬP DANH SÁCH RÀ SOÁT, kết luận phải qua kiểm tra thực tế.)
+
+### 4. `ds-gp-khai-thac-03-9-2026.csv` — Danh sách giấy phép khai thác toàn tỉnh, bảng của Phòng Quản lý Khoáng sản lưu ngày 03/9/2026 (nhận 29/11/2026)
+
+- **Bản gốc:** `du-lieu/2026.09.03-Danh-sach-giay-phep-khai-thac-khoang-san-Yen-Bai-Lao-Cai.xls` (trang tính `Loc_KT`; tiêu đề bảng còn ghi "trên địa bàn tỉnh Yên Bái" nhưng gồm cả hai vùng). Tệp thứ hai `…-ban-mo-lai-29.11.2026.xls` là cùng bảng mở lại ngày 29/11/2026: khác bản gốc ở ô ngày tính (29/11/2026), thêm chữ "Hết hạn" cho GP 216/GP-BTNMT (khai trường 25, hết hạn 10/11/2026) và mất số ở khối thống kê cuối bảng — không có dòng giấy phép nào khác.
+- **222 dòng** (mỗi dòng 1 giấy phép hoặc giấy xác nhận; bảng 31/10/2025 có 208 dòng): vùng Yên Bái cũ 139; vùng Lào Cai cũ 72; mục "Mỏ cấp mới" 11 (cấp từ 22/10/2025 đến 14/7/2026).
+- Theo cơ quan cấp (cột của bảng): Tỉnh cấp 144; Bộ cấp 75; Tỉnh xác nhận (thu hồi khoáng sản) 2; 1 dòng để trống.
+- Theo loại khoáng sản (ghi đúng cách gọi trong bảng, hai vùng gọi khác nhau — "Đá làm VLXDTT" và "Đá XD", "Quặng sắt" và "Sắt"): Đá vôi trắng 37; Đá làm VLXDTT 30; Quặng sắt 27; Cát, sỏi 24; Đá XD 21; Cát XD 13; Apatit 12; Chì - kẽm 7; Felspat 4; Đất làm gạch 4; Sắt 4; Sét 4; Thạch anh 3; Vàng 3; Grafit 3; Đồng 3; Than 2; Quặng đồng 2; Đất hiếm 2; Granit bán phong hoá 1; Kaolin 1; Sét SX xi măng 1; cát, sỏi 1; Serpentin 1; Caolanh – felspat 1; Cao lanh – felspat 1; Nước khoáng nóng 1; Đá XD (gia hạn) 1; Đá quarzit hàm lượng thấp làm VLXDTT 1; Cát, sỏi XD (GP chuyển nhượng) 1; Cát XD (gia hạn) 1; Cát XD (Gian hạn) 1; Đá hoa trắng 1; Cát làm VLXDTT 1; Đất làm vật liệu san lấp 1; kaolin, felspat 1.
+- Hiệu lực: cột Ghi chú của bảng ghi "Hết hạn" ở **36 dòng**. Cột máy tính `Tinh_den_29_11_2026` (so ngày hết hạn với 29/11/2026): **50 dòng quá ngày hết hạn, 172 dòng còn hạn**. 14 dòng quá ngày nhưng bảng chưa ghi "Hết hạn" (bảng lưu 03/9/2026; có thể đã gia hạn, cấp lại hoặc đang làm thủ tục — hỏi Phòng Quản lý Khoáng sản trước khi kết luận):
+  - Công ty CP Tập đoàn hóa chất Đức Giang — Mỏ Apatit khai trường 25, xã Quang Kim, Ban Qua, huyện Bát X — 216/GP-BTNMT — hết hạn 10/11/2026
+  - Công ty CP khoáng sản 3 — Mỏ sắt Kíp Tước - X. Hợp Thành, TP Lào Cai — 52/GP-BTNMT (Gia hạn Giấy — hết hạn 15/04/2026
+  - Công ty CP KS Đức Long — Mỏ sắt Tác Ái xã Sơn Thuỷ, H.Văn Bàn — 1725/QĐ-UBND — hết hạn 04/03/2026
+  - Công ty TNHH TM Tây Bắc 1 — Mỏ đá Tân Quang xã Xuân Quang- BT — 5850/GP-UBND — hết hạn 14/03/2026
+  - DNTN Đức Tiến — Mỏ sét khu vực xã Bản Qua và Bản Vược, H.Bát Xát — 582/GP-UBND — hết hạn 03/04/2026
+  - Công ty TNHH Anh Nguyên — Mỏ đá Thôn Tả Hồ, xã Tà Chải, H Bắc Hà — 2021/GP-UBND — hết hạn 30/11/2025
+  - Công ty TNHH XDTH Minh Đức — Điểm mỏ đá thôn Bắc Ngầm, xã Xuân Quang, H Bảo Thắng — 1015/GP-UBND (QĐ điều chỉ — hết hạn 21/06/2026
+  - Công ty TNHH MTV XD 189 — Thôn Bản Mẹt Ngoài, X.Bảo Nhai, H. Bắc Hà — 2352/GP-UBND — hết hạn 21/06/2026
+  - Công ty CP XD giao thông 18 — Thôn Khe Bàn 2, xã Tân An, H. Văn Bàn — 4716/GP-UBND (Gia hạn GP  — hết hạn 30/08/2025
+  - Công ty TNHH MTV XD Quốc Đạt — Trên suối Chăn thuộc khu vực thôn 2, thôn 4 - xã Hòa Mạc và  — 4511/GP-UBND — hết hạn 19/10/2026
+  - Công ty TNHH MTV Hậu Tươi — Trên suối Ngòi San thuộc thôn Làng San 2, xã Quang Kim và th — 234/GP-UBND — hết hạn 24/01/2026
+  - Công ty TNHH Gia Hùng Thịnh — Trên sông Hồng thôn Soi Giá, thôn Giao Ngay - xã Gia Phú và  — 822/GP-UBND 13/4/2023 (gi — hết hạn 13/09/2025
+  - HTX Phúc Minh Hoàn — Trên suối Quang Kim, xã Quang Kim và suối Sin Quyền, xã Bản  — 2185/GP-UBND — hết hạn 28/06/2026
+  - Công ty TNHH Đồng Tiến — Thu hồi khoáng sản đá làm VLXDTT Khu vực xã Phong Dụ Thượng, — 568/XN-UBND — hết hạn 30/06/2026
+- **21 giấy phép hết hạn từ 30/11/2026 đến 31/12/2027** (lập danh sách nhắc gia hạn, đóng cửa mỏ; cấp đổi theo Điều 154 NĐ 193/2025):
+  - 27/12/2026 — Công ty CP đồng Tả Phời - Vinacomin — Mỏ đồng Tả Phời, xã Tả Phời - TP Lào Cai — Đồng — 2681/GP-BTNMT (Bộ cấp)
+  - 08/02/2027 — Tổng Công ty Khoáng sản TKV - CTCP — KT lộ thiên mỏ đồng Sin Quyền - Xã Bản Vược và Cốc Mỳ H. Bát Xát (200h — Đồng — 1868/GP-BTNMT (thay thế GP:310 (Bộ cấp)
+  - 11/02/2027 — Hợp tác xã Phú Quang — Điểm cát, sỏi sông Chảy, xã Tô Mậu — Cát, sỏi — 173/GP-UBND (Tỉnh cấp)
+  - 20/02/2027 — Công ty TNHH Quang Hưng — Mỏ đá Na Pủ Sáo, thôn Na Khuy, thị trấn Mường Khương — Đá XD — 526/GP-UBND (Tỉnh cấp)
+  - 20/04/2027 — Công ty Cổ phần Khai thác Sản xuất và Xây dựng huyện Văn Yên (tên cũ: Công ty Cổ phần SX&XD huyện Văn Yên) — Đá vôi xã Đại Phác (cấp lại) — Đá làm VLXDTT — 545/GP-UBND (Tỉnh cấp)
+  - 15/05/2027 — HTX Mạnh Chiến — Mỏ đá Thôn Na Hô, xã Tà Chải, H. Bắc Hà — Đá XD — 16/GP-UBND (Gia hạn GP số 943/ (Tỉnh cấp)
+  - 25/05/2027 — Cty TNHH KS và LK Việt Trung — Mỏ đá Mai Đào, xã Thượng Hà - H. Bảo Yên — Đá XD — 1788/GP-UBND (Tỉnh cấp)
+  - 11/06/2027 — Công ty TNHH Anh Nguyên — Mỏ đá thôn Bản Làn, xã Lùng Vai, huyện Mường Khương — Đá XD — 3599/GP-UBND (Tỉnh cấp)
+  - 30/06/2027 — Công ty TNHH Một thành viên Khai thác và Chế biến khoáng sản Thạch Sơn — 02 điểm thạch anh Nậm Cưởm - Nậm Pươi xã Nậm Búng — Thạch anh — 945/GP-UBND (Tỉnh cấp)
+  - 13/07/2027 — Công ty TNHH MTV Hưng Phát — Mỏ đá thôn Mã Tuyển, Xã Mường Khương, H. Mường Khương — Đá XD — 3951/GP-UBND (gia hạn GP 2522/ (Tỉnh cấp)
+  - 18/08/2027 — Công ty Cổ phần Xây dựng giao thông Yên Bái — Mỏ đá vôi Làng Mường 3, xã Tô Mậu (cấp lại, gia hạn) — Đá làm VLXDTT — 276/GP-UBND (Tỉnh cấp)
+  - 06/09/2027 — Công ty TNHH HTQ Yên Bái — Đá vôi Gốc Sấu, xã Đại Sơn (gia hạn) — Đá làm VLXDTT — 230/GP-UBND (Tỉnh cấp)
+  - 16/09/2027 — Công ty CP Khoáng sản Hà Nam 91 - 94 — Trên sông Chảy thuộc Khu 1, Khu 8 và Bản Cam, TT Phố Ràng - H. Bảo Yên — Cát, sỏi XD (GP chuyển nhượng) — 2878/GP-UBND (Tỉnh cấp)
+  - 01/10/2027 — Công ty Cổ phần Khai thác Chế biến Khoáng sản Trường Phát — Mỏ cát, sỏi sông Chảy xã Hán Đà và xã Đại Minh — Cát, sỏi — 1639/GP-UBND (Tỉnh cấp)
+  - 15/10/2027 — Công ty Cổ phần Hà Quang — Quặng sắt 409, xã Lương Thịnh — Quặng sắt — 1725/GP-UBND (Tỉnh cấp)
+  - 16/10/2027 — Công ty CP SX vật liệu gốm XD Tân An — Mỏ đất sét thôn Tân Sơn và thôn Mai Hồng 1, xã Tân An, huyện Văn Bàn — Sét — 3395/GP-UBND (Tỉnh cấp)
+  - 11/11/2027 — Công ty CP Công nghiệp Hoá chất Lào Cai — Mỏ Apatit khai trường 19b, xã Đồng Tuyển, TP Lào Cai — Apatit — 298/GP-BTNMT (Bộ cấp)
+  - 22/11/2027 — Công ty Cổ phần Vật liệu xây dựng Yên Bái — Sét Minh Long, xã Tuy Lộc — Đất làm gạch — 876/GP-UBND (Tỉnh cấp)
+  - 01/12/2027 — Công ty TNHH Linh Huy Hoàng — 02 điểm cát sông Hồng, xã Giới Phiên (chuyển nhượng, gia hạn) — Cát, sỏi — 2249/GP-UBND (Tỉnh cấp)
+  - 15/12/2027 — Công ty CP Vạn lộc Vĩnh Phúc — Trên sông Chảy thuộc xã Việt Tiến và Long Khánh - H. Bảo Yên — Cát XD — 5651/GP-UBND (Tỉnh cấp)
+  - 20/12/2027 — Công ty TNHH Xây dựng - Thương mại Phan Xi Păng — Đồng Phú, thị trấn Yên Thế (trước đây là xã Yên Thắng) — Đá vôi trắng — 2122/GP-BTNMT (Bộ cấp)
+- **Mục "Mỏ cấp mới" (11 dòng, địa danh đã theo xã, phường mới):**
+  - 1524/GP-UBND ngày 22/10/2025 (Tỉnh cấp), hết hạn 05/08/2032 — Công ty TNHH MTV Khoáng sản Phúc Hưng — Mỏ đá làm VLXDTT thôn Cán Cấu, xã Y Tý, tỉnh Lào Cai — Đá làm VLXDTT — 1,6 ha
+  - 1525/GP-UBND ngày 22/10/2025 (Tỉnh cấp), hết hạn 22/10/2045 — Công ty Cổ phần Xây dựng giao thông Yên Bái — MỎ đá làm VLXDTT khu vực xã Yên Thành, tỉnh Lào Cai — Đá làm VLXDTT — 4,3 ha
+  - 842/GP-BNNMT ngày 13/11/2025 (Bộ cấp), hết hạn 13/11/2055 — Công ty CP khai thác và Chế biến khoáng sản Vũ Gia Yên Bái — Mỏ đá hoa làm ốp lát và đá hoa trắng làm bột carbonat canxi tại các khu vực Phan Thanh 1 và Phan Thanh 2 thuộc xã Tân Lĩnh, tỉnh Lào Cai — Đá hoa trắng — 9,58 ha
+  - 151/GP-UBND ngày 20/01/2026 (Tỉnh cấp), hết hạn 26/10/2032 — Hợp tác xã dịch vụ tổng hợp An Khánh — Mỏ cát làm vật liệu xây dựng thông thường trên suối Ngòi Bo thuộc xã Gia Phú, tỉnh Lào Cai — Cát làm VLXDTT — 2,13 ha
+  - 568/XN-UBND ngày 03/04/2026 (Tỉnh xác nhận), hết hạn 30/06/2026 — Công ty TNHH Đồng Tiến — Thu hồi khoáng sản đá làm VLXDTT Khu vực xã Phong Dụ Thượng, tỉnh Lào Cai thuộc phạm vi diện tích thực hiện Dự án di dân khẩn cấp xã Phong Dụ Thượng, tỉnh Lào Cai — Đá làm VLXDTT — 1483 ha
+  - 130/GP-UBND ngày 18/01/2026 (Tỉnh cấp), hết hạn 30/05/2035 — Công ty Cổ phần vật liệu xây dựng Kiên Long — Mỏ cát, sỏi sông Hồng thuộc phường Âu Lâu, tỉnh Lào Cai — Cát, sỏi — 5,31 ha
+  - 1319/GPUBND ngày 21/04/2026 (Tỉnh cấp), hết hạn 21/04/2033 — Công ty TNHH thiết bị máy và xây dựng Hoàng long — Khu vực 4 điểm cát, sỏi — Cát, sỏi — 5,0 ha
+  - 03/XN-UBND ngày 22/05/2026 (Tỉnh xác nhận), hết hạn 31/12/2028 — Công ty Cổ phần Minh Sơn — Dự án khu đô thị mới Tiểu khu đô thị số 10, khu đô thị mới Lào Cai - Cam Đường, phường Cam Đường, tỉnh Lào Cai — Đất làm vật liệu san lấp — 7,07 ha
+  - 2209/GP-UBND ngày 24/06/2026 (Tỉnh cấp), hết hạn 24/12/2055 — Công ty Cổ phần Khoáng sản Ngọc Viễn Đông Xanh — Dự án “Đầu tư khai thác quặng Kaolin Felspat tại khu vực xã Báo Đáp, huyện Trấn Yên, tỉnh Yên Bái” — kaolin, felspat — 29,52 ha
+  - 199/GP-BNNMT ngày 14/07/2026 (Bộ cấp), hết hạn 17/03/2041 — Công ty cổ phần Khai thác và Chế biến kim loại Thủ Đô — Dự án đầu tư khai thác quặng sắt tại mỏ sắt Quý Xa, xã Văn Bàn, tỉnh Lào Cai — Quặng sắt — 81,78 ha
+  - 197/GP-BNNMT ngày 13/07/2026 (Bộ cấp), hết hạn 13/07/2046 — Công ty cổ phần Công nghiệp Khánh An — Dự án đầu tư xây dựng công trình khai thác đất hiếm tại khu vực Bến Đền, xã Gia Phú và xã Bảo Thắng, tỉnh Lào Cai — Đất hiếm — 394,58 ha
+- Cột CSV: TT, Ten_don_vi (dòng con của đơn vị nhiều giấy phép đã điền lại tên đơn vị), Ten_mo_xa, Dia_ban_ghi_trong_bang (hai vùng cũ ghi huyện cũ — đưa vào văn bản phải quy đổi về xã, phường mới + "tỉnh Lào Cai"), Loai_KS, So_GP, Ngay_cap, Ngay_het_han, Dien_tich_ha, Co_quan_cap, Ghi_chu, CS_m3, CS_tan (công suất m³/năm, tấn/năm), Vung, Tinh_den_29_11_2026.
+- ⚠️ Chỗ phải đối chiếu trước khi dùng: (1) dòng 568/XN-UBND (thu hồi đá VLXDTT xã Phong Dụ Thượng) bảng ghi diện tích "1483" ha — nghi thiếu dấu phẩy; (2) số giấy phép "1319/GPUBND" bảng ghi thiếu dấu gạch; (3) khối thống kê cuối bảng (theo loại, theo huyện, theo năm; "Tổng 139", "154") là công thức cũ chỉ tính vùng Yên Bái cũ và các năm đến 2023 — không dùng làm số tổng hợp toàn tỉnh; (4) số chính thức để trích dẫn vẫn theo báo cáo của Ủy ban nhân dân tỉnh (reference 13) hoặc số Phòng Quản lý Khoáng sản xác nhận tại thời điểm soạn.
 
 ## I-b. GIẤY PHÉP MỚI GHI NHẬN SAU MỐC CHỐT CSV (cập nhật thủ công, đã đối chiếu văn bản gốc)
 

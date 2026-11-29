@@ -10,3 +10,9 @@
 - `du-lieu/ds-gp-khai-thac-03-9-2026.csv`: 222 dòng, ngày tháng đã chuẩn hóa, thêm cột vùng và cột còn hạn / quá ngày hết hạn tính đến 29/11/2026.
 - Reference 10 mục I.4 mới: thống kê theo vùng, cơ quan cấp, loại khoáng sản; 14 dòng quá ngày hết hạn chưa ghi chú; 21 giấy phép hết hạn đến 31/12/2027; 11 dòng cấp mới; 4 chỗ phải đối chiếu.
 - SKILL.md mục VI, cây thư mục. `plugin.json` 2.13.0 → 2.14.0.
+
+# qlks-sct-vn 2.14.1 — 29/11/2026 — Chỉnh 3 chỗ trong bảng giấy phép khai thác 03/9/2026
+
+- CSV: số giấy phép 1319/GP-UBND (bảng gốc ghi thiếu dấu gạch; khớp sổ văn bản đến); ô diện tích dòng 568/XN-UBND để trống chờ đối chiếu Giấy xác nhận (bảng gốc ghi "1483"); thêm cột `Nhom_thong_ke`.
+- `du-lieu/2026.11.29. Danh sách giấy phép khai thác khoáng sản trên địa bàn tỉnh Lào Cai.xlsx`: danh sách 222 dòng và bảng tổng hợp toàn tỉnh tính lại (thay khối thống kê công thức cũ của bảng gốc).
+- Reference 10 mục I.4: ghi các chỗ đã chỉnh và bảng tổng hợp toàn tỉnh. `plugin.json` 2.14.0 → 2.14.1.

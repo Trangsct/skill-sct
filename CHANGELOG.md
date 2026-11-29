@@ -1,3 +1,7 @@
+## 29/11/2026 (lần 3) — qlks-sct-vn 2.14.1 — Chỉnh 3 chỗ trong bảng giấy phép khai thác
+
+- Số giấy phép 1319/GP-UBND; diện tích dòng 568/XN-UBND chờ đối chiếu; thay khối thống kê cũ bằng bảng tổng hợp toàn tỉnh (tệp `.xlsx` trong `du-lieu/`).
+
 ## 29/11/2026 (lần 2) — qlks-sct-vn 2.14.0 — Danh sách giấy phép khai thác khoáng sản bảng 03/9/2026
 
 - Lưu bản gốc `.xls` và CSV 222 dòng vào `du-lieu/`; reference 10 mục I.4 (thống kê, giấy phép quá hạn, sắp hết hạn, cấp mới).

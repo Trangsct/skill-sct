@@ -1,5 +1,9 @@
 # CHANGELOG — qlks-sct-vn
 
+## v2.14.1 — 29/11/2026 — Chỉnh 3 chỗ trong bảng giấy phép khai thác 03/9/2026
+
+- Số 1319/GP-UBND; diện tích dòng 568/XN-UBND chờ đối chiếu; bảng tổng hợp toàn tỉnh tính lại (tệp `.xlsx`). Chi tiết: `CHANGELOG-v2026.11.29.md`.
+
 ## v2.14.0 — 29/11/2026 — Danh sách giấy phép khai thác bảng 03/9/2026 (ref 10 mục I.4)
 
 - Bản gốc `.xls`, CSV 222 dòng, thống kê và danh sách giấy phép sắp hết hạn. Chi tiết: `CHANGELOG-v2026.11.29.md`.

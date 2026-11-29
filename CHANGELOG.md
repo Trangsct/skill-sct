@@ -1,3 +1,7 @@
+## 29/11/2026 (lần 2) — qlks-sct-vn 2.14.0 — Danh sách giấy phép khai thác khoáng sản bảng 03/9/2026
+
+- Lưu bản gốc `.xls` và CSV 222 dòng vào `du-lieu/`; reference 10 mục I.4 (thống kê, giấy phép quá hạn, sắp hết hạn, cấp mới).
+
 ## 29/11/2026 — quy-hoach-ct-vn 1.11.0, qlks-sct-vn 2.13.0 — Dự thảo trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (bản 10/2026): phần Lào Cai
 
 - **quy-hoach-ct-vn 1.11.0**: lưu bản gốc 06 Phụ lục (PDF + `.txt`) Bạn gửi 29/11/2026; tệp trích nguyên văn phần Lào Cai; CSV tọa độ khép góc 1.433 điểm, 149 khu vực; reference 16. Dự thảo, chưa ký — chỉ tham khảo, góp ý, rà chồng lấn.

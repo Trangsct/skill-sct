@@ -121,6 +121,7 @@ Bốn vụ đã thẩm định làm chuẩn đối chiếu: cát sỏi Ngòi Thi
 ## VI. DỮ LIỆU MỎ TRÊN ĐỊA BÀN (reference `10` + thư mục `du-lieu/`)
 
 Ảnh chụp dữ liệu tại thời điểm lập (KHÔNG dùng làm hiện trạng thời sự — luôn hỏi Bạn trước khi đưa số liệu vào văn bản):
+- `ds-gp-khai-thac-03-9-2026.csv` (**mới nhất**; bản gốc `.xls` cùng thư mục, Phòng Quản lý Khoáng sản cung cấp 29/11/2026): 222 dòng giấy phép khai thác, giấy xác nhận thu hồi khoáng sản (139 vùng Yên Bái cũ + 72 vùng Lào Cai cũ + 11 cấp mới 10/2025–7/2026; Tỉnh cấp 144, Bộ cấp 75); cột `Tinh_den_29_11_2026` cho biết còn hạn hay quá ngày hết hạn; danh sách 21 giấy phép hết hạn đến 31/12/2027 — reference `10` mục I.4.
 - `ds-gp-khai-thac-31-10-2025.csv`: 208 giấy phép khai thác toàn tỉnh (137 vùng Yên Bái cũ + 71 vùng Lào Cai cũ; 137 tỉnh cấp + 70 Bộ cấp; nhiều nhất: đá VLXDTT 50, cát sỏi 37, đá vôi trắng 35, quặng sắt 29, apatit 12).
 - `ds-gp-tham-do-yen-bai-6-2025.csv`: 43 GP thăm dò vùng Yên Bái cũ (toàn bộ đã hết hạn tại thời điểm thống kê).
 - `theo-doi-phap-ly-mo-khai-thac-4-2026.csv`: bảng theo dõi 209 mỏ với các cột hồ sơ pháp lý (nộp thiết kế mỏ, TB GĐĐH mỏ, bàn giao mốc, trạm cân, camera, ký quỹ, thuê đất, GP VLNCN) — cập nhật đến 28/4/2026, dấu "a" = đã có.
@@ -237,7 +238,7 @@ mau-van-ban/  01 CV hướng dẫn - đôn đốc DN · 02 KH + biên bản ki�
                  (khung biểu mẫu + khung nội dung I.1/I.2/I.3 + câu chữ mẫu đã dùng)
 checklists/   kiểm tra mỏ · hồ sơ pháp lý mỏ · hồ sơ thu hồi khoáng sản
 vi-du-thuc-te/ 10 văn bản thật về thu hồi KS — xem 00-MUC-LUC.md
-du-lieu/      3 file CSV ảnh chụp dữ liệu giấy phép, theo dõi pháp lý; KMZ gốc + CSV + bảng Word
+du-lieu/      4 file CSV ảnh chụp dữ liệu giấy phép (mới nhất 03/9/2026, kèm bản gốc .xls), theo dõi pháp lý; KMZ gốc + CSV + bảng Word
               ranh giới 123 khu vực quy hoạch khoáng sản nhóm I (ref 29)
 van-ban-goc/  27 văn bản nguồn đã đối chiếu (gồm CV 5141, CV 6795 của SNNMT,
               BB 13A/BB-ĐTT72 của Thanh tra tỉnh và bộ 4 văn bản vụ Đại Đồng Tiến:

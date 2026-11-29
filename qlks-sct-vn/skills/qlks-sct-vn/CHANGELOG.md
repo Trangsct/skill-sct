@@ -1,5 +1,9 @@
 # CHANGELOG — qlks-sct-vn
 
+## v2.14.0 — 29/11/2026 — Danh sách giấy phép khai thác bảng 03/9/2026 (ref 10 mục I.4)
+
+- Bản gốc `.xls`, CSV 222 dòng, thống kê và danh sách giấy phép sắp hết hạn. Chi tiết: `CHANGELOG-v2026.11.29.md`.
+
 ## v2.13.0 — 29/11/2026 — Bản trỏ dự thảo trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (ref 30)
 
 - Ref 30 trỏ sang `quy-hoach-ct-vn` ref 16. Chi tiết: `CHANGELOG-v2026.11.29.md`.

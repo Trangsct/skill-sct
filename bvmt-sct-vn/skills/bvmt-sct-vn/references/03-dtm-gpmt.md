@@ -16,6 +16,8 @@
 - **Mục VI khoản 1: dự án đầu tư xây dựng và kinh doanh kết cấu hạ tầng khu SXKD dịch vụ tập trung, CỤM CÔNG NGHIỆP → KHÔNG phải thực hiện ĐTM** (mọi quy mô, kể cả ≥ 50 ha).
 - **Mục VII khoản 1: các dự án này VẪN phải có GPMT** → lập báo cáo đề xuất theo **Mẫu 22c** (nhóm II không thuộc đối tượng ĐTM), thẩm quyền cấp tỉnh, Hội đồng thẩm định đánh giá đủ Mục 1–6 bảng Mẫu 30.
 - Hồ sơ ĐTM tiếp nhận trước 18/5/2026 thuộc diện cắt giảm: xử lý theo **CV 7046/BNNMT-MT**.
+- **Mục III khoản 3: bổ sung ngành, nghề thu hút đầu tư** của khu SXKD dịch vụ tập trung, CCN **đang hoạt động** → chủ đầu tư hạ tầng tự xem xét, quyết định, chịu trách nhiệm, **tích hợp vào báo cáo công tác BVMT định kỳ** (Mẫu số 05 Phụ lục VI TT 09/2026/TT-BNNMT). Không đi theo điểm b khoản 4 Điều 37 Luật + khoản 7 Điều 27 NĐ 08 (bổ sung tại khoản 9 Điều 1 NĐ 05/2025) nữa; khu chưa có GPMT thì đưa ngành nghề bổ sung vào hồ sơ đề nghị cấp GPMT. Hiệu lực 18/5/2026 đến hết 28/02/2027 (khoản 1 Điều 6 NQ). Vụ thật: Văn bản 1931/BQLCKCN-NV ngày 27/11/2026 (KCN Trấn Yên giai đoạn I) vẫn dẫn Luật + NĐ 05 dù Sở NN&MT đã hướng dẫn NQ 66.19 tại Văn bản 10899/SNNMT-KHTC ngày 07/11/2026.
+- **Phần B mục II: phân quyền cấp GPMT** (hiệu lực 01/7/2026 đến hết 28/02/2027, khoản 2 Điều 6 NQ): Bộ NN&MT chỉ còn cấp cho cơ sở dịch vụ tái chế, xử lý CTNH hoạt động từ 02 tỉnh trở lên và cơ sở nhập khẩu phế liệu (khoản 1); còn lại Chủ tịch UBND cấp tỉnh (khoản 2); dự án Bộ đã phê duyệt ĐTM trước đây (vd KCN Trấn Yên giai đoạn I, QĐ 2623/QĐ-BNNMT ngày 09/7/2025) nay do Chủ tịch UBND tỉnh cấp, cấp điều chỉnh GPMT (khoản 3). Khi quy định TTHC khác văn bản khác thì áp dụng NQ (khoản 4 Điều 6).
 - Bài học lỗi thật (8/2026): chỉ tra Điều 28/30 Luật + Phụ lục IV NĐ 48/2026 sẽ kết luận NGƯỢC (đòi ĐTM cho hạ tầng CCN Phú Thịnh 1). Trình tự đúng: **Luật → NĐ hợp nhất → NQ 66.19 Phụ lục IX → hướng dẫn chuyển tiếp**.
 - Nghiệp vụ ủy viên hội đồng thẩm định GPMT (mẫu 30/31, checklist 18 điểm): `references/08-hoi-dong-tham-dinh-gpmt.md`.
 
@@ -152,6 +154,7 @@ Lưu ý chuyển tiếp (Điều 38 NĐ 48/2026): dự án/cơ sở **đã đư�
 
 ### 4.2 Cấp GPMT (Điều 41 Luật — viết lại bởi khoản 11 Điều 1 Luật 146/2025)
 
+- ⚠ **Từ 01/7/2026 đến hết 28/02/2027 áp dụng phân quyền tại mục II phần B Phụ lục IX NQ 66.19/2026/NQ-CP** (khoản 2, khoản 4 Điều 6 NQ): Bộ NN&MT chỉ còn cấp GPMT cho cơ sở dịch vụ tái chế, xử lý CTNH hoạt động từ 02 tỉnh trở lên và cơ sở nhập khẩu phế liệu; dự án Bộ đã phê duyệt ĐTM trước đây chuyển về Chủ tịch UBND cấp tỉnh cấp, cấp điều chỉnh. Các gạch đầu dòng dưới đây là khung Luật gốc, chỉ áp dụng lại khi NQ hết hiệu lực. Tương tự thẩm định ĐTM: mục I phần B Phụ lục IX thu hẹp thẩm quyền của Bộ (điện hạt nhân; dự án Quốc hội, Thủ tướng có đất rừng đặc dụng, khu bảo tồn…; dự án từ 300 ha; khai thác khoáng sản nhóm I của Bộ).
 - **Bộ NN&MT**: đối tượng thuộc thẩm quyền thẩm định ĐTM của Bộ; cơ sở nhập khẩu phế liệu, dịch vụ xử lý CTNH.
 - **Bộ Quốc phòng, Bộ Công an**: dự án bí mật QPAN.
 - **Chủ tịch UBND cấp tỉnh**: **toàn bộ đối tượng còn lại** (khoản 3), cộng các trường hợp phân cấp Điều 26a, 27b NĐ 08.

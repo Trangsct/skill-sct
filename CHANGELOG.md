@@ -1,3 +1,9 @@
+## 29/11/2026 (lần 4) — bvmt-sct-vn 1.13.0, vbhc-vn 2.44.2, dacn-sct-vn 1.16.5 — Văn bản gốc từ hồ sơ bổ sung ngành nghề KCN Trấn Yên
+
+- **bvmt-sct-vn 1.13.0**: lưu bản gốc NĐ 05/2025/NĐ-CP ngày 06/01/2025 (sửa NĐ 08/2022; .txt OCR). Ref 03: GATE 0b bổ sung NQ 66.19 mục III khoản 3 phần A Phụ lục IX (KCN đang hoạt động tự quyết định bổ sung ngành nghề, tích hợp báo cáo BVMT định kỳ) và phần B mục II (phân quyền cấp GPMT cho Chủ tịch UBND tỉnh từ 01/7/2026); mục 4.2 ghi rõ khung Luật gốc tạm thời bị NQ 66.19 thay thế.
+- **vbhc-vn 2.44.2**: lưu bản gốc NĐ 101/2026/NĐ-CP ngày 31/3/2026 hướng dẫn Luật Chuyển giao công nghệ (.txt OCR).
+- **dacn-sct-vn 1.16.5**: lưu bản gốc QĐ 1710/QĐ-UBND ngày 16/5/2026 ban hành danh mục nhu cầu công nghệ tỉnh Lào Cai giai đoạn 2026-2030.
+
 ## 29/11/2026 (lần 3) — qlks-sct-vn 2.14.1 — Chỉnh 3 chỗ trong bảng giấy phép khai thác
 
 - Số giấy phép 1319/GP-UBND; diện tích dòng 568/XN-UBND chờ đối chiếu; thay khối thống kê cũ bằng bảng tổng hợp toàn tỉnh (tệp `.xlsx` trong `du-lieu/`).

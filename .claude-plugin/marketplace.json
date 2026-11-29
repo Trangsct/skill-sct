@@ -24,13 +24,13 @@
       "name": "bvmt-sct-vn",
       "source": "./bvmt-sct-vn",
       "description": "QLNN về bảo vệ môi trường ngành Công Thương - Sở Công Thương Lào Cai: thẩm định ĐTM/GPMT; ủy viên HĐ thẩm định GPMT (Mẫu 30, Phiếu 31, checklist BCĐX CCN); GATE NQ 66.19/2026; phân loại nhóm I-IV (Luật 146/2025, NĐ 48/2026); KHÍ NHÀ KÍNH: kiểm kê, MRV TT 38/2023, QĐ 42/2026 (18 cơ sở), hạn ngạch QĐ 699, sàn các-bon NĐ 29/2026; KL 75-KL/TW, CTr 31-CTr/TW, CTr 104-CTr/TU, CV 2449-CV/ĐU, CV 9387/UBND-KT 15/9/2026: chỉ tiêu 2030, kế hoạch của Sở; đóng cửa mỏ; gyps Tằng Loỏng; sự cố; xử phạt.",
-      "version": "1.12.1"
+      "version": "1.13.0"
     },
     {
       "name": "dacn-sct-vn",
       "source": "./dacn-sct-vn",
       "description": "Danh mục dự án công nghiệp phục vụ tăng trưởng tỉnh Lào Cai (NQ 169/NQ-CP): 09 chỉ tiêu SCT chủ trì, dự án động lực, SXCN hằng tháng, điểm nghẽn, báo cáo trước ngày 20, KTXH 9 tháng, ước cả năm 2026 và chỉ tiêu 2027 (ref 20), dự án hoàn thành 2026; Phụ biểu khởi công, khánh thành 2026–2027; QĐ 21/2026/QĐ-TTg, Bài toán lớn số 2; hợp tác Trung Quốc; khuyến công; SXKD doanh nghiệp CV 10349; tính GTSX, tăng trưởng từ số liệu Sở Tài chính rà soát quý IV/2026 và dữ liệu nền 2025 (ref 17).",
-      "version": "1.16.4"
+      "version": "1.16.5"
     },
     {
       "name": "hc-sct-vn",
@@ -108,7 +108,7 @@
       "name": "vbhc-vn",
       "source": "./vbhc-vn",
       "description": "Soạn thảo, rà soát VBHC (.docx) Sở Công Thương Lào Cai theo NĐ 30/2020: công văn, tờ trình, báo cáo, kế hoạch, quyết định, biên bản, giấy phép, GCN ATTP; văn bản UBND tỉnh do Sở dự thảo; thể thức Đảng. 9 template + 26 mẫu thật, nhóm anti-error A-R, sổ lỗi tự ghi. GATE 0 kế hoạch soạn, GATE 0b dàn ý, GATE cuối rà soát độc lập. Một lệnh kiem_tra_truoc_khi_giao.py: qa_all.py (R01-R30), ra_soat_doc_lap.py, cite_check.py; build_vb.py, extract_metadata.py; hồi quy tests/ trên CI.",
-      "version": "2.44.1"
+      "version": "2.44.2"
     },
     {
       "name": "xd-sct-vn",

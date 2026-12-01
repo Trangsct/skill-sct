@@ -7,7 +7,7 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 393 văn bản gốc (393 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 399 văn bản gốc (399 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
@@ -256,6 +256,8 @@ Thống kê: 393 văn bản gốc (393 có bản .txt) ở 20 plugin; 30 văn b�
 | 146/2025/NĐ-CP | 12/06/2025 |  | sd-vlncn-sct-vn | `sd-vlncn-sct-vn/skills/sd-vlncn-sct-vn/van-ban-goc/ND-146-2025.doc` | có |
 | 140/2025/NĐ-CP | 12/06/2025 | phan dinh tham quyen 2 cap XD | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/ND-140-2025-phan-dinh-tham-quyen-2-cap-XD.docx` | có |
 | 144/2025/NĐ-CP | 12/06/2025 | phan quyen phan cap BXD | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/ND-144-2025-phan-quyen-phan-cap-BXD.docx` | có |
+| 129/2025/NĐ-CP | 11/06/2025 | Phan dinh tham quyen chinh quyen 02 cap linh vuc noi vu ban Word | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2025.06.11-129.2025.ND.CP-Phan-dinh-tham-quyen-chinh-quyen-02-cap-linh-vuc-noi-vu-ban-Word.docx` | có |
+| 129/2025/NĐ-CP | 11/06/2025 | Phan dinh tham quyen chinh quyen 02 cap linh vuc noi vu | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2025.06.11-129.2025.ND.CP-Phan-dinh-tham-quyen-chinh-quyen-02-cap-linh-vuc-noi-vu.pdf` | có (OCR) |
 | 119/2025/NĐ-CP | 09/06/2025 | sua ND 06 | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/ND-119-2025-ND-CP-09-6-2025-sua-ND-06.txt` | có |
 | 31/2025/TT-BCT | 16/05/2025 | toan van unicode | tkm-sct-vn | `tkm-sct-vn/skills/tkm-sct-vn/van-ban-goc/TT-31-2025-TT-BCT-toan-van-unicode.docx` | có |
 | 105/2025/NĐ-CP | 15/05/2025 | PCCC CNCH | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/02-nghi-dinh/ND-105-2025-PCCC-CNCH.pdf` | có (OCR) |
@@ -314,6 +316,8 @@ Thống kê: 393 văn bản gốc (393 có bản .txt) ở 20 plugin; 30 văn b�
 | 38/2023/TT-BCT | 27/12/2023 | MRV KNK nganh Cong Thuong | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/TT-38-2023-TT-BCT-27-12-2023-MRV-KNK-nganh-Cong-Thuong.txt` | có |
 | 37/TT-BGTVT | 13/12/2023 |  | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/03-thong-tu/TT-37-BGTVT.pdf` | có |
 | 9416/VPCP-QHQT | 30/11/2023 | thoa thuan VN Singapore | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/CV-9416-VPCP-QHQT-30-11-2023-thoa-thuan-VN-Singapore.txt` | có |
+| 70/2023/NĐ-CP | 18/09/2023 | Sua ND 152 2020 bai bo mot so quy dinh ND 35 2022 ban Word | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2023.09.18-70.2023.ND.CP-Sua-ND-152-2020-bai-bo-mot-so-quy-dinh-ND-35-2022-ban-Word.docx` | có |
+| 70/2023/NĐ-CP | 18/09/2023 | Sua ND 152 2020 bai bo mot so quy dinh ND 35 2022 | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2023.09.18-70.2023.ND.CP-Sua-ND-152-2020-bai-bo-mot-so-quy-dinh-ND-35-2022.pdf` | có |
 | 35/2023/NĐ-CP | 20/06/2023 | sua cac ND BXD | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/ND-35-2023-sua-cac-ND-BXD.docx` | có |
 | 334/QĐ-TTg | 01/04/2023 | chien luoc dia chat khoang san cong nghiep khai khoang 2030 2045 | quy-hoach-ct-vn | `quy-hoach-ct-vn/skills/quy-hoach-ct-vn/van-ban-goc/QD-334-QD-TTg-01-4-2023-chien-luoc-dia-chat-khoang-san-cong-nghiep-khai-khoang-2030-2045.docx` | có |
 | 06/2022/TT-BXD | 30/11/2022 | 2022.11.30 QCVN.06.2022.BXD An toan chay cho nha va cong trinh kem TT 06 2022 TT BXD | pccc-sct-vn | `pccc-sct-vn/skills/pccc-sct-vn/van-ban-goc/2022.11.30-QCVN.06.2022.BXD-An-toan-chay-cho-nha-va-cong-trinh-kem-TT-06-2022-TT-BXD.docx` | có |
@@ -322,6 +326,8 @@ Thống kê: 393 văn bản gốc (393 có bản .txt) ở 20 plugin; 30 văn b�
 | 88/NQ-CP | 22/07/2022 | chuong trinh hanh dong thuc hien NQ 10 NQ TW | quy-hoach-ct-vn | `quy-hoach-ct-vn/skills/quy-hoach-ct-vn/van-ban-goc/NQ-88-NQ-CP-22-7-2022-chuong-trinh-hanh-dong-thuc-hien-NQ-10-NQ-TW.docx` | có |
 | 45/2022/NĐ-CP | 07/07/2022 | xu phat bao ve moi truong | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/moi-truong/ND-45-2022-NDCP-xu-phat-bao-ve-moi-truong.docx` | có |
 | 726/QĐ-TTg | 16/06/2022 | Chien luoc phat trien nganh cong nghiep hoa chat den 2030 tam nhin 2040 kem CV 3698 BCT HC | hc-sct-vn | `hc-sct-vn/skills/hc-sct-vn/van-ban-goc/07-chien-luoc/2022.06.16-726.QD.TTg-Chien-luoc-phat-trien-nganh-cong-nghiep-hoa-chat-den-2030-tam-nhin-2040-kem-CV-3698-BCT-HC.pdf` | có (OCR) |
+| 35/2022/NĐ-CP | 28/05/2022 | Quan ly khu cong nghiep va khu kinh te ban Word | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2022.05.28-35.2022.ND.CP-Quan-ly-khu-cong-nghiep-va-khu-kinh-te-ban-Word.docx` | có |
+| 35/2022/NĐ-CP | 28/05/2022 | Quan ly khu cong nghiep va khu kinh te | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2022.05.28-35.2022.ND.CP-Quan-ly-khu-cong-nghiep-va-khu-kinh-te.pdf` | có (OCR) |
 | 10-NQ/TW | 10/02/2022 | dinh huong chien luoc dia chat khoang san cong nghiep khai khoang | quy-hoach-ct-vn | `quy-hoach-ct-vn/skills/quy-hoach-ct-vn/van-ban-goc/NQ-10-NQ-TW-10-02-2022-dinh-huong-chien-luoc-dia-chat-khoang-san-cong-nghiep-khai-khoang.docx` | có |
 | 17/2022/NĐ-CP | 31/01/2022 | Sua doi cac nghi dinh xu phat VPHC linh vuc cong thuong | kho-vlncn-sct-vn | `kho-vlncn-sct-vn/skills/kho-vlncn-sct-vn/van-ban-goc/2022.01.31-17.2022.ND.CP-Sua-doi-cac-nghi-dinh-xu-phat-VPHC-linh-vuc-cong-thuong.pdf` | có (OCR) |
 | 17/2022/NĐ-CP | 31/01/2022 | sua doi ND 71 2019 134 2013 98 2020 99 2020 | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/chung/ND-17-2022-NDCP-sua-doi-ND-71-2019-134-2013-98-2020-99-2020.docx` | có |

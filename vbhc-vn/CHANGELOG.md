@@ -1,3 +1,9 @@
+## [2.45.1] - 01/12/2026 — Khối ký: chỉ câu kết đi cùng, mức dư 3 dòng x số trang (L021 bổ sung)
+
+- **Nguồn:** bản khóa đầu (2.45.0) khóa cả đề mục cuối + gạch đầu dòng + câu kết thành chuỗi `keepNext`; Bạn mở bằng Word thấy mục cuối nhảy sang trang 3, trang 2 trống nửa trang.
+- **scripts/giu_khoi_ky.py:** chuỗi trước khối ký chỉ còn câu kết + dòng trống, bỏ `keepLines`; mức dư tối thiểu = 3 dòng x số trang tính đến trang ký (hàm `muc_du`, trần 9). `kiem_tra_truoc_khi_giao.py` dùng cùng mức.
+- Sổ lỗi L021, checklist dòng 6a, SKILL.md Nhóm H sửa theo. `plugin.json` → 2.45.1.
+
 ## [2.45.0] - 01/12/2026 — Khóa khối ký, trang ký dư tối thiểu 3 dòng (L021)
 
 - **Nguồn:** công văn trả lời kiến nghị doanh nghiệp 01/12/2026: bản dựng kiểm tra vừa khít 2 trang, Bạn mở bằng Word thì khối ký nhảy trang; lặp lại nhiều lần trong ngày (Bạn chỉ ra).

@@ -6,7 +6,7 @@ Gộp, chạy một lần:
   1. qa_all.py        — thể thức, nội dung, render PDF, quy tắc R01–R23 (R23: số hiệu văn bản quy phạm có nguồn — GATE 0)
   2. cite_check.py    — số, ngày văn bản viện dẫn khớp sổ đăng ký (LỆCH là lỗi)
   3. ra_soat_doc_lap.py — số đo cho GATE cuối, dùng lại PDF qa_all.py vừa render (không render lần hai)
-  4. giu_khoi_ky.py   — khối ký không gãy, không đứng một mình, trang ký dư tối thiểu 3 dòng (L021, 01/12/2026)
+  4. giu_khoi_ky.py   — khối ký không gãy, không đứng một mình, trang ký dư tối thiểu 3 dòng x số trang (L021, 01/12/2026)
 
     python3 scripts/kiem_tra_truoc_khi_giao.py file.docx
     python3 scripts/kiem_tra_truoc_khi_giao.py file.docx --tu-sua      # tự sửa lỗi hình thức rồi kiểm lại (tối đa 2 vòng)
@@ -211,7 +211,7 @@ def main() -> int:
     n_ht = sum(1 for x in do if x["canh_bao"] and x["muc"].startswith(HINH_THUC))
     n_nd = sum(1 for x in do if x["canh_bao"]) - n_ht
     print(f"  {n_ht} chỗ hình thức, {n_nd} chỗ nội dung cần xem")
-    print("── 4. giu_khoi_ky.py (khối ký không nhảy trang; trang ký dư tối thiểu 3 dòng — L021) ──")
+    print("── 4. giu_khoi_ky.py (khối ký không nhảy trang; trang ký dư tối thiểu 3 dòng x số trang — L021) ──")
     ky = giu_khoi_ky.do(path, pdf if pdf.exists() else None)
     loi_ky = []
     if ky["trang_ky"] is None:
@@ -221,8 +221,9 @@ def main() -> int:
             loi_ky.append("khối ký GÃY trang")
         if ky["mot_minh"] and (ky["tong_trang"] or 1) > 1:
             loi_ky.append("khối ký đứng một mình đầu trang")
-        if ky["du_dong"] is not None and ky["du_dong"] < 3:
-            loi_ky.append(f"trang ký chỉ dư {ky['du_dong']} dòng — vừa khít, mở bằng Word sẽ nhảy trang: rút thân hoặc dồn trang")
+        muc = giu_khoi_ky.muc_du(ky["trang_ky"])
+        if ky["du_dong"] is not None and ky["du_dong"] < muc:
+            loi_ky.append(f"trang ký chỉ dư {ky['du_dong']} dòng (tối thiểu {muc:g}) — vừa khít, mở bằng Word sẽ nhảy trang: rút thân hoặc dồn trang")
         print(f"  khối ký trang {ky['trang_ky']}/{ky['tong_trang']}, dư {ky['du_dong']} dòng" + ("" if loi_ky else " — ĐẠT"))
         for x in loi_ky:
             print("  [FAIL KHOIKY] " + x)

@@ -30,7 +30,7 @@ Plugin liên quan: kccn-sct-vn, vbhc-vn, qlks-sct-vn
 
 ## Bước tiếp theo
 
-- Theo dõi Giám đốc đọc tại Hội nghị BCH; phản hồi Văn phòng UBND tỉnh về công văn triển khai TB 1173
+- Tải toàn văn 4432/GP-UBND, đọc yêu cầu của Lãnh đạo, cập nhật tình trạng Nhà máy tuyển apatit nghèo Anh Nhẫn
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -87,3 +87,6 @@ Plugin liên quan: kccn-sct-vn, vbhc-vn, qlks-sct-vn
 - Việc đã làm: Sáng 29/10 hoàn thiện bản in bài phát biểu BCH: kết bài bằng khẩu hiệu hành động 'Mặt bằng sạch đến đâu, dự án về đến đó; công nghiệp vươn xa, Lào Cai bứt phá!'; in bìa xanh nộp Giám đốc trước 7h20
 - Văn bản đã xuất: 2026.10.28. Bài phát biểu tại Hội nghị BCH Đảng bộ tỉnh về khu cụm công nghiệp trọng điểm.docx (bản in cuối 29/10)
 - Quyết định của Bạn: Bạn: khẩu hiệu hai vế có vần, không dùng nguyên văn câu ví dụ 'doanh nghiệp phát tài, Lào Cai phát triển'
+
+### 01/12/2026
+- Việc đã làm: Lãnh đạo giao văn bản đến 4432/GP-UBND ngày 27/11/2026 (Giấy phép khai thác nước mặt suối Kíp Tước 2 phục vụ Nhà máy tuyển quặng apatit nghèo của Công ty TNHH Anh Nhẫn Lào Cai, xã Hợp Thành); kho chưa có toàn văn

@@ -21,6 +21,9 @@ Plugin liên quan: kccn-sct-vn
 | 7914/BC-SCT | 23/11/2026 | Sở Công Thương (PGĐ Nguyễn Đình Chiến ký) | Kết quả thẩm định CCN Báo Đáp 60 ha: chưa đủ cơ sở, trình trước 30/11/2026 khi xã hoàn thiện | kho riêng tư theo-doi/2026/7914_BC-SCT.md |
 | 7936/TTr-SCT | 23/11/2026 | Sở Công Thương (GĐ Hoàng Chí Hiền ký) | Trình UBND tỉnh thành lập 07 cụm Âu Lâu, Bắc Văn Yên, Đông An, Báo Đáp, Hưng Khánh, Yên Thế, Sơn Thịnh (kèm dự thảo QĐ từng cụm) | kho riêng tư theo-doi/2026/7936_TTr-SCT.md |
 | 699/BC-UBND | 20/11/2026 | UBND phường Âu Lâu | Tình hình CCN Âu Lâu: 11 dự án, đất công nghiệp đã chấp thuận 29,15 ha (93,44%); đề nghị thu hồi đất dự án chậm | kho riêng tư theo-doi/2026/699_BC-UBND.md |
+| 695/BC-UBND | 26/11/2026 | UBND xã Văn Chấn | Báo cáo đầu tư thành lập CCN Sơn Thịnh lần 2, thay 542/BC-UBND ngày 10/10/2026 (sổ egov1 ghi 695/BC-BC-UBND) | kho riêng tư theo-doi/2026/695_BC-BC-UBND.md |
+| 1998/UBND-KTHT | 27/11/2026 | UBND xã Trấn Yên | Bổ sung, giải trình hồ sơ CCN Báo Đáp theo 7914/BC-SCT: 40 ha cập nhật quy hoạch tại QĐ 1515/QĐ-UBND ngày 29/9/2026; tổng mức 461.963 triệu đồng; khoảng 24 hộ chưa bồi thường | kho riêng tư theo-doi/yeu-cau/2026-11-30_1845/1998_UBND-KTHT.md |
+| 533/TTr-UBND | 27/11/2026 | UBND xã Yên Bình | Đề nghị thẩm định, trình thành lập CCN Thịnh Hưng khoảng 75 ha; 01 doanh nghiệp đăng ký CĐT (Công ty TNHH Hoàng Gia Yên Bái) | kho riêng tư theo-doi/yeu-cau/2026-11-30_1845/533_TTR-UBND.md |
 
 ## Bước đã xong
 
@@ -33,13 +36,11 @@ Plugin liên quan: kccn-sct-vn
 7. (18/11/2026) Đã đọc 7226/CAT-ANKT ngày 19/10/2026 (egov1 ghi nhầm CAT-PA04, ngày 22/10), 6070/BCH-TM ngày 02/11/2026 (chỉ Báo Đáp, 60 ha, kèm tọa độ), 4190/SVHTTDL-QLPTDL ngày 09/11/2026 (06 cụm); Báo cáo đã sửa mục e, g, h theo
 8. (21/11/2026) Âu Lâu (75 ha, 11 tổ chức 27,75 ha, 340 tỷ), Sơn Thịnh (58,76 ha, 04 tổ chức 15,6 ha, 310 tỷ), Yên Thế (39,97 ha, 05 tổ chức 23,78 ha, 106 tỷ) đã gửi hồ sơ tiếp thu, giải trình; Báo cáo đề nghị thành lập 05 cụm Bắc Văn Yên, Đông An, Yên Thế, Âu Lâu, Sơn Thịnh
 9. (24/11/2026) Phát hành Báo cáo thẩm định riêng Âu Lâu, Bắc Văn Yên, Đông An, Báo Đáp và Tờ trình chung 7936/TTr-SCT ngày 23/11/2026; dự thảo QĐ ghi thời hạn 50 năm kể từ ngày QĐ có hiệu lực — bậc 9
+10. (01/12/2026) Xã Trấn Yên giải trình 3 điểm chưa đủ cơ sở của Báo cáo thẩm định Báo Đáp (1998/UBND-KTHT)
 
 ## Bước tiếp theo
 
-- UBND tỉnh xem xét, ban hành QĐ thành lập các cụm theo 7936/TTr-SCT — bậc 10
-- Xã Trấn Yên hoàn thiện Báo Đáp (văn bản phê duyệt QH, KHSDĐ khoảng 40 ha; tổng mức 461.963 triệu đồng; phương án cho khoảng 24 hộ) để trình trước 30/11/2026
-- Tra số, ngày Báo cáo thẩm định Hưng Khánh, Yên Thế, Sơn Thịnh (kho chưa có văn bản đi riêng) rồi ghi --phat-hanh
-- Phường Âu Lâu sửa Báo cáo đầu tư 696/BC-UBND (tiến độ); xã Đông Cuông sửa 437/BC-UBND (tên cụm, XLNT, hiệu quả)
+- Thịnh Hưng: xác định tách khỏi nhóm cụm vốn ngân sách, áp dụng trình tự có Hội đồng lựa chọn CĐT (ref 64 mục G)
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -55,6 +56,7 @@ Plugin liên quan: kccn-sct-vn
 - (21/11/2026) Bộ hồ sơ còn 54 mục thiếu bản gốc: 30 có link EGOV, 16 tra số trên egov1, 8 xin xã (quyết định cũ hình thành cụm, bản đồ tọa độ, Báo cáo đầu tư đã sửa) — danh sách kèm link ở du-thao vlncn-laocai
 - (24/11/2026) (24/11/2026) Âu Lâu: 699/BC-UBND ghi đất công nghiệp đã chấp thuận 29,15 ha (93,44%); 3460 và 7925 ghi 11 tổ chức 27,75 ha được giao, thuê đất — nêu rõ cách tính khi viện dẫn
 - (24/11/2026) (24/11/2026) Văn bản phát hành là Báo cáo riêng từng cụm + Tờ trình chung, khác chốt 21/11/2026 '1 Báo cáo thẩm định chung' — dẫn đúng số Báo cáo từng cụm
+- (01/12/2026) Thịnh Hưng: đất công nghiệp đề xuất 73,28% vượt ≤ 70% QCVN 01:2021/BXD; tiến độ 24 tháng và 20 tháng lệch nhau; quỹ đất chưa cho thuê của xã khoảng 46,5 ha do xã tự rà soát
 
 ## Quyết định của Bạn
 
@@ -97,3 +99,6 @@ Plugin liên quan: kccn-sct-vn
 
 ### 24/11/2026
 - Việc đã làm: Lượt nâng cấp 24/11/2026: đọc 7936/TTr-SCT, 7925, 7926, 7927, 7914/BC-SCT, 699/BC-UBND, 3460/UBND-KTHT
+
+### 01/12/2026
+- Việc đã làm: Lượt nâng cấp 01/12/2026: đọc 695/BC-UBND (Sơn Thịnh), 1998/UBND-KTHT (Báo Đáp), 533/TTr-UBND (Thịnh Hưng)

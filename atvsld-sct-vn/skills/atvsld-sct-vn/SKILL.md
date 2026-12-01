@@ -53,6 +53,7 @@ description: "AN TOÀN, VỆ SINH LAO ĐỘNG (ATVSLĐ) phần ngành Công Thư
 | **Luật ATVSLĐ 84/2015/QH13** ngày 25/6/2015 (hiệu lực 01/7/2016) | ✅ `van-ban-goc/` (.docx + .txt) | Đ14, 28–36, 82–89 (có Đ88 Hội đồng) — `references/01`, `02`, `03` |
 | **NĐ 283/2026/NĐ-CP** ngày 15/7/2026 — xử phạt lao động, BHXH, NLĐ đi làm việc ở nước ngoài; **hiệu lực 10/9/2026**; thay NĐ 12/2022 (k4 Đ66); chuyển tiếp Đ67 | ✅ `van-ban-goc/` | Đ3 thời hiệu 01 năm; Đ7 mức cá nhân, tổ chức ×2; Đ31–38; Đ54–63 — `references/04` |
 | NĐ 39/2016/NĐ-CP (chi tiết Luật ATVSLĐ: điều tra TNLĐ, khai báo, thống kê), NĐ 44/2016/NĐ-CP (kiểm định, huấn luyện, quan trắc; sđ NĐ 140/2018), TT 36/2019/TT-BLĐTBXH (danh mục máy thiết bị nghiêm ngặt), TT 06/2020/TT-BLĐTBXH (danh mục công việc nghiêm ngặt), TT 09/2017/TT-BCT (kiểm định KTAT thuộc Bộ Công Thương), QCVN thiết bị áp lực – thiết bị nâng của BCT/BLĐTBXH | ❌ **chưa có** | **GATE: chỉ nêu tên văn bản, KHÔNG dẫn điều khoản, mức, mã thiết bị cho đến khi Bạn cung cấp bản gốc** |
+| **TT 77/2026/TT-BCT** ngày 30/11/2026 (KT. BT – Thứ trưởng Trương Thanh Hoài) sửa TT 09/2017/TT-BCT — **hiệu lực 15/02/2027** | ⏳ bản quét ở kho riêng tư, chưa lưu `van-ban-goc/` | Điều 9 (hồ sơ cấp, gia hạn, cấp lại GCN đủ điều kiện kiểm định nộp Cục KTAT&MTCN, bỏ k3), k6 Đ13, Đ15 (Cục kiểm tra, xử lý tổ chức kiểm định), Phụ lục 3 nơi nhận "Sở Nội vụ" — `references/07` |
 
 Sau sắp xếp bộ máy 2025: "Bộ Lao động – Thương binh và Xã hội" trong Luật 84/2015 → Bộ Nội vụ; "Sở LĐTBXH" → **Sở Nội vụ** (NĐ 283/2026 đã dùng tên mới). Khi trích Luật giữ nguyên văn và chú thích "(nay là …)".
 
@@ -80,7 +81,8 @@ atvsld-sct-vn/
     │   ├── 03-tai-nan-lao-dong-su-co.md        ← Đ34–36; vai trò Sở CT; liên hệ sự cố hóa chất/VLNCN/mỏ
     │   ├── 04-xu-phat-nd-283-2026.md           ← thời hiệu, mức, Đ31–38 bảng hành vi, thẩm quyền, XỬ/CHUYỂN
     │   ├── 05-huan-luyen-atvsld.md             ← Đ14 Luật; 6 nhóm; ranh giới với huấn luyện KTAT VLNCN/hóa chất
-    │   └── 06-bao-cao-thang-hanh-dong-hoi-dong.md ← Đ86; báo cáo phần ngành; Hội đồng; Tháng hành động (GATE thực tiễn)
+    │   ├── 06-bao-cao-thang-hanh-dong-hoi-dong.md ← Đ86; báo cáo phần ngành; Hội đồng; Tháng hành động (GATE thực tiễn)
+    │   └── 07-cap-nhat-tu-van-ban-den-di-01-12-2026.md ← (MỚI 01/12/2026) TT 77/2026/TT-BCT sửa TT 09/2017 (hiệu lực 15/02/2027); giám sát ATVSLĐ 2027; lộ trình sửa Luật ATVSLĐ
     └── van-ban-goc/
         ├── INDEX.md
         ├── Luat-84-2015-QH13-An-toan-ve-sinh-lao-dong.docx (+ .txt)

@@ -43,7 +43,7 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 
 ## Vướng mắc, câu hỏi còn mở
 
-- Ý kiến của Sở Tài chính về dự thảo tiêu chí (CV 6346/SCT-CN): chưa có thông tin trong kho.
+- (01/12/2026) Dự thảo QĐ thành lập (kèm 1932/VPUBND-KT) còn dòng Nơi nhận 'Công ty CP Đầu tư XDHT CRC' chép từ mẫu Mông Sơn
 
 ## Quyết định của Bạn
 
@@ -68,3 +68,6 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 - Việc đã làm: Soạn hộ Văn phòng UBND tỉnh Tờ trình của Đảng ủy UBND tỉnh xin chủ trương Thường trực, Ban Thường vụ Tỉnh ủy thành lập CCN Tân Hợp và Phiếu trình (ref 60)
 - Văn bản đã xuất: 2026.11.27. Dự thảo Tờ trình Đảng ủy UBND tỉnh xin chủ trương thành lập CCN Tân Hợp.docx; 2026.11.27. Phiếu trình ĐU UBND tỉnh CCN Tân Hợp.docx (bản 2)
 - Quyết định của Bạn: Căn cứ Quy chế 19-QC/TU ngày 15/10/2026 và 05-QC/ĐU ngày 12/01/2026 (27/11/2026)
+
+### 01/12/2026
+- Việc đã làm: Lượt nâng cấp plugin 01/12/2026: đọc văn bản mới của hồ sơ

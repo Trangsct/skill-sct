@@ -1,3 +1,8 @@
+# CHANGELOG vbhc-vn v2.45.2 — 01/12/2026 (lượt nâng cấp thứ Ba)
+
+- reference/the-thuc-van-phong.md: thêm 5 điểm thể thức dự thảo nghị quyết HĐND theo ý kiến thẩm định của Sở Tư pháp (2714/STP-XDVBQPPL).
+- Nguồn: bản tin EGOV 25/11–01/12/2026 (quy tắc hai tầng), bảng đối chiếu ở kho riêng tư.
+
 # vbhc-vn 2.44.3 — 01/12/2026 — Xác định đúng nơi nhận bài tham gia ý kiến
 
 - Sổ lỗi tự ghi L019: bài tham gia ý kiến phải ghi "Kính gửi" đơn vị soạn dự thảo (xem dòng Lưu, ký hiệu, người lưu tệp của dự thảo), không mặc định gửi người chuyển dự thảo (Bạn chốt 01/12/2026). `reference/the-thuc-van-phong.md` thêm dòng quy ước ở mục công văn nội bộ Phòng.

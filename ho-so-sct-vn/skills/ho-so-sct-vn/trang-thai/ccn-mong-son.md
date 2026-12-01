@@ -25,13 +25,13 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 
 ## Bước tiếp theo
 
-- Trình ký, phát hành công văn góp ý QHCT 1/500
+- Chờ UBND tỉnh quyết; hướng Sở NN&MT đề xuất: chủ đầu tư bố trí lại mặt bằng, kè bờ không lấn hồ hoặc điều chỉnh ranh giới CCN; điều chỉnh mốc hành lang bảo vệ hồ xem xét riêng
 
 ## Vướng mắc, câu hỏi còn mở
 
 - Đề nghị 1376/CV-UBND ngày 26/8/2026 của xã Bảo Ái chưa được thẩm định (ref 30 dòng 73; ref 44 dòng 20).
 - Chưa thấy kế hoạch, đường găng của chủ đầu tư theo CV 6020 (ref 41 dòng 68).
-- Số Quyết định ban hành tiêu chí (/QĐ-HĐ) và số Báo cáo kết quả chấm điểm: chưa có thông tin trong kho.
+- (01/12/2026) Đề nghị san lấp cục bộ 08 eo, ngách hồ Thác Bà trong CCN: chưa đủ cơ sở pháp lý (hồ trong Danh mục không được san lấp, QĐ 114/QĐ-UBND 16/01/2026; k4 Đ58 NĐ 53/2024 bổ sung bởi NĐ 23/2026; CV 3443/TNN-HTB 26/11/2026)
 
 ## Quyết định của Bạn
 
@@ -49,6 +49,6 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 - Việc đã làm: khởi tạo tệp trạng thái từ ref 14, 26–31, 41–46 và bản gốc QĐ 2736 của kccn-sct-vn (bản giao việc 17/10/2026, mục 5.1).
 
 ### 01/12/2026
-- Việc đã làm: Soạn công văn của Sở tham gia ý kiến Đồ án QHCT 1/500 CCN Mông Sơn (trả lời VB 1866/UBND-KTHT 20/11/2026 của UBND xã Bảo Ái)
+- Việc đã làm: Soạn công văn của Sở tham gia ý kiến Đồ án QHCT 1/500 CCN Mông Sơn (trả lời VB 1866/UBND-KTHT 20/11/2026 của UBND xã Bảo Ái); Ghi CV 11740/SNNMT-TNN&KTTV 30/11/2026 (Sở NN&MT báo cáo UBND tỉnh) và CV 1866/UBND-KTHT 20/11/2026 (xã Bảo Ái xin ý kiến QHCT 1/500)
 - Văn bản đã xuất: 2026.12.01. Công văn tham gia ý kiến Đồ án Quy hoạch chi tiết Cụm công nghiệp Mông Sơn.docx (bản 2)
 - Quyết định của Bạn: Tham gia ngắn gọn, đúng chức năng nhiệm vụ của Sở: sự phù hợp với QĐ thành lập, bố trí ngành nghề, cấp điện, khoáng sản - VLNCN

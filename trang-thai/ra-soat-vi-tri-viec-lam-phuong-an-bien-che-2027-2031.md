@@ -15,7 +15,7 @@ Plugin liên quan: sct-laocai-org-vn
 
 ## Bước tiếp theo
 
-- Văn phòng Sở (xử lý chính) triển khai CV 12027/UBND-NC: không trình kế hoạch tuyển dụng mới; điều chuyển chỉ khi Chủ tịch UBND tỉnh cho chủ trương
+- Văn phòng Sở: sửa lỗi bộ biểu theo CV 1971 nộp Sở Nội vụ (hạn 29/11/2026), gửi rà soát văn bản, điểm nghẽn (hạn 18h 28/11/2026); phương án biên chế 2027–2031 trước 05/12/2026; hồ sơ kiểm điểm, xếp loại 2026 của Sở gửi Sở Nội vụ trước 14h 02/12/2026
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -42,3 +42,6 @@ Plugin liên quan: sct-laocai-org-vn
 
 ### 24/11/2026
 - Việc đã làm: Ghi chỉ đạo tạm dừng tuyển dụng, điều chuyển CBCC (sct-laocai-org-vn ref 06)
+
+### 01/12/2026
+- Việc đã làm: Ghi chỉ đạo KL 131-KL/TW: CV 12311/UBND-NC 28/11/2026, CV 1971-CV/BTCTU 28/11/2026; CV 12255/UBND-NC (kiểm điểm, xếp loại 2026) — sct-laocai-org ref 08

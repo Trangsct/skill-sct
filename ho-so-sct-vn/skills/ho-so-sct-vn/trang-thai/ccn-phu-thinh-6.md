@@ -21,18 +21,18 @@ Plugin liên quan: kccn-sct-vn
 | 761/PG-NB | 23/11/2026 | Thành viên Hội đồng (PGĐ Sở Tài chính Vũ Lân) | Đề xuất sửa dự thảo tiêu chí lựa chọn CĐT CCN công nghệ cao Phú Thịnh 6: 06 điều kiện tiên quyết, NPV/IRR, tiến độ ≤24/30 tháng từ khi giao đất | kho riêng tư theo-doi/2026/761_PG-NB.md |
 | 7649/SXD-PTĐT | 17/11/2026 | Sở Xây dựng | Ý kiến dự thảo tiêu chí: điều kiện thành lập cụm công nghệ cao, hạ tầng thông minh, MOU, tổng mức đầu tư | — |
 | 2650/UBND-KTHT | 11/11/2026 | UBND phường Văn Phú | Ý kiến dự thảo tiêu chí: vốn chủ sở hữu Điều 4, viện dẫn Điều 52 Luật BVMT, cách tính nhiều loại dự án, GPMB, điểm xả, Điều 6, Điều 7 | — |
+| 2826/UBND-KTHT | 23/11/2026 | UBND phường Văn Phú | Giải trình, hoàn thiện hồ sơ thành lập CCN công nghệ cao Phú Thịnh 6 theo 7297/SCT-CN (kèm 19/CV-STN, Đơn đăng ký 18/ĐĐK-STN ngày 20/11/2026) | kho riêng tư theo-doi/2026/2826_UBND.md |
 
 ## Bước đã xong
 
 1. (10/11/2026) Có Quyết định thành lập Hội đồng và Tổ giúp việc (QĐ 4154/QĐ-UBND ngày 04/11/2026) — bậc 6 theo ref 39
 2. (17/11/2026) Sở đã lấy ý kiến thành viên Hội đồng vào dự thảo tiêu chí (7447/SCT-CN ngày 10/11/2026); đã nhận ý kiến Sở NN&MT (11140) và Công an tỉnh (7913)
 3. (27/11/2026) Đã tổng hợp, tiếp thu ý kiến thành viên Hội đồng; có dự thảo Tờ trình và Quyết định tiêu chí sau tiếp thu (27/11/2026)
+4. (01/12/2026) Phường gửi hồ sơ hoàn thiện: quỹ đất CNC 15,75 ha (30%), 74,999 ha, 600.000 triệu đồng, 48 tháng kể từ ngày thành lập
 
 ## Bước tiếp theo
 
-- Trình ký Tờ trình (Giám đốc Hoàng Chí Hiền), trình Chủ tịch Hội đồng ban hành Quy định tiêu chí — bậc 7
-- Tổ giúp việc rà hồ sơ theo 07 điều kiện tiên quyết (vốn chủ sở hữu từ 15% tổng vốn đầu tư vì cụm khoảng 75 ha; tỷ lệ dư nợ trên vốn chủ sở hữu); họp Hội đồng chấm điểm — bậc 8
-- TB 1244-TB/TU mục II.4.3: trình UBND tỉnh quyết định thành lập trong tháng 11/2026
+- Sở rà hồ sơ hoàn thiện; trình Chủ tịch Hội đồng ban hành Quy định tiêu chí; họp Hội đồng chấm điểm
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -66,5 +66,5 @@ Plugin liên quan: kccn-sct-vn
 - Hướng tiếp thu đề xuất trong dự thảo (chờ Bạn duyệt), 761/PG-NB: tiếp thu tỷ lệ dư nợ (gộp vào điều kiện 2, giữ 07 điều kiện) và thứ tự ưu tiên khi bằng điểm; không tiếp thu NPV/IRR, mốc 30 tháng, bỏ nhân sự, chấm đạt/không đạt nhóm IV (đề xuất của phiên, chờ Bạn duyệt khi trình ký)
 
 ### 01/12/2026
-- Việc đã làm: Hoàn thiện Tờ trình và dự thảo Quyết định tiêu chí: đối chiếu thành phần Hội đồng theo Quyết định 4154/QĐ-UBND (đã đủ ý kiến 05/05 cơ quan có thành viên ngoài Sở), sửa chức danh người ký 761/PG-NB thành Phó Chủ tịch Hội đồng, chuyển dòng ngày sang tháng 12/2026; gửi thư kèm 02 tệp cho chuyên viên phụ trách để trình ký
+- Việc đã làm: Hoàn thiện Tờ trình và dự thảo Quyết định tiêu chí: đối chiếu thành phần Hội đồng theo Quyết định 4154/QĐ-UBND (đã đủ ý kiến 05/05 cơ quan có thành viên ngoài Sở), sửa chức danh người ký 761/PG-NB thành Phó Chủ tịch Hội đồng, chuyển dòng ngày sang tháng 12/2026; gửi thư kèm 02 tệp cho chuyên viên phụ trách để trình ký; Lượt nâng cấp 01/12/2026: đọc hồ sơ giải trình của phường Văn Phú
 - Văn bản đã xuất: 2026.12.01. Tờ trình ban hành Quy định tiêu chí ... Phú Thịnh 6 (kèm Phụ lục tiếp thu ý kiến).docx (bản 1); 2026.12.01. Dự thảo Quyết định ban hành Quy định tiêu chí ... Phú Thịnh 6.docx (bản 1)

@@ -16,8 +16,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Sở Công Thương gửi ý kiến về Ban Quản lý Khu kinh tế trước 20/11/2026 (gửi kèm bản mềm qua hệ thống quản lý văn bản): theo TB 192 mục 3.4 — sản xuất sạch hơn, năng lượng tiết kiệm, hiệu quả, đổi mới công nghệ, sự phù hợp quy hoạch, hạ tầng; theo 1893 — tái sử dụng nước thải, bã gyps, xỉ thải
-- Ban Quản lý Khu kinh tế trình UBND tỉnh, Đảng ủy UBND tỉnh, Thường trực Tỉnh ủy (Quy chế 19-QC/TU ngày 15/10/2026); phê duyệt Đề án trong tháng 12/2026
+- TB 192/TB-VPUBND: BQL KKT gửi Đề án hoàn thiện về UBND tỉnh trong tháng 12/2026; Sở Công Thương (cùng KH&CN, Xây dựng) hướng dẫn sản xuất sạch hơn, TKNL, rà soát phù hợp quy hoạch, hạ tầng
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -36,3 +35,6 @@ Plugin liên quan: kccn-sct-vn
 
 ### 17/11/2026
 - Việc đã làm: tạo tệp trạng thái từ mẫu; Lượt nâng cấp 17/11/2026: tạo tệp trạng thái; đọc toàn văn 1893/BQL-DNMT và các đính kèm (Tờ trình lần 4, TB 192/TB-VPUBND)
+
+### 01/12/2026
+- Việc đã làm: Lượt nâng cấp plugin 01/12/2026: đọc văn bản mới của hồ sơ

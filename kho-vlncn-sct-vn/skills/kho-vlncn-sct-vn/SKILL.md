@@ -183,6 +183,9 @@ references/
   11-phan-luong-4-truong-hop.md    ⭐ PHÂN LUỒNG 4 trường hợp; cấp công trình TT 34/2026; loại trừ
                                    công trình tạm khỏi KTCTNT (k1 Đ25, k3 Đ53 NĐ 207/2026);
                                    căn cứ kiểm định theo NĐ 207/2026; NĐ 347/2026 (+NQ 66.18) về PCCC
+  12-cap-nhat-tu-van-ban-den-di-01-12-2026.md  ⭐ MỚI 01/12/2026: Luật sửa đổi Luật 42/2024 + Luật PCCC (thông qua
+                                   20/11/2026, hiệu lực 01/3/2027 — chưa có toàn văn; ref 01, 06 áp dụng đến 28/02/2027);
+                                   bài học thẩm định hồ sơ kiểm định kho công trình tạm (tên chủ sở hữu, kho thống nhất)
 mau-van-ban/                       mẫu sẵn dùng (điền chỗ trống là ban hành được); mẫu 11: CV hướng dẫn một kho hiện hữu theo NĐ 207/2026 +
                                    Điều 4 TT 32/2026/TT-BXD (thay mẫu 03 từ 01/7/2026); mẫu 10: CV hướng dẫn
                                    trình tự từng bước 3 đối tượng kho (cố định mới, tạm, hiện hữu) 25/9/2026

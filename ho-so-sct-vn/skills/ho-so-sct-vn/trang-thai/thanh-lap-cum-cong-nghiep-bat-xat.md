@@ -14,6 +14,7 @@ Plugin liên quan: kccn-sct-vn
 | 4806/UBND-KTHT | 23/11/2026 | UBND xã Bát Xát | Thống nhất; đề nghị hướng dẫn khoáng sản tận thu khai trường 26 (khoảng 16 ha) | kho riêng tư theo-doi/2026/4806_UBND-KTHT.md |
 | 4176/SKHCN-QLCN | 23/11/2026 | Sở KH&CN (PGĐ Trần Hùng ký) | Nhất trí công nghệ; rủi ro trung bình, chấp nhận được; bổ sung cam kết xử lý chất thải | kho riêng tư theo-doi/2026/4176_SKHCN-QLCN.md |
 | 6537/BCH-TM | 23/11/2026 | Bộ CHQS tỉnh | Không ảnh hưởng quốc phòng, nhất trí | kho riêng tư theo-doi/2026/6537_BCH-TM.md |
+| 7825/SXD-PTĐT | 25/11/2026 | Sở Xây dựng (PGĐ Trần Đức Tình ký) | Ý kiến phối hợp thẩm định hồ sơ thành lập CCN Bát Xát: hai nhà đầu tư bổ sung năng lực, tọa độ khép góc, đấu nối ĐT.156, khai trường 26, TMĐT theo QĐ 425/QĐ-BXD | kho riêng tư theo-doi/2026/7825_SXD-PTDT.md |
 
 ## Bước đã xong
 
@@ -21,6 +22,7 @@ Plugin liên quan: kccn-sct-vn
 2. (24/11/2026) Xã trình Sở 437/TTr-UBND ngày 13/11/2026 — bậc 3
 3. (24/11/2026) Sở xin ý kiến 7748/SCT-CN ngày 17/11/2026; đã nhận ý kiến UBND xã, Sở KH&CN, Bộ CHQS tỉnh ngày 23/11/2026 — bậc 4
 4. (25/11/2026) Phương án 2: 57,00 ha, 24 điểm VN-2000 KTT 104°45' múi 3°, giữ khoảng 81% phạm vi cũ, cách khu khoáng sản tối thiểu 7 m, cách khu tái định cư khoảng 70 m
+5. (01/12/2026) Nhận ý kiến Sở Xây dựng (7825/SXD-PTĐT ngày 25/11/2026)
 
 ## Bước tiếp theo
 
@@ -34,6 +36,7 @@ Plugin liên quan: kccn-sct-vn
 - (24/11/2026) (24/11/2026) Cụm nằm trong Khu kinh tế cửa khẩu — xác định vai trò Ban Quản lý Khu kinh tế trong dự thảo QĐ
 - (25/11/2026) Ranh giới 54,09 ha theo Báo cáo 429/BC-UBND chồng 8,69 ha Khai trường 26; còn 8 nhà (theo OpenStreetMap) trong phạm vi cũ
 - (25/11/2026) Hồ nước góc đông nam (gần điểm 16, 17) có để trong ranh giới không
+- (01/12/2026) Sở Xây dựng không tham gia ý kiến phần khác vì hồ sơ chưa đầy đủ; Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành đề xuất 54 ha, khác 57 ha theo QĐ 525
 
 ## Quyết định của Bạn
 
@@ -60,3 +63,6 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Vẽ lại ranh giới theo bản vẽ tay của chủ đầu tư (phương án 3); Vẽ phương án 4 theo ý kiến chủ đầu tư: mở mặt tiền tới đường hiện có của khu tái định cư, mở cạnh nam
 - Văn bản đã xuất: 2026.11.28. Sơ đồ, KMZ, DXF Cụm công nghiệp Bát Xát (phương án 3, 53,02 ha); 2026.11.28. Sơ đồ, KMZ, DXF Cụm công nghiệp Bát Xát (phương án 4, 57 ha)
 - Quyết định của Bạn: Ranh giới theo đề xuất của chủ đầu tư, 9 điểm, cạnh thẳng; cách khu vực quy hoạch khoáng sản tối thiểu 10 m; bỏ mũi giáp cầu Bản Qua; mặt tiền Đường tỉnh 156 đoạn điểm 4-6, cách tim đường 20 m; không chồng khu tái định cư; Phương án 4: 9 điểm, cạnh thẳng, 57,00 ha; mặt tiền Đường tỉnh 156 đoạn điểm 4-6 tới nút giao với đường hiện có của khu tái định cư; cạnh đông giáp đường đó, không chồng khu tái định cư; cách khu vực quy hoạch khoáng sản tối thiểu 10 m; không giáp cầu Bản Qua
+
+### 01/12/2026
+- Việc đã làm: Lượt nâng cấp 01/12/2026: đọc ý kiến Sở Xây dựng 7825/SXD-PTĐT

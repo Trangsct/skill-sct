@@ -83,7 +83,8 @@ Ref 25 (mục G, điểm 2) ghi VB 11050/UBND-KT ngày 27/10/2026 giao kiện to
 dò. **Thực tế đến 16/11/2026:** phiếu nhận xét ủy viên vẫn đứng tên **"Hội đồng thẩm định Đề án thăm dò khoáng sản theo Quyết định số
 777/QĐ-UBND ngày 12/8/2025"** (Phiếu 618/PG-SXD ngày 16/11/2026, đề án cát, sỏi sông Hồng xã Mậu A – Xuân Ái của HTX Khai Minh, gửi theo CV
 6772/SCT-KS ngày 20/10/2026 của Sở). → Chưa có quyết định kiện toàn mới trong kho; phiếu của ủy viên Sở Công Thương tiếp tục dùng tiêu đề
-Hội đồng theo QĐ 777 cho tới khi có quyết định mới.
+Hội đồng theo QĐ 777 cho tới khi có quyết định mới. **Cập nhật 01/12/2026:** quyết định mới là **QĐ 4167/QĐ-UBND ngày 05/11/2026** (thay QĐ 777)
+— ref 32 mục A; phiếu ngày 16/11/2026 nêu trên dùng tiêu đề cũ.
 
 Điểm kỹ thuật ủy viên Sở Xây dựng nêu (đưa vào checklist phiếu ref 21): đề án lập trên khu vực đã **trúng đấu giá quyền khai thác** (QĐ
 2938/QĐ-UBND ngày 20/8/2026 phê duyệt kết quả trúng đấu giá) → cơ sở chọn đối tượng, diện tích là quyết định trúng đấu giá; yêu cầu

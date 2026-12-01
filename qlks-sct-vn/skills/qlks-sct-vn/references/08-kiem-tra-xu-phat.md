@@ -10,7 +10,7 @@
 
 ## II. XỬ PHẠT VPHC LĨNH VỰC KHOÁNG SẢN
 
-- Căn cứ hiện dùng: **NĐ 36/2020/NĐ-CP** ngày 24/3/2020 + **NĐ 04/2022/NĐ-CP** ngày 06/01/2022.
+- Căn cứ hiện dùng: **NĐ 36/2020/NĐ-CP** ngày 24/3/2020 + **NĐ 04/2022/NĐ-CP** ngày 06/01/2022 — **đến hết 14/01/2027**; từ 15/01/2027 phần khoáng sản thay bằng **NĐ 419/2026/NĐ-CP ngày 23/11/2026** (chuyển tiếp Điều 72; thẩm quyền Giám đốc Sở Công Thương đến 800 triệu đồng — reference 32 mục B).
 - ⚠️ GATE: hai nghị định này ban hành theo Luật 60/2010. Sau Luật 54/2024 có thể có nghị định xử phạt thay thế — TRƯỚC KHI viện dẫn trong biên bản/quyết định xử phạt, bắt buộc xác minh hiệu lực (hỏi Bạn hoặc tra vbpl.vn); nếu chưa xác minh: mô tả hành vi + "xử lý theo quy định pháp luật về xử phạt VPHC trong lĩnh vực khoáng sản", không ghi số nghị định.
 - Nhóm hành vi hay gặp qua kiểm tra của SCT:
   - Khai thác vượt công suất, vượt ra ngoài ranh giới/độ sâu;

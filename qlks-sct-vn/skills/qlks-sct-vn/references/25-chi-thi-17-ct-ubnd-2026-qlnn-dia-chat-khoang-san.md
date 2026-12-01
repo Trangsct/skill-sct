@@ -85,7 +85,7 @@
    **6741/TTr-SCT ngày 19/10/2026**): giao Sở rà soát chức năng các cơ quan, trình UBND tỉnh quyết định kiện toàn lại các Hội đồng
    thẩm định **Đề án thăm dò, báo cáo kết quả thăm dò và Đề án đóng cửa mỏ** (thay các quyết định trước, kể cả QĐ 777 ở ref 21)
    và sửa Quy chế hoạt động, **xong trước 30/10/2026**. Hội đồng đóng cửa mỏ đã xong (G.1); Hội đồng thăm dò, báo cáo kết quả
-   thăm dò: **chưa có thông tin trong kho** về quyết định mới — khi soạn phiếu ủy viên vẫn đối chiếu ref 21 và hỏi Bạn.
+   thăm dò: **đã kiện toàn tại QĐ 4167/QĐ-UBND ngày 05/11/2026** (thay QĐ 777; Sở Công Thương thường trực) — ref 32 mục A.
 3. **Khu vực không đấu giá quyền khai thác — QĐ 4062/QĐ-UBND ngày 29/10/2026**: phê duyệt khu vực không đấu giá đối với **đá vôi
    làm VLXDTT Khọ Bửa, thôn Ba Khe, xã Cát Thịnh** (đề nghị của Công ty CP xây dựng giao thông Yên Bái — tên đọc từ bản OCR; 4,88 ha theo đề nghị; tiêu chí
    **thăm dò xuống sâu, mở rộng** — điểm d khoản 2 Điều 4, khoản 4 Điều 100 Luật Địa chất và khoáng sản; khoản 3 Điều 35, khoản 3
@@ -102,7 +102,8 @@
 6. **Dự thảo QĐ quy định tỷ lệ các loại khoáng sản nguyên khai trong quặng chứa nhiều khoáng vật, khoáng chất có ích**: Sở đang
    lấy ý kiến — từ 27/10 đến 03/11/2026 đã nhận hơn 20 văn bản góp ý (Sở Xây dựng 7178/SXD-QLHĐXD, Sở Tài chính 8746/STC-TĐ,
    Sở KH&CN 3767/SKHCN-QLCN, Sở Ngoại vụ 2391/SNgV-HCNVĐN, Thanh tra tỉnh 2190/TT-P4, Công an tỉnh 7457/CAT, Sở NN&MT
-   10725/SNNMT-KHTC và nhiều xã, phường). Tổng hợp ý kiến vào hồ sơ dự thảo trước khi trình.
+   10725/SNNMT-KHTC và nhiều xã, phường). Tổng hợp ý kiến vào hồ sơ dự thảo trước khi trình. **Cập nhật 01/12/2026:** Sở Tư pháp thẩm định (758/BC-STP ngày 26/11/2026) kết luận
+   chưa đủ điều kiện trình, phải thẩm định lần 2 — các điểm sửa ở ref 32 mục K.
 7. Việc khác cùng đợt (chỉ có trích yếu): Tờ trình **7219/TTr-SCT 02/11/2026** ký kết 04 Quy chế phối hợp bảo vệ khoáng sản chưa
    khai thác, quản lý cát, sỏi lòng sông vùng giáp ranh với Tuyên Quang, Sơn La, Lai Châu, Phú Thọ (nối ref 22); VB **7216/SCT-KS
    02/11/2026** báo cáo tổng hợp ý kiến Bộ, ngành về khoanh định điều chỉnh khu vực cấm, tạm thời cấm hoạt động khoáng sản **mỏ Sin

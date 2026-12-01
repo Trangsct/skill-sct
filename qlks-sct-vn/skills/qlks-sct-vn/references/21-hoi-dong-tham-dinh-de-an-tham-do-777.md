@@ -1,5 +1,9 @@
 # 21 — Hội đồng thẩm định Đề án thăm dò khoáng sản tỉnh Lào Cai (QĐ 777/QĐ-UBND) — vai ủy viên Sở Công Thương
 
+> **Cập nhật 01/12/2026:** QĐ 777/QĐ-UBND đã được thay bằng **QĐ 4167/QĐ-UBND ngày 05/11/2026** kiện toàn Hội đồng — Sở Công Thương là Phó
+> Chủ tịch và cơ quan thường trực, không còn gửi Phiếu ủy viên về Sở NN&MT; mẫu đề án theo TT 59/2026/TT-BCT. Xem reference 32 mục A. Nội dung
+> dưới đây giữ làm kinh nghiệm kỹ thuật và để đọc hồ sơ cũ.
+
 Nguồn: Quyết định số 777/QĐ-UBND ngày 12/8/2025 của UBND tỉnh Lào Cai thành lập Hội đồng thẩm định Đề án thăm dò khoáng sản tỉnh; các văn bản xin ý kiến của Sở Nông nghiệp và Môi trường (SNNMT) và 04 Phiếu nhận xét thực tế do PGĐ Hoàng Văn Thuân ký.
 
 ---

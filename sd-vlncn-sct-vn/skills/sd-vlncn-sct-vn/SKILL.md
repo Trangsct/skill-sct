@@ -214,6 +214,10 @@ sd-vlncn-sct-vn/
 │   │                                (Bộ 02, UBND 22, SCT 19), theo lĩnh vực, 06 tổ chức dịch vụ nổ mìn,
 │   │                                11 GP hết hạn đến 31/12/2026; bảng đủ 41 GP + 10 GP chưa lên CSDL
 │   │                                (mới hơn ref 12 — dùng bảng này khi báo cáo số tổ chức sử dụng VLNCN)
+│   ├── 15-cap-nhat-tu-van-ban-den-di-01-12-2026.md ← ⭐ MỚI 01/12/2026: Luật sửa đổi Luật 42/2024 + Luật PCCC thông qua 20/11/2026,
+│   │                                hiệu lực 01/3/2027 (theo dự thảo KH TTg kèm CV 12191/UBND-NC; chưa có toàn văn Luật — không dẫn điều mới);
+│   │                                rà soát VBQPPL gửi Bộ Công an trước 15/12/2026; lộ trình 2027 sửa Đ10 Luật 42, Đ17 NĐ 181, Đ7 TT 23, TT 38;
+│   │                                nhiệm vụ Tết Đinh Mùi 2027 (CV 12063/UBND-NC); hồ sơ trong tuần
 │   └── 12-csdl-vlncn-laocai.md       ← ảnh chụp tự động CSDL trang vlncn-laocai: GP còn hiệu lực,
 │                                    GP-SCT đã cấp, TCTN, dịch vụ nổ mìn, mục G báo cáo định kỳ
 │                                    của DN đã nhận (máy sinh, không sửa tay)

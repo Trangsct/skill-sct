@@ -21,7 +21,7 @@ Plugin liên quan: kccn-sct-vn, vbhc-vn
 
 ## Bước tiếp theo
 
-- Trình thành lập cụm trong tháng 10/2026 (ref 44 dòng 95, 110).
+- Sở tổng hợp ý kiến thẩm định sau giải trình (31 ha; TMĐT 350.618 triệu đồng; Công ty CP Thịnh Vượng Long)
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -43,3 +43,6 @@ Plugin liên quan: kccn-sct-vn, vbhc-vn
 
 ### 17/10/2026
 - Việc đã làm: khởi tạo tệp trạng thái từ ref 13, 17, 30, 37, 39, 41–44 của kccn-sct-vn (bản giao việc 17/10/2026, mục 5.1).
+
+### 01/12/2026
+- Việc đã làm: Ghi CV 812/UBND 19/11/2026 của UBND xã Châu Quế giải trình, tiếp thu ý kiến thẩm định hồ sơ thành lập CCN (theo CV 6888/SCT-CN 22/10/2026)

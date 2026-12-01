@@ -27,8 +27,7 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 
 ## Bước tiếp theo
 
-- Chờ công văn của Sở Nông nghiệp và Môi trường xin ý kiến Sở Công Thương về thời gian xây dựng cơ bản; trả lời theo hướng ref 52 mục C.2 (chỉ xác nhận tiến độ tại QĐ 1454/QĐ-UBND và QĐ điều chỉnh, không xác định số năm miễn tiền thuê đất).
-- UBND tỉnh cho ý kiến 02 nội dung BC 1107/BC-SNNMT; phường Văn Phú xác nhận diện tích đã bồi thường để cho thuê đất GĐ1 trước 15/11/2026 (ref 44).
+- Theo dõi lập, phê duyệt đồ án điều chỉnh QHCT tại UBND phường Văn Phú (phân cấp QĐ 38/2026/QĐ-UBND)
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -54,3 +53,6 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 - Việc đã làm: đọc CV 8668/STC-TĐ ngày 27/10/2026 của Sở Tài chính bằng script (số, ngày, người ký từ trường ký số); soạn tin Zalo báo cáo Lãnh đạo Sở; ghi ref 52 kccn-sct-vn; khởi tạo tệp trạng thái từ ref 30, 42, 44, 52.
 - Việc đã làm (lần 2): Bạn gửi 5 PDF — lưu bản gốc QĐ 1454, QĐ 2193, QĐ 1335 (Phú Thịnh 2) và QĐ 839 (QHCT Phú Thịnh 3) vào van-ban-goc kccn-sct-vn kèm .txt; ref 52 mục F chuỗi văn bản; tiến độ hiện hành xác định theo QĐ 1335/QĐ-UBND 21/4/2026.
 - Bước tiếp theo: trả lời Sở Nông nghiệp và Môi trường khi có văn bản xin ý kiến về thời gian xây dựng cơ bản.
+
+### 01/12/2026
+- Việc đã làm: Ghi CV 2877/UBND 27/11/2026: UBND phường Văn Phú chấp thuận chủ trương điều chỉnh tổng thể QHCT 1/500 CCN Phú Thịnh 2 (giữ ranh giới QĐ 754/QĐ-UBND 10/6/2024; chuyển sang nhà xưởng tập trung, xây sẵn)

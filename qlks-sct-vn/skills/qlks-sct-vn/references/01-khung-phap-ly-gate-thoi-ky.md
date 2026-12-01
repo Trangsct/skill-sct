@@ -87,7 +87,8 @@ Mọi số/ngày dưới đây đã đối chiếu từ file văn bản gốc tr
 
 ## V. XỬ PHẠT VPHC
 
-- **NĐ 36/2020/NĐ-CP** ngày 24/3/2020 (tài nguyên nước và khoáng sản) + **NĐ 04/2022/NĐ-CP** ngày 06/01/2022 (sửa đổi).
+- **NĐ 36/2020/NĐ-CP** ngày 24/3/2020 (tài nguyên nước và khoáng sản) + **NĐ 04/2022/NĐ-CP** ngày 06/01/2022 (sửa đổi) — phần khoáng sản áp dụng đến hết 14/01/2027.
+- **NĐ 419/2026/NĐ-CP** ngày 23/11/2026 xử phạt VPHC lĩnh vực khoáng sản — **hiệu lực 15/01/2027**, bãi bỏ Chương III, IV và phần khoáng sản Chương I NĐ 36/2020 (reference 32 mục B).
 - ⚠️ Khung xử phạt theo Luật 54/2024 có thể đã/sẽ có nghị định thay thế — TẠI THỜI ĐIỂM SOẠN VĂN BẢN phải xác minh với Bạn hoặc tra cứu trước khi viện dẫn; không tự suy đoán số nghị định mới.
 
 ## VI. GATE THỜI KỲ — bảng quyết định

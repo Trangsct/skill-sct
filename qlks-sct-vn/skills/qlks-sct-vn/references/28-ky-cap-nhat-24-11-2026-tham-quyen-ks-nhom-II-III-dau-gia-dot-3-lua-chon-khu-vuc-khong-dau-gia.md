@@ -101,7 +101,8 @@ cấm) và Phương án quản lý địa chất, khoáng sản trong điều ch
 
 **02 khu vực nhóm II:** Sở lấy ý kiến dự thảo Tờ trình và dự thảo QĐ phê duyệt Kế hoạch đấu giá năm 2026 đối với 02 khu vực mỏ nhóm II
 tại **CV 7879/SCT-KS ngày 20/11/2026**; Sở Xây dựng thống nhất toàn bộ (CV 7789/SXD-QLHĐXD, 23/11/2026). Tên 02 khu vực chưa đọc được
-(7879 chưa có toàn văn trong kho).
+(7879 chưa có toàn văn trong kho). **Cập nhật 01/12/2026:** hai khu vực là Mỏ đá ốp lát Suối Giàng 2 (19,55 ha) và Mỏ đá mỹ nghệ
+metacarbonat Suối Lóp (59,86 ha), xã Văn Chấn — ý kiến các sở ở ref 32 mục C1.
 
 ## D. Lựa chọn tổ chức, cá nhân để cấp giấy phép khai thác — thông báo công khai tiếp nhận hồ sơ (TB 7849/TB-SCT ngày 20/11/2026)
 

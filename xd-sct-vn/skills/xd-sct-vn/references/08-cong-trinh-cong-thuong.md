@@ -31,6 +31,12 @@
 ### B. Công trình khoáng sản — hai lớp pháp luật
 Vừa chịu pháp luật xây dựng (Luật 135/2025, NĐ 207/2026, NĐ 217/2026) vừa pháp luật khoáng sản. SCT thẩm định "các bước thiết kế xây dựng triển khai sau thiết kế cơ sở của dự án khai thác - chế biến khoáng sản" (`sct-laocai-org-vn`). Đối chiếu giấy phép khai thác khoáng sản (Bộ NN&MT hoặc UBND tỉnh cấp) trước khi thẩm định phần xây dựng.
 
+> **Cập nhật 01/12/2026 — mỏ khoáng sản nhóm II, nhóm III (có thể làm vật liệu xây dựng):** thẩm quyền thẩm định BCNCKT và kiểm tra công tác nghiệm thu
+> công trình khai thác mỏ cấp II (dự án > 40 tỷ đồng, vốn khác, trong một tỉnh, ngoài KCN, KKT) **chưa được phân định thống nhất** giữa Sở Công Thương và
+> Sở Xây dựng (k3 Điều 51 NĐ 207/2026: Bộ Xây dựng quản lý công trình sản xuất VLXD). Sở đã hỏi Bộ Công Thương (CV 6656/SCT-KS ngày 15/10/2026) và đề nghị
+> Bộ Công Thương, Bộ Xây dựng, Bộ Tư pháp hướng dẫn (CV 7886/SCT-KS ngày 20/11/2026). Đến khi có hướng dẫn: **không khẳng định** cơ quan thẩm định cho
+> loại mỏ này; dẫn trạng thái "đang chờ hướng dẫn" — chi tiết `qlks-sct-vn` ref 28 mục A.
+
 ### C. Ranh giới với PCCC
 Theo Điều 93 khoản 2 Luật 135/2025 (sửa Điều 17 Luật PCCC 55/2024): **CQCM về xây dựng thẩm định các nội dung a,b,c,d,đ khoản 1 Điều 16** đối với dự án phải thẩm định thiết kế về PCCC. Phần thẩm quyền Công an vẫn do Công an thực hiện. Chi tiết phân định PCCC → plugin `pccc-sct-vn`. SCT (với công trình công nghiệp ngành CT) là CQCM về xây dựng trong quan hệ này. Từ 15/9/2026 (NĐ 347/2026): CQCM thẩm định PCCC chỉ trong BCNCKT (k1 Đ6 NĐ 105 mới); **không còn kiểm tra nghiệm thu PCCC** (bãi bỏ k5 Đ6, Đ10 NĐ 105) — CĐT tự nghiệm thu, không đòi văn bản chấp thuận của Công an.
 

@@ -35,7 +35,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Vướng mắc, câu hỏi còn mở
 
-- chưa có thông tin trong kho
+- (01/12/2026) Dự thảo QĐ thành lập (kèm 1931/VPUBND-KT) còn dòng Nơi nhận 'Công ty CP Đầu tư XDHT CRC' chép từ mẫu Mông Sơn; Tờ trình 8009 ghi ưu đãi theo Điều 25-27 NĐ 32/2024, Báo cáo 7983 ghi 'theo quy định hiện hành'
 
 ## Quyết định của Bạn
 
@@ -51,3 +51,6 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: tạo tệp trạng thái từ mẫu; Tạo tệp trạng thái; soạn hộ Văn phòng UBND tỉnh Tờ trình Đảng ủy UBND tỉnh xin chủ trương thành lập CCN Bản Phiệt 1 và Phiếu trình
 - Văn bản đã xuất: 2026.11.27. Dự thảo Tờ trình Đảng ủy UBND tỉnh xin chủ trương thành lập CCN Bản Phiệt 1.docx; 2026.11.27. Phiếu trình ĐU UBND tỉnh CCN Bản Phiệt 1.docx (bản 3)
 - Quyết định của Bạn: Căn cứ Quy chế 19-QC/TU ngày 15/10/2026 và 05-QC/ĐU ngày 12/01/2026 (27/11/2026)
+
+### 01/12/2026
+- Việc đã làm: Lượt nâng cấp plugin 01/12/2026: đọc văn bản mới của hồ sơ

@@ -27,7 +27,7 @@
       "ngay_ban_hanh": "2012-06-20",
       "ngay_hieu_luc": "2013-07-01",
       "bi_sua_doi_boi": "Luật 67/2020; Luật 88/2025 (01/7/2025)",
-      "ghi_chu": "Luật XLVPHC; bản hợp nhất 63/VBHN-VPQH 2025; Luật 88 bãi bỏ Đ38–49, 51 — thẩm quyền theo NĐ 189/2025; rà mạng 24/11/2026, nguồn xaydungchinhsach.chinhphu.vn, congthuong.vn, luatvietnam.vn; chưa có bản gốc"
+      "ghi_chu": "Luật XLVPHC; bản hợp nhất 63/VBHN-VPQH 2025; Luật 88 bãi bỏ Đ38–49, 51 — thẩm quyền theo NĐ 189/2025; rà mạng 24/11/2026, nguồn xaydungchinhsach.chinhphu.vn, congthuong.vn, luatvietnam.vn; chưa có bản gốc; rà mạng 01/12/2026: chưa có số hiệu, chưa có lệnh công bố"
     },
     "Luật 21/2026": {
       "ngay_ban_hanh": "2026-08-24",
@@ -42,7 +42,7 @@
     "Luật 42/2024": {
       "ngay_hieu_luc": "2025-01-01",
       "bi_sua_doi_boi": "Luật 118/2025 (01/7/2026)",
-      "ghi_chu": "Luật Quản lý sử dụng vũ khí VLNCN CCHT; VBHN 78/VBHN-VPQH; uỷ quyền cấp GP sử dụng VLNCN cho Sở: QĐ 2867/QĐ-UBND từ 20/8/2026; rà mạng 24/11/2026: luật sửa đổi đã thông qua 20/11/2026 (tuoitre.vn, nhandan.vn, luatvietnam.vn), chưa có bản gốc"
+      "ghi_chu": "Luật Quản lý sử dụng vũ khí VLNCN CCHT; VBHN 78/VBHN-VPQH; uỷ quyền cấp GP sử dụng VLNCN cho Sở: QĐ 2867/QĐ-UBND từ 20/8/2026; rà mạng 24/11/2026: luật sửa đổi đã thông qua 20/11/2026 (tuoitre.vn, nhandan.vn, luatvietnam.vn), chưa có bản gốc; rà mạng 01/12/2026: luật sửa đổi thông qua 20/11/2026 vẫn chưa có số hiệu, chưa có lệnh công bố; hiệu lực vẫn mâu thuẫn 01/3/2027 (đa số) và 01/7/2027 (một trang Công an tỉnh)"
     },
     "Luật 43/2024": {
       "ngay_ban_hanh": "2024-06-29",
@@ -378,6 +378,11 @@
       "ngay_hieu_luc": "2027-01-05",
       "ghi_chu": "Sửa NĐ 143/2024/NĐ-CP (bảo hiểm tai nạn lao động tự nguyện); Đ4 sửa điểm b k2 Đ18: UBND cấp xã báo tai nạn lao động chết người, từ 02 người bị thương nặng trong 24 giờ cho cơ quan chuyên môn ATVSLĐ cấp tỉnh và Công an xã; đối chiếu bản gốc 27/11/2026 (toàn văn thuvienphapluat.vn trong van-ban-goc); bản gốc atvsld-sct-vn/van-ban-goc"
     },
+    "NĐ 419/2026": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ngay_hieu_luc": "2027-01-15",
+      "ghi_chu": "Xử phạt vi phạm hành chính lĩnh vực khoáng sản; phạt tối đa 1 tỷ đồng (cá nhân), 2 tỷ đồng (tổ chức); chưa xác nhận điều khoản thay NĐ 36/2020/NĐ-CP và chức danh xử phạt của ngành Công Thương; rà mạng 01/12/2026, nguồn baochinhphu.vn, luatvietnam.vn; chưa đối chiếu bản gốc"
+    },
     "NĐ 45/2022": {
       "ngay_ban_hanh": "2022-07-07",
       "ngay_hieu_luc": "2022-08-25",
@@ -465,7 +470,8 @@
     },
     "QĐ 102/2026/QĐ-UBND": {
       "ngay_ban_hanh": "2026-11-19",
-      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E76C061A0850FAE06347FE280A9E0E&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy định tiêu chuẩn, nhiệm vụ và việc quản lý, sử dụng, đào tạo, bồi d"
+      "ngay_hieu_luc": "2026-12-01",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E76C061A0850FAE06347FE280A9E0E&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy định tiêu chuẩn, nhiệm vụ và việc quản lý, sử dụng, đào tạo, bồi d; hiệu lực 01/12/2026 theo thuvienphapluat.vn (rà mạng 01/12/2026, một nguồn)"
     },
     "QĐ 104/QĐ-UBND": {
       "ngay_ban_hanh": "2026-11-20",
@@ -1486,7 +1492,8 @@
     },
     "QĐ 3127/QĐ-BCT": {
       "ngay_ban_hanh": "2026-11-23",
-      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60F3A5920CC7F9E5E06347FE280A25F2&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định về việc công bố thủ tục hành chính được sửa đổi, bổ sung lĩnh vực cụm công nghi"
+      "ngay_hieu_luc": "2026-12-18",
+      "ghi_chu": "Công bố thủ tục \"Thành lập, mở rộng cụm công nghiệp\" sửa đổi, bổ sung (mã 1.012427); thay mục 64B phần A Phụ lục I QĐ 1040/QĐ-BCT ngày 02/5/2026; đã đối chiếu bản gốc 01/12/2026 (kccn-sct-vn ref 63)"
     },
     "QĐ 3142/QĐ-BCT": {
       "ngay_ban_hanh": "2026-11-23",
@@ -2537,6 +2544,10 @@
       "ngay_ban_hanh": "2026-02-15",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11668915&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Về việc phê duyệt Báo cáo Tổng quan hiện trạng môi trường giai đoạn 2021 - 2025"
     },
+    "QĐ 49/2026/QĐ-TTg": {
+      "ngay_ban_hanh": "2026-10-30",
+      "ghi_chu": "Hồ sơ, trình tự xác định dự án đầu tư sử dụng công nghệ lạc hậu, tiềm ẩn nguy cơ gây ô nhiễm môi trường, thâm dụng tài nguyên; hiệu lực trong tháng 12/2026 (ngày 12/12 chưa xác nhận); rà mạng 01/12/2026, một nguồn; chưa đối chiếu bản gốc"
+    },
     "QĐ 49/2026/QĐ-UBND": {
       "ngay_ban_hanh": "2026-06-30",
       "ngay_hieu_luc": "2026-07-15",
@@ -2958,6 +2969,10 @@
       "ngay_ban_hanh": "2026-09-30",
       "ghi_chu": "chưa đối chiếu bản gốc; dẫn tại 4368/QĐ-UBND (văn bản ghi nhầm cơ quan ban hành)"
     },
+    "TT 139/2026/TT-BTC": {
+      "ngay_ban_hanh": "2026-09-25",
+      "ghi_chu": "Lập, quản lý, sử dụng, quyết toán kinh phí khuyến công; thay TT 28/2018/TT-BTC và TT 64/2024/TT-BTC (theo báo chí); hiệu lực 15/11/2026 theo một nguồn — chưa xác nhận; rà mạng 01/12/2026, nguồn tapchicongthuong.vn; chưa đối chiếu bản gốc"
+    },
     "TT 14/2024": {
       "ngay_ban_hanh": "2024-08-15",
       "ngay_hieu_luc": "2024-10-01",
@@ -2991,6 +3006,14 @@
       "ngay_ban_hanh": "2019-11-29",
       "bi_thay_the_boi": "TT 34/2026 (01/7/2026)",
       "ghi_chu": "TT-BCT quản lý chất lượng sản phẩm, hàng hóa; hết hiệu lực theo khoản 2 Điều 18 TT 34/2026/TT-BCT ngày 30/6/2026 (hiệu lực 01/7/2026; cùng hết hiệu lực: TT 46/2015/TT-BCT, Điều 10 TT 38/2025/TT-BCT); đối chiếu bản gốc 22/11/2026 (vbhc-vn/van-ban-goc/chua-phan-loai). Mã TT 34/2026 trùng thông tư của bộ khác nên không lập dòng riêng"
+    },
+    "TT 36/2026": {
+      "ngay_ban_hanh": "2026-06-30",
+      "ghi_chu": "TT-BCT sửa đổi QCVN về amôni nitrat dùng sản xuất thuốc nổ (ANFO, nhũ tương); hiệu lực 01/11/2026 theo một đoạn trích không kèm số thông tư — chưa xác nhận; rà mạng 01/12/2026, nguồn tapchicongthuong.vn; chưa đối chiếu bản gốc"
+    },
+    "TT 38/2026": {
+      "ngay_ban_hanh": "2026-06-30",
+      "ghi_chu": "TT-BCT ban hành Sửa đổi 01:2026 các QCVN 03A, 06A, 07A:2020/BCT (natri hydroxit, PAC, amoniac công nghiệp); ngày hiệu lực chưa xác nhận; rà mạng 01/12/2026, nguồn moit.gov.vn; chưa đối chiếu bản gốc"
     },
     "TT 41/2023": {
       "ngay_ban_hanh": "2023-12-28",
@@ -3041,12 +3064,25 @@
     "TT 66/2026": {
       "ngay_ban_hanh": "2026-10-06",
       "ngay_hieu_luc": "2026-11-23",
-      "ghi_chu": "TT-BCT kế hoạch, tổ chức thực hiện, quản lý kinh phí khuyến công quốc gia; thay TT 46/2012/TT-BCT (theo một nguồn); rà mạng 17/11/2026, nguồn chinhphu.vn, congthuong.vn, chưa đối chiếu bản gốc"
+      "ghi_chu": "TT-BCT kế hoạch, tổ chức thực hiện, quản lý kinh phí khuyến công quốc gia; thay TT 46/2012/TT-BCT (theo một nguồn); rà mạng 17/11/2026, nguồn chinhphu.vn, congthuong.vn, chưa đối chiếu bản gốc; rà mạng 01/12/2026: có trang ghi hiệu lực 23/10/2026, moit.gov.vn ghi 23/11/2026 — cần đọc điều khoản thi hành ở bản gốc"
     },
     "TT 69/2026": {
       "ngay_ban_hanh": "2026-10-30",
       "ngay_hieu_luc": "2026-12-18",
       "ghi_chu": "Sửa đổi TT 14/2024/TT-BCT về CCN; bãi bỏ Điều 29 TT 38/2025/TT-BCT; bản gốc kccn-sct-vn/van-ban-goc (đối chiếu 05/11/2026)"
+    },
+    "TT 70/2026": {
+      "ngay_hieu_luc": "2026-12-26",
+      "ghi_chu": "TT-BCT định mức kinh tế - kỹ thuật kiểm toán năng lượng; ngày ban hành 31/10/2026 theo trang moit.gov.vn (bản ký số để trống ngày); ngoài lĩnh vực Phòng QLCN; rà mạng 01/12/2026; chưa đối chiếu bản gốc"
+    },
+    "TT 72/2026": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ngay_hieu_luc": "2027-05-15",
+      "ghi_chu": "TT-BCT ban hành QCVN 33:2026/BCT đối với bún, phở tươi; bản tự công bố đã có được dùng tiếp 12 tháng (theo báo chí); rà mạng 01/12/2026, nguồn baonghean.vn và các báo; chưa đối chiếu bản gốc"
+    },
+    "TT 73/2026": {
+      "ngay_hieu_luc": "2027-05-15",
+      "ghi_chu": "TT-BCT ban hành QCVN 34:2026/BCT đối với bánh snack; ngày ban hành chưa xác nhận; rà mạng 01/12/2026, một nguồn vtv.vn; chưa đối chiếu bản gốc"
     },
     "VBHN 137/2026": {
       "ngay_ban_hanh": "2026-11-10",

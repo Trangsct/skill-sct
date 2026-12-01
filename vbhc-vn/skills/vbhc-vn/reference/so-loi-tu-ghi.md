@@ -119,3 +119,9 @@ Yêu cầu riêng cho MỘT văn bản không ghi ở đây mà ghi vào `trang-
 - Cách đúng: trước khi dựng bài tham gia ý kiến đối với một dự thảo, xác định đơn vị SOẠN dự thảo bằng ba dấu hiệu, theo thứ tự: (1) dòng Lưu ở khối Nơi nhận của dự thảo (ký hiệu đơn vị và tên chuyên viên); (2) ký hiệu văn bản (SCT-VP, SCT-KH, BC/ĐU…); (3) thông tin tệp `docProps/core.xml` (`cp:lastModifiedBy`). "Kính gửi" ghi đơn vị soạn dự thảo; người chuyển dự thảo qua Zalo, thư không mặc nhiên là nơi nhận. Ba dấu hiệu không đủ rõ hoặc mâu thuẫn với người chuyển thì hỏi Bạn MỘT câu trước khi dựng.
 - Ví dụ: dự thảo báo cáo kiểm điểm tập thể, Lưu "VT, VP (…)" → "Kính gửi: Văn phòng Sở", mở đầu "Sau khi rà soát dự thảo …", kết "đề nghị Văn phòng Sở xem xét, tổng hợp./.".
 - Máy kiểm: không (loại N — phải đọc dự thảo gốc để đối chiếu); bước kiểm tay ghi tại `reference/the-thuc-van-phong.md` mục công văn nội bộ Phòng.
+
+### L020 — 01/12/2026 — Tiêu đề "Phần" viết liền một dòng như đoạn thân, không theo Phụ lục I Nghị định 30
+- Lỗi: báo cáo bố cục theo phần ghi "PHẦN THỨ NHẤT. <TIÊU ĐỀ>" liền một đoạn, căn đều hai bên, lùi đầu dòng như đoạn thân, số thứ tự viết bằng chữ; khi rà soát bản người dùng gửi đã không phát hiện.
+- Cách đúng: theo điểm đ khoản 5 Mục II Phần I Phụ lục I Nghị định 30/2020/NĐ-CP — từ "Phần" và số thứ tự La Mã ("Phần I", "Phần II") đứng riêng một dòng, canh giữa, chữ in thường, đứng, đậm; tiêu đề của phần ở dòng ngay dưới, canh giữa, chữ in hoa, đứng, đậm; không lùi đầu dòng. Văn bản khác dẫn chiếu cũng ghi "Phần I", "Phần II". Áp dụng tương tự cho "Chương".
+- Ví dụ: "Phần I" (dòng 1) / "THÔNG TIN PHỤC VỤ CÔNG TÁC KIỂM TRA…" (dòng 2), cả hai canh giữa, đậm.
+- Máy kiểm: chưa có (loại N); khi rà file người dùng gửi phải soi các đoạn mở đầu bằng "PHẦN", "CHƯƠNG".

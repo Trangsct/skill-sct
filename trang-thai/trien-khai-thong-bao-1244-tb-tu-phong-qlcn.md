@@ -41,3 +41,6 @@ Plugin liên quan: kccn-sct-vn
 
 ### 17/11/2026
 - Việc đã làm: tạo tệp trạng thái từ mẫu; Lượt nâng cấp 17/11/2026: tạo tệp trạng thái; đọc toàn văn TB 1244-TB/TU, 11721/UBND-KT (kèm Phụ lục phân công), 7668/SCT-KH (kèm Phụ lục 33 nhiệm vụ)
+
+### 01/12/2026
+- Việc đã làm: Đọc bản ký số TB 1244-TB/TU (8 trang, không có phụ lục); ghi phần ngoài KCN, CCN vào dacn-sct-vn ref 21, phần khoáng sản vào qlks-sct-vn ref 09

@@ -1,3 +1,9 @@
+## 01/12/2026 (lần 5) — dacn-sct-vn 1.17.0, qlks-sct-vn 2.14.2 — Thông báo 1244-TB/TU (kết luận Thường trực Tỉnh ủy làm việc với Sở Công Thương)
+
+- **dacn-sct-vn 1.17.0**: ref 21 — phần ngoài khu, cụm công nghiệp của TB 1244-TB/TU ngày 11/11/2026: hạn chế kèm số liệu, nhiệm vụ có mốc (172 giấy phép khai thác, Hồ Bốn 2, Lán Bò, 16 thôn bản, Kim Thành, giải ngân 100%), kiến nghị (XNK 2026 4.171 triệu USD, thanh tra 02 dự án, cát bão số 10). Phần KCN, CCN giữ ở kccn ref 57.
+- **qlks-sct-vn 2.14.2**: ref 09 mục II thêm TB 1244-TB/TU (phần khoáng sản).
+- **trang-thai/trien-khai-thong-bao-1244-tb-tu-phong-qlcn**: nhật ký 01/12/2026.
+
 ## 01/12/2026 (lần 4) — kccn-sct-vn 1.75.0, registry — Quyết định 3127/QĐ-BCT (thủ tục thành lập, mở rộng cụm công nghiệp); rà pháp luật tuần 01/12
 
 - **kccn-sct-vn 1.75.0**: lưu bản gốc (Word, `.txt`) Quyết định 3127/QĐ-BCT ngày 23/11/2026 công bố thủ tục "Thành lập, mở rộng cụm công nghiệp" sửa đổi, hiệu lực 18/12/2026, thay mục 64B phần A Phụ lục I QĐ 1040/QĐ-BCT; ref 63 — trình tự, thời hạn (tổng 37 ngày làm việc), hồ sơ, mẫu, điều kiện.

@@ -9,3 +9,7 @@
 # vbhc-vn 2.45.0 — 01/12/2026 — Khóa khối ký, trang ký dư tối thiểu 3 dòng
 
 - Sổ lỗi tự ghi L021: bản dựng kiểm tra vừa khít trang thì mở bằng Word khối ký nhảy trang (Bạn chỉ ra 01/12/2026). `scripts/giu_khoi_ky.py` (mới) khóa khối ký và đo khoảng dư; `kiem_tra_truoc_khi_giao.py --tu-sua` tự khóa, mục 4 báo `[FAIL KHOIKY]` khi dư dưới 3 dòng. Checklist rà soát dòng 6a; SKILL.md Nhóm H.
+
+# vbhc-vn 2.45.1 — 01/12/2026 — Khối ký: chỉ câu kết đi cùng, mức dư 3 dòng x số trang
+
+- `giu_khoi_ky.py` không khóa cả mục cuối (gây trống nửa trang khi mở bằng Word, Bạn chỉ ra 01/12/2026); mức dư tối thiểu 3 dòng x số trang. Sổ lỗi L021 bổ sung.

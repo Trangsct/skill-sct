@@ -1,3 +1,7 @@
+## 01/12/2026 (lần 7) — vbhc-vn 2.45.1 — Khối ký: chỉ câu kết đi cùng, mức dư 3 dòng x số trang
+
+- **vbhc-vn 2.45.1**: `giu_khoi_ky.py` chỉ giữ câu kết + dòng trống đi cùng khối ký (bản 2.45.0 khóa cả mục cuối làm Word để trống nửa trang — Bạn chỉ ra 01/12/2026); mức dư tối thiểu trên trang ký = 3 dòng x số trang. Sổ lỗi L021 bổ sung.
+
 ## 01/12/2026 (lần 6) — vbhc-vn 2.45.0 — Khóa khối ký, trang ký dư tối thiểu 3 dòng (L021)
 
 - **vbhc-vn 2.45.0**: `scripts/giu_khoi_ky.py` (mới) khóa khối Nơi nhận - ký không gãy, không nhảy trang và đo số dòng dư dưới tên người ký; `kiem_tra_truoc_khi_giao.py --tu-sua` tự khóa, thêm mục 4 `[FAIL KHOIKY]` khi trang ký dư dưới 3 dòng (bản dựng vừa khít thì mở bằng Word khối ký nhảy trang — Bạn chỉ ra 01/12/2026). Sổ lỗi L021, checklist dòng 6a.

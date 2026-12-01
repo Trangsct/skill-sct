@@ -8,15 +8,17 @@ thì khối ký nhảy sang trang 3. Trong một ngày lặp lại nhiều lần
 (2) hàng bảng ký không khóa nên tên người ký rớt riêng sang trang sau.
 
 Script làm hai việc:
-  A. KHÓA (sửa tại chỗ): hàng bảng Nơi nhận - ký `cantSplit`; mọi đoạn trong bảng ký `keepNext`; hai đoạn thân cuối và
-     dòng trống trước bảng ký `keepNext` (đoạn có chữ thêm `keepLines`) — nếu tràn thì cả cụm "câu kết + khối ký" sang
-     trang, không bao giờ rớt riêng tên người ký hay để khối ký đứng một mình đầu trang.
-  B. ĐO: dựng PDF, tìm trang có tên người ký, tính số dòng còn dư dưới khối ký. Dư dưới mức tối thiểu (mặc định 3 dòng)
-     → KHÔNG ĐẠT: phải rút thân hoặc dồn trang cho tới khi đủ dư, không giao bản "vừa khít".
+  A. KHÓA (sửa tại chỗ): hàng bảng Nơi nhận - ký `cantSplit`; mọi đoạn trong bảng ký `keepNext`; CHỈ đoạn thân cuối
+     (câu kết) và dòng trống trước bảng ký `keepNext` — nếu tràn thì câu kết đi cùng khối ký, không rớt riêng tên
+     người ký. KHÔNG khóa dài hơn: vụ 01/12/2026 lần 2, khóa cả đề mục cuối + các gạch đầu dòng + câu kết thành một
+     chuỗi keepNext thì Word đẩy nguyên mục cuối sang trang sau, để trống nửa trang trước.
+  B. ĐO: dựng PDF, tìm trang có tên người ký, tính số dòng còn dư dưới khối ký. Mức dư tối thiểu = 3 dòng nhân số
+     trang tính đến trang ký (2 trang cần 6 dòng) vì Word lệch bản dựng LibreOffice 1-2 dòng mỗi trang và đề mục
+     cuối trang có thể bị đẩy sang trang sau. Dư dưới mức → KHÔNG ĐẠT: rút thân, dồn trang, không giao bản "vừa khít".
 
     python3 scripts/giu_khoi_ky.py file.docx              # khóa + đo
     python3 scripts/giu_khoi_ky.py file.docx --check      # chỉ đo, không sửa
-    python3 scripts/giu_khoi_ky.py file.docx --du 4       # đổi mức dư tối thiểu (dòng)
+    python3 scripts/giu_khoi_ky.py file.docx --du 8       # đặt mức dư tối thiểu (dòng) thay cho 3 dòng x số trang
 
 Thoát mã 0 = đạt; 1 = khối ký gãy trang, đứng một mình đầu trang, hoặc dư cuối trang dưới mức; 2 = lỗi đọc file.
 """
@@ -82,15 +84,12 @@ def khoa(doc) -> int:
                     p.paragraph_format.keep_with_next = True
                     n += 1
     el, co_chu = t._tbl.getprevious(), 0
-    while el is not None and el.tag == qn("w:p") and co_chu < 2:
+    while el is not None and el.tag == qn("w:p") and co_chu < 1:
         p = Paragraph(el, t._parent)
         if not p.paragraph_format.keep_with_next:
             p.paragraph_format.keep_with_next = True
             n += 1
         if p.text.strip():
-            if not p.paragraph_format.keep_together:
-                p.paragraph_format.keep_together = True
-                n += 1
             co_chu += 1
         el = el.getprevious()
     return n
@@ -148,11 +147,16 @@ def do(docx: Path, pdf: Path | None = None) -> dict:
     return kq
 
 
+def muc_du(trang_ky: int | None) -> float:
+    """Mức dư tối thiểu: 3 dòng cho mỗi trang tính đến trang ký, trần 9 dòng."""
+    return float(min(9, 3 * max(1, trang_ky or 1)))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("docx")
     ap.add_argument("--check", action="store_true", help="chỉ đo, không sửa file")
-    ap.add_argument("--du", type=float, default=3.0, help="số dòng dư tối thiểu dưới khối ký (mặc định 3)")
+    ap.add_argument("--du", type=float, default=None, help="số dòng dư tối thiểu dưới khối ký (mặc định 3 x số trang tính đến trang ký)")
     a = ap.parse_args()
     path = Path(a.docx)
     if not path.exists():
@@ -163,7 +167,7 @@ def main() -> int:
         n = khoa(doc)
         if n:
             doc.save(str(path))
-        print(f"khóa khối ký: thêm {n} thuộc tính (cantSplit, keepNext, keepLines)")
+        print(f"khóa khối ký: thêm {n} thuộc tính (cantSplit, keepNext)")
     kq = do(path)
     if not kq["tim_thay"]:
         print("không tìm thấy bảng Nơi nhận - ký (kiểm tra thủ công)")
@@ -176,8 +180,9 @@ def main() -> int:
         loi.append("khối ký GÃY trang: chức danh và tên người ký khác trang")
     if kq["mot_minh"] and kq["tong_trang"] > 1:
         loi.append("khối ký đứng MỘT MÌNH đầu trang, không có dòng thân nào đi kèm — rút thân cho dồn về trang trước")
-    if kq["du_dong"] is not None and kq["du_dong"] < a.du:
-        loi.append(f"trang ký chỉ dư {kq['du_dong']} dòng (tối thiểu {a.du:g}) — bản dựng vừa khít, mở bằng Word khối ký sẽ "
+    muc = a.du if a.du is not None else muc_du(kq["trang_ky"])
+    if kq["du_dong"] is not None and kq["du_dong"] < muc:
+        loi.append(f"trang ký chỉ dư {kq['du_dong']} dòng (tối thiểu {muc:g}) — bản dựng vừa khít, mở bằng Word khối ký sẽ "
                    f"nhảy trang: rút thân hoặc dồn trang cho đủ dư")
     print(f"khối ký ở trang {kq['trang_ky']}/{kq['tong_trang']}, dư {kq['du_dong']} dòng dưới tên '{kq['ten']}'")
     for x in loi:

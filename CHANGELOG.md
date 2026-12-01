@@ -1,3 +1,8 @@
+## 01/12/2026 (lần 4) — kccn-sct-vn 1.75.0, registry — Quyết định 3127/QĐ-BCT (thủ tục thành lập, mở rộng cụm công nghiệp); rà pháp luật tuần 01/12
+
+- **kccn-sct-vn 1.75.0**: lưu bản gốc (Word, `.txt`) Quyết định 3127/QĐ-BCT ngày 23/11/2026 công bố thủ tục "Thành lập, mở rộng cụm công nghiệp" sửa đổi, hiệu lực 18/12/2026, thay mục 64B phần A Phụ lục I QĐ 1040/QĐ-BCT; ref 63 — trình tự, thời hạn (tổng 37 ngày làm việc), hồ sơ, mẫu, điều kiện.
+- **registry**: cập nhật theo lượt rà pháp luật trên mạng 01/12/2026 (chi tiết ở báo cáo `theo-doi/ra-phap-luat/2026-12-01.md` kho riêng tư).
+
 ## 01/12/2026 — vbhc-vn 2.44.4 — Sổ lỗi L020: trình bày tiêu đề "Phần"
 
 - **vbhc-vn 2.44.4**: "Phần I", "Phần II" đứng riêng một dòng canh giữa, tiêu đề in hoa đậm ở dòng dưới (Phụ lục I Nghị định 30/2020/NĐ-CP); không viết "PHẦN THỨ NHẤT. …" liền đoạn thân.

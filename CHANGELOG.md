@@ -1,3 +1,7 @@
+## 01/12/2026 — vbhc-vn 2.44.4 — Sổ lỗi L020: trình bày tiêu đề "Phần"
+
+- **vbhc-vn 2.44.4**: "Phần I", "Phần II" đứng riêng một dòng canh giữa, tiêu đề in hoa đậm ở dòng dưới (Phụ lục I Nghị định 30/2020/NĐ-CP); không viết "PHẦN THỨ NHẤT. …" liền đoạn thân.
+
 ## 01/12/2026 (lần 2) — vbhc-vn 2.44.3 — Xác định đúng nơi nhận bài tham gia ý kiến
 
 - **vbhc-vn 2.44.3**: sổ lỗi L019 và quy ước tại `reference/the-thuc-van-phong.md` — "Kính gửi" của bài tham gia ý kiến là đơn vị soạn dự thảo, xác định từ dòng Lưu, ký hiệu, người lưu tệp của dự thảo.

@@ -113,3 +113,9 @@ Yêu cầu riêng cho MỘT văn bản không ghi ở đây mà ghi vào `trang-
 - Cách đúng: không dùng lề đoạn âm ở bất kỳ đoạn nào trong bảng đầu trang (cách "lề trái đoạn âm" ghi ở L015 là lịch sử, trước ngày 19/11/2026). Muốn trích yếu rộng hơn khối tên cơ quan thì nới chính ô bằng lưới bảng, cân hai bên: thêm một cột lưới hẹp bên trái và một cột bên phải cột tên cơ quan, ô "V/v" gộp cả ba cột, các ô phía trên gộp cột trái và lùi đoạn dương đúng bằng bề rộng cột thêm để chữ đứng nguyên chỗ; lề đoạn trích yếu bằng 0. Bản dựng LibreOffice đạt không bảo đảm Word xuất PDF đúng — chữ phải nằm trọn trong ô.
 - Ví dụ: `python3 scripts/noi_o_trich_yeu.py "<file>.docx" --them 300` rồi `python3 scripts/do_trich_yeu.py "<file>.docx"`: 3 dòng, lệch tâm 0 pt, cách chữ "CỘNG" 0,21 cm, không còn lề âm.
 - Máy kiểm: R30 trong `qa_rules.py` (FAIL khi bảng đầu trang có lề đoạn âm), file lỗi `tests/fail/r30-trich-yeu-le-am.docx`; `scripts/noi_o_trich_yeu.py --check`.
+
+### L019 — 01/12/2026 — Tiêu đề "Phần" viết liền một dòng như đoạn thân, không theo Phụ lục I Nghị định 30
+- Lỗi: báo cáo bố cục theo phần ghi "PHẦN THỨ NHẤT. <TIÊU ĐỀ>" liền một đoạn, căn đều hai bên, lùi đầu dòng như đoạn thân, số thứ tự viết bằng chữ; khi rà soát bản người dùng gửi đã không phát hiện.
+- Cách đúng: theo điểm đ khoản 5 Mục II Phần I Phụ lục I Nghị định 30/2020/NĐ-CP — từ "Phần" và số thứ tự La Mã ("Phần I", "Phần II") đứng riêng một dòng, canh giữa, chữ in thường, đứng, đậm; tiêu đề của phần ở dòng ngay dưới, canh giữa, chữ in hoa, đứng, đậm; không lùi đầu dòng. Văn bản khác dẫn chiếu cũng ghi "Phần I", "Phần II". Áp dụng tương tự cho "Chương".
+- Ví dụ: "Phần I" (dòng 1) / "THÔNG TIN PHỤC VỤ CÔNG TÁC KIỂM TRA…" (dòng 2), cả hai canh giữa, đậm.
+- Máy kiểm: chưa có (loại N); khi rà file người dùng gửi phải soi các đoạn mở đầu bằng "PHẦN", "CHƯƠNG".

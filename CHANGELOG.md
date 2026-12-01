@@ -1,3 +1,7 @@
+## 01/12/2026 (lần 2) — vbhc-vn 2.44.3 — Sổ lỗi L019: trình bày tiêu đề "Phần"
+
+- **vbhc-vn 2.44.3**: ghi L019 — "Phần I", "Phần II" đứng riêng một dòng canh giữa, tiêu đề in hoa đậm ở dòng dưới (Phụ lục I Nghị định 30/2020/NĐ-CP); không viết "PHẦN THỨ NHẤT. …" liền đoạn thân.
+
 ## 01/12/2026 — kccn-sct-vn 1.74.0 — Bản gốc Nghị định 35/2022/NĐ-CP và các văn bản sửa đổi; khu công nghiệp sinh thái
 
 - **kccn-sct-vn 1.74.0**: lưu bản gốc (Word, PDF, `.txt`) NĐ 35/2022/NĐ-CP, NĐ 70/2023/NĐ-CP, NĐ 129/2025/NĐ-CP; ref 62 — bảng đối chiếu văn bản sửa đổi, tiêu chí khu công nghiệp sinh thái (Điều 37), trách nhiệm cơ sở dữ liệu của Ban Quản lý (khoản 3, khoản 5 Điều 36), cách phân vai Sở và Ban.

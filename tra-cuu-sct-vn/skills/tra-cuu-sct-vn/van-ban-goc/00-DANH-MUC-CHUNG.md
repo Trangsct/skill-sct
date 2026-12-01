@@ -7,7 +7,7 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 400 văn bản gốc (400 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 401 văn bản gốc (401 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
@@ -40,6 +40,7 @@ Thống kê: 400 văn bản gốc (400 có bản .txt) ở 20 plugin; 30 văn b�
 | 3556/QĐ-UBND | 30/09/2026 | ban hanh Quy che du lieu TNMT | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/tinh/QD-3556-QD-UBND-30-9-2026-ban-hanh-Quy-che-du-lieu-TNMT.pdf` | có |
 | — | 30/09/2026 | Quy che kem QD 3556 QD UBND 30 9 2026 du lieu TNMT | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/tinh/Quy-che-kem-QD-3556-QD-UBND-30-9-2026-du-lieu-TNMT.pdf` | có |
 | 9387/UBND-KT | 15/09/2026 | UBND tinh trien khai CTr 104 giao So NNMT | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/dang/CV-9387-UBND-KT-15-9-2026-UBND-tinh-trien-khai-CTr-104-giao-So-NNMT.pdf` | có |
+| 54/2026/TT-BCT | 15/09/2026 | Khai thac khai thac tan thu thu hoi khoang san | qlks-sct-vn | `qlks-sct-vn/skills/qlks-sct-vn/van-ban-goc/2026.09.15-54.2026.TT.BCT-Khai-thac-khai-thac-tan-thu-thu-hoi-khoang-san.docx` | có |
 | 356/2026/NĐ-CP | 14/09/2026 | Bai bo mot so nghi dinh cua Chinh phu | vbhc-vn | `vbhc-vn/skills/vbhc-vn/van-ban-goc/2026.09.14-356.2026.ND.CP-Bai-bo-mot-so-nghi-dinh-cua-Chinh-phu.txt` | có |
 | 50/2026/TT-BCT | 13/09/2026 |  | sct-laocai-org-vn | `sct-laocai-org-vn/skills/sct-laocai-org-vn/van-ban-goc/2026.09.13-TT-50-2026-TT-BCT.pdf` | có (OCR) |
 | 351/2026/NĐ-CP | 11/09/2026 |  | sct-laocai-org-vn | `sct-laocai-org-vn/skills/sct-laocai-org-vn/van-ban-goc/2026.09.11-ND-351-2026-ND-CP.pdf` | có |

@@ -4,7 +4,9 @@
 - Nạo vét lòng hồ thuỷ điện kết hợp thu hồi cát, sỏi → reference **17**
 - Thu hồi đất đá thải mỏ, quặng đuôi, khoáng sản đi kèm trong mỏ đang hoạt động (apatit, cao lanh, đá hoa…) → reference **18**
 
-**Căn cứ gốc:** Điều 75, Điều 76 Luật ĐC&KS 54/2024 (sửa bởi Luật 147/2025); Mục 9 Chương IV NĐ 193/2025/NĐ-CP (Điều 96, 97, 98), sửa bởi NĐ 21/2026/NĐ-CP; Điều 21 và Phụ lục III TT 36/2025/TT-BNNMT (VBHN 63/VBHN-BNNMT ngày 08/6/2026).
+**Căn cứ gốc:** Điều 75, Điều 76 Luật ĐC&KS 54/2024 (sửa bởi Luật 147/2025); Mục 9 Chương IV NĐ 193/2025/NĐ-CP (Điều 96, 97, 98), sửa bởi NĐ 21/2026/NĐ-CP; **từ 15/9/2026: Điều 16, 22, 23 và Phụ lục IV, V Thông tư 54/2026/TT-BCT ngày 15/9/2026 (reference `31`)**. Điều 21 và Phụ lục III TT 36/2025/TT-BNNMT (VBHN 63/VBHN-BNNMT ngày 08/6/2026) là lịch sử — chỉ dùng đọc hồ sơ nộp trước 15/9/2026.
+
+> **Cập nhật 01/12/2026:** từ 15/9/2026 (NQ 66.25/2026/NQ-CP) Sở Công Thương là cơ quan thẩm định hồ sơ đăng ký thu hồi khoáng sản thuộc thẩm quyền Chủ tịch UBND tỉnh (thay Sở NN&MT ở các mục dưới); mẫu hồ sơ theo **Phụ lục IV TT 54/2026/TT-BCT**: mẫu 01 (điểm a), **mẫu 02 (mọi trường hợp còn lại, gồm thi công dự án đầu tư, nạo vét)**, mẫu 03 (đề nghị sử dụng khoáng sản đã tập kết), mẫu 04 (báo cáo kèm mẫu 01), mẫu 05 (giấy xác nhận); báo cáo định kỳ thu hồi mẫu 06 Phụ lục V. Thời hạn thẩm định theo khoản 2 Điều 98 NĐ 193 **sửa bởi NĐ 21/2026**: 01 ngày làm việc kiểm tra hồ sơ; 05 ngày làm việc tọa độ, thực địa; **21 ngày làm việc** thẩm định khối lượng; 05 trình; 07 ký; 05 thông báo (bảng mục V dưới là bản NĐ 193 gốc, lịch sử).
 
 ---
 
@@ -153,7 +155,9 @@ Hồ sơ (khoản 1 Điều 98):
 
 ---
 
-## VII. BỘ MẪU PHỤ LỤC III TT 36/2025/TT-BNNMT (Điều 21, sửa bởi Điều 7 và khoản 4 Điều 9 TT 04/2026)
+## VII. BỘ MẪU PHỤ LỤC III TT 36/2025/TT-BNNMT (Điều 21, sửa bởi Điều 7 và khoản 4 Điều 9 TT 04/2026) — LỊCH SỬ, trước 15/9/2026
+
+> Từ 15/9/2026 dùng Phụ lục IV TT 54/2026/TT-BCT — bảng đối chiếu tại reference `31` mục II.
 
 **Toàn văn 7 mẫu: reference `19`.** Tra nhanh:
 

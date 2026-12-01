@@ -1,3 +1,7 @@
+## 01/12/2026 (lần 8) — qlks-sct-vn 2.15.0 — Thông tư 54/2026/TT-BCT (khai thác, thu hồi khoáng sản)
+
+- **qlks-sct-vn 2.15.0**: lưu bản gốc (Word, PDF, `.txt`) Thông tư 54/2026/TT-BCT ngày 15/9/2026; ref 31 mới — mẫu hồ sơ thu hồi khoáng sản Phụ lục IV (mẫu 02 chép lại), báo cáo định kỳ mẫu 06 Phụ lục V, đối chiếu với Phụ lục III TT 36/2025 (lịch sử); ref 16 cập nhật căn cứ mẫu và thời hạn NĐ 21/2026; ref 25 sửa thẩm quyền đăng ký thu hồi vụ KCN Phú Xuân.
+
 ## 01/12/2026 (lần 7) — vbhc-vn 2.45.1 — Khối ký: chỉ câu kết đi cùng, mức dư 3 dòng x số trang
 
 - **vbhc-vn 2.45.1**: `giu_khoi_ky.py` chỉ giữ câu kết + dòng trống đi cùng khối ký (bản 2.45.0 khóa cả mục cuối làm Word để trống nửa trang — Bạn chỉ ra 01/12/2026); mức dư tối thiểu trên trang ký = 3 dòng x số trang. Sổ lỗi L021 bổ sung.

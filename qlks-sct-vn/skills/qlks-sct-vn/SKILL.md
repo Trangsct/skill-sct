@@ -100,7 +100,7 @@ Cơ quan tham mưu cho Chủ tịch UBND tỉnh ở các dòng "Chủ tịch UBN
 
 **9. Nguồn thu đóng góp từ tổ chức, cá nhân khai thác khoáng sản trong đầu tư công** — reference `15` (nguồn: **QĐ 2390/QĐ-UBND ngày 09/7/2026** về kế hoạch đầu tư công trung hạn 2026-2030, Biểu số 04). Tổng nguồn cả giai đoạn **1.594.379 triệu đồng**; đã phân bổ **257.448** cho 03 dự án (đường T2 và đường T12, T19 trong KCN Tằng Loỏng — 70.000; đường dọc sông Hồng Bản Vược – Y Tý — 187.448); **còn 1.336.931 chưa phân bổ**. Dùng khi: trả lời nguồn thu này được chi vào đâu, đề xuất bố trí vốn hạ tầng nơi có hoạt động khoáng sản, soạn báo cáo về nghĩa vụ đóng góp và hiệu quả sử dụng. Gọi đúng tên nguồn, không lẫn với thuế tài nguyên / tiền cấp quyền khai thác.
 
-**10. THU HỒI KHOÁNG SẢN — hoàn thiện trọn bộ hồ sơ** — references `16` (trục chung), `17` (nạo vét lòng hồ thuỷ điện thu hồi cát sỏi), `18` (đất đá thải mỏ, quặng đuôi, KS đi kèm), `19` (toàn văn 7 mẫu Phụ lục III); mẫu `07`, `08`; checklist `checklist-ho-so-thu-hoi-khoang-san.md`; 10 văn bản thật tại `vi-du-thuc-te/`.
+**10. THU HỒI KHOÁNG SẢN — hoàn thiện trọn bộ hồ sơ** — references `31` (**TT 54/2026/TT-BCT: mẫu hồ sơ Phụ lục IV từ 15/9/2026**, thay Phụ lục III TT 36/2025), `16` (trục chung), `17` (nạo vét lòng hồ thuỷ điện thu hồi cát sỏi), `18` (đất đá thải mỏ, quặng đuôi, KS đi kèm), `19` (toàn văn 7 mẫu Phụ lục III); mẫu `07`, `08`; checklist `checklist-ho-so-thu-hoi-khoang-san.md`; 10 văn bản thật tại `vi-du-thuc-te/`.
 
 Ba câu phải trả lời trước mọi việc: (i) đây là **thu hồi** (giấy xác nhận đăng ký) chứ không phải **khai thác/khai thác tận thu** (giấy phép); (ii) thuộc điểm nào của khoản 1 Điều 75 → quyết định luồng **Điều 97** (trong dự án đầu tư khai thác KS) hay **Điều 98** (nạo vét, xây dựng công trình, đất ở, đóng cửa mỏ) NĐ 193/2025; (iii) khoáng sản thu hồi **dùng cho chính dự án** (không phải đăng ký, chỉ cập nhật báo cáo định kỳ) hay **cung cấp cho dự án khác** (phải đăng ký). Thẩm quyền cấp giấy xác nhận: **Chủ tịch UBND cấp tỉnh** (SNNMT tham mưu), riêng đất ở - đất nông nghiệp là **Chủ tịch UBND cấp xã**. Từ 01/01/2026 (khoản 23 Điều 1 Luật 147/2025): chỉ còn **một** trường hợp miễn đăng ký (dùng cho chính dự án — điểm a khoản 4 Điều 75), và **nhà thầu thi công** được cấp giấy xác nhận nếu chủ đầu tư, nhà đầu tư không có nhu cầu thu hồi và có văn bản chấp thuận.
 
@@ -222,6 +222,9 @@ references/   01 khung pháp lý + GATE · 02 phân vai · 03 phân nhóm + th�
                  trương đầu tư (NĐ 96/2026); góp ý 03 TT kỹ thuật thăm dò hạn 30/11; Sảng Pả hạn 30/11
               29 RANH GIỚI 123 khu vực quy hoạch khoáng sản nhóm I (KMZ 25/11/2026, 09 sơ đồ):
                  tệp, cách dùng (rà chồng lấn dự án, CCN, khu đấu giá), 10 khu vực lệch Phụ lục VI
+              31 THÔNG TƯ 54/2026/TT-BCT (15/9/2026): khai thác, khai thác tận thu, thu hồi khoáng sản — Điều 16
+                 (báo cáo trước 15/02), Điều 22 + Phụ lục IV (mẫu 01–05 thu hồi; mẫu 02 chép lại), Điều 24 chuyển tiếp;
+                 đối chiếu với Phụ lục III TT 36/2025 (lịch sử); vụ mẫu KCN Minh Quân mở rộng 01/12/2026
               30 DỰ THẢO trình phê duyệt điều chỉnh Quy hoạch khoáng sản nhóm I (bản 10/2026, chưa ký) —
                  bản trỏ: phần Lào Cai của 06 Phụ lục (trữ lượng, thăm dò, khai thác, chế biến, tọa độ
                  149 khu vực, 1.433 điểm) nằm ở quy-hoach-ct-vn reference 16

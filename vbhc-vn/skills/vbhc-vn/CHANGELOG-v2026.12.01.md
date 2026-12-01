@@ -5,3 +5,7 @@
 # vbhc-vn 2.44.4 — 01/12/2026
 
 - Sổ lỗi tự ghi L020: tiêu đề "Phần" trình bày theo Phụ lục I Nghị định 30/2020/NĐ-CP.
+
+# vbhc-vn 2.45.0 — 01/12/2026 — Khóa khối ký, trang ký dư tối thiểu 3 dòng
+
+- Sổ lỗi tự ghi L021: bản dựng kiểm tra vừa khít trang thì mở bằng Word khối ký nhảy trang (Bạn chỉ ra 01/12/2026). `scripts/giu_khoi_ky.py` (mới) khóa khối ký và đo khoảng dư; `kiem_tra_truoc_khi_giao.py --tu-sua` tự khóa, mục 4 báo `[FAIL KHOIKY]` khi dư dưới 3 dòng. Checklist rà soát dòng 6a; SKILL.md Nhóm H.

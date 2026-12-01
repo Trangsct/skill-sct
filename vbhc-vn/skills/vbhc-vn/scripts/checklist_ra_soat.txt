@@ -16,6 +16,8 @@ A. HÌNH THỨC (máy sửa được — Claude tự sửa bằng script, chạy
     của khối Nơi nhận; không co khối ký để ép văn bản vừa trang.                                      [3]  Bạn chốt 17/10/2026, H13
  6. Không có trang trống hoặc khoảng trắng lớn do tách trang sai; không trang nào kết bằng đề mục rồi
     bỏ trắng; khối ký không gãy trang.                                                               [4]  Nhóm F, H
+ 6a. Trang có khối ký còn dư tối thiểu 3 dòng dưới tên người ký trên bản dựng kiểm tra (Word ngắt dòng lệch
+    LibreOffice, bản vừa khít sẽ nhảy trang); khối ký đã khóa bằng scripts/giu_khoi_ky.py.            [4]  Bạn chốt 01/12/2026, L021
  7. Ngày tháng: ngày nhỏ hơn 10 và tháng 01, 02 có số 0 phía trước; tháng 3 đến 12 không có số 0.      [6]  NĐ 30/2020 Phụ lục I
  8. Bảng: nền trắng, không tô màu; mọi ô căn giữa theo chiều dọc, kể cả dòng tiêu đề lặp.              [7]  Quy tắc 24, cong-thuc-thuc-chien
  9. Không còn dấu vết chỉnh sửa: theo dõi thay đổi, chú thích, chữ "bản cũ", "điều chỉnh" sót từ

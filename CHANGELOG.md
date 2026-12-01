@@ -1,3 +1,7 @@
+## 01/12/2026 (lần 6) — vbhc-vn 2.45.0 — Khóa khối ký, trang ký dư tối thiểu 3 dòng (L021)
+
+- **vbhc-vn 2.45.0**: `scripts/giu_khoi_ky.py` (mới) khóa khối Nơi nhận - ký không gãy, không nhảy trang và đo số dòng dư dưới tên người ký; `kiem_tra_truoc_khi_giao.py --tu-sua` tự khóa, thêm mục 4 `[FAIL KHOIKY]` khi trang ký dư dưới 3 dòng (bản dựng vừa khít thì mở bằng Word khối ký nhảy trang — Bạn chỉ ra 01/12/2026). Sổ lỗi L021, checklist dòng 6a.
+
 ## 01/12/2026 (lần 5) — dacn-sct-vn 1.17.0, qlks-sct-vn 2.14.2 — Thông báo 1244-TB/TU (kết luận Thường trực Tỉnh ủy làm việc với Sở Công Thương)
 
 - **dacn-sct-vn 1.17.0**: ref 21 — phần ngoài khu, cụm công nghiệp của TB 1244-TB/TU ngày 11/11/2026: hạn chế kèm số liệu, nhiệm vụ có mốc (172 giấy phép khai thác, Hồ Bốn 2, Lán Bò, 16 thôn bản, Kim Thành, giải ngân 100%), kiến nghị (XNK 2026 4.171 triệu USD, thanh tra 02 dự án, cát bão số 10). Phần KCN, CCN giữ ở kccn ref 57.

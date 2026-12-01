@@ -314,8 +314,9 @@
     },
     "NĐ 35/2022": {
       "ngay_ban_hanh": "2022-05-28",
+      "ngay_hieu_luc": "2022-07-15",
       "bi_sua_doi_boi": "NĐ 70/2023; NĐ 129/2025; NĐ 178/2025",
-      "ghi_chu": "Quản lý KCN, KKT — Đ7, 13, 40, 53, 57, 68 do Bộ Công Thương thực hiện từ 15/9/2026 (NQ 66.25 Điều 2)"
+      "ghi_chu": "Quản lý KCN, KKT — Đ7, 13, 40, 53, 57, 68 do Bộ Công Thương thực hiện từ 15/9/2026 (NQ 66.25 Điều 2); bản gốc kccn-sct-vn, bảng đối chiếu sửa đổi ref 62; Bộ Tài chính có dự thảo thay thế (10/2025), chưa thấy ban hành tại 01/12/2026"
     },
     "NĐ 351/2026": {
       "ngay_ban_hanh": "2026-09-11",
@@ -462,6 +463,18 @@
       "ngay_ban_hanh": "2026-09-28",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=5E69FD2E88F30E74E06339FE280A4CDB&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Phê duyệt Quy hoạch chung xã Chiềng Ken, tỉnh Lào Cai"
     },
+    "QĐ 102/2026/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E76C061A0850FAE06347FE280A9E0E&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy định tiêu chuẩn, nhiệm vụ và việc quản lý, sử dụng, đào tạo, bồi d"
+    },
+    "QĐ 104/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-20",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60B73AF8E1273BB2E06348FE280AA823&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định phân cấp thẩm quyền quyết định tiêu chuẩn, định mức diện tích chuyên dùng của c"
+    },
+    "QĐ 105/2026/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-27",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61509860C60059A1E06348FE280AEB7F&t=0&hxl=; chưa kiểm ngày hiệu lực; Quy định chính sách miễn, giảm tiền thuê nhà cho các đối tượng ưu tiên trên địa bàn tỉnh L"
+    },
     "QĐ 1050/QĐ-UBND": {
       "ngay_ban_hanh": "2026-05-20",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-360-xem?documentId=15854527; chưa kiểm ngày hiệu lực; QĐ Xử phạt vi phạm hành chính về an toàn thực phẩm (Cao Minh Tuấn)"
@@ -534,6 +547,10 @@
     "QĐ 117/QĐ-UBND": {
       "ngay_ban_hanh": "2026-01-16",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=10847534&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Ủy quyền cho Giám đốc Sở Công Thương thực hiện một số nhiệm vụ, quyền hạn của Ủ"
+    },
+    "QĐ 1174/QĐ-BCH": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609ADACF2A0D3557E06348FE280A70FF&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định phê duyệt kế hoạch tập huấn các chức vụ chỉ huy dân quân tự vệ năm 2027"
     },
     "QĐ 1192/QĐ-UBND": {
       "ngay_ban_hanh": "2026-11-13",
@@ -806,6 +823,10 @@
       "ngay_ban_hanh": "2026-05-24",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16095530&t=0&hxl=; chưa kiểm ngày hiệu lực; QĐ Về việc công bố Danh mục thủ tục hành chính mới phân cấp lĩnh vực biến đổi khí hậu thuộ"
     },
+    "QĐ 1820/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-26",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6138B6554450550EE06347FE280A979C&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Thành tổ tiếp nhận vật chứng, tài sản tạm giữ tịch thu, sung quỹ nhà nước tại M"
+    },
     "QĐ 1825/QĐ-UBND": {
       "ngay_ban_hanh": "2026-05-25",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-360-xem?documentId=16254908; chưa kiểm ngày hiệu lực; Quyết định phê duyệt phương án nổ mìn tại công trình thủy điện Ngòi Nhù 1A, xã Chiềng Ken,"
@@ -817,6 +838,10 @@
     "QĐ 1850/QĐ-UBND": {
       "ngay_ban_hanh": "2026-05-27",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-360-xem?documentId=16280532; chưa kiểm ngày hiệu lực; Bãi bỏ Quyết định số 1216/QĐ-UBND ngày 12/7/2023 của Uỷ ban nhân dân tỉnh Yên Bái chấp thu"
+    },
+    "QĐ 1858/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-18",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60A27737B2110484E06347FE280AD433&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Về việc thành lập Hội đồng thẩm định phương án giá dịch vụ sử dụng diện tích bá"
     },
     "QĐ 1864/QĐ-UBND": {
       "ngay_ban_hanh": "2026-05-27",
@@ -848,6 +873,10 @@
     "QĐ 1954/QĐ-UBND": {
       "ngay_ban_hanh": "2026-06-03",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-360-xem?documentId=16359138; chưa kiểm ngày hiệu lực; Về việc điều chỉnh Quyết định thành lập Cụm công nghiệp Y Can."
+    },
+    "QĐ 1964/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-18",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C81BEE4C12E26E06348FE280A3361&t=0&hxl=; chưa kiểm ngày hiệu lực; QĐ Phê duyệt Phương án Bảo vệ đập, hồ chứa Công trình thuỷ điện Bản Xèo, xã Bản Xèo, tỉnh"
     },
     "QĐ 1968/QĐ-UBND": {
       "ngay_ban_hanh": "2026-06-04",
@@ -1315,6 +1344,10 @@
       "ngay_ban_hanh": "2026-08-20",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17203949; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Phê duyệt kết quả trúng đấu giá quyền khai thác khoáng sản mỏ cát, sỏi trên sôn"
     },
+    "QĐ 2946/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-18",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6088310AA800C21EE06347FE280A3093&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Về việc kiện toàn Ban Chỉ đạo chống buôn lậu, gian lận thương mại và hàng giả x"
+    },
     "QĐ 2947/QĐ-UBND": {
       "ngay_ban_hanh": "2026-08-20",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17207479; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Về việc điều chỉnh phân công nhiệm vụ đối với Ủy viên Ủy ban nhân dân tỉnh Lào"
@@ -1435,6 +1468,10 @@
       "ngay_ban_hanh": "2026-08-27",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17294551; chưa kiểm ngày hiệu lực; V/v phê duyệt chủ trương đầu tư dự án Khu tái định cư Phú Xuân, xã Gia Phú, tỉnh Lào Cai"
     },
+    "QĐ 3115/QĐ-BCT": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=612BD3F2FD33CE8CE06348FE280A70EE&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định về việc thành lập Đoàn kiểm tra điều kiện cấp Giấy xác nhận đủ điều kiện làm th"
+    },
     "QĐ 3116/QĐ-UBND": {
       "ngay_ban_hanh": "2026-08-27",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17302725; chưa kiểm ngày hiệu lực; Quyết định giải thể Hội đồng đánh giá lựa chọn chủ đầu tư hạ tầng CCN Bản Phung."
@@ -1447,13 +1484,29 @@
       "ngay_ban_hanh": "2026-08-28",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17375079; chưa kiểm ngày hiệu lực; Phê duyệt điều chỉnh dự án Dự án Quỹ đất dân cư khu vực tổ 12, phường Yên Ninh, thành phố"
     },
+    "QĐ 3127/QĐ-BCT": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60F3A5920CC7F9E5E06347FE280A25F2&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định về việc công bố thủ tục hành chính được sửa đổi, bổ sung lĩnh vực cụm công nghi"
+    },
+    "QĐ 3142/QĐ-BCT": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611CACCF0166E721E06348FE280A1776&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định về việc phê duyệt Kế hoạch triển khai “Ngày Thương mại điện tử quốc gia 12/12 v"
+    },
     "QĐ 3152/QĐ-UBND": {
       "ngay_ban_hanh": "2026-08-31",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17335005; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy chế làm việc của Hội đồng An toàn, vệ sinh lao động tỉnh Lào Cai"
     },
+    "QĐ 3159/QĐ-BCT": {
+      "ngay_ban_hanh": "2026-11-27",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=614247C11DFCCBD3E06348FE280AF260&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định ban hành Kế hoạch của Bộ Công Thương triển khai Nghị quyết số 282/NQ-CP ngày 22"
+    },
     "QĐ 3167/QĐ-UBND": {
       "ngay_ban_hanh": "2026-09-03",
       "ghi_chu": "nguồn Data360X https://csdlvb.laocai.gov.vn/van-ban-den/detail/?id=17338426; chưa kiểm ngày hiệu lực; QĐ điều chỉnh thành viên Tổ công tác liên ngành xây dựng, điều chỉnh Bảng giá tính thuế tà"
+    },
+    "QĐ 3172/QĐ-BCT": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=617476A2119B5BA4E06347FE280AB9DE&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định về việc ban hành Phương án bảo đảm nguồn cung điện phục vụ trung tâm dữ liệu, h"
     },
     "QĐ 3176/QĐ-UBND": {
       "ngay_ban_hanh": "2026-09-04",
@@ -1684,6 +1737,10 @@
     "QĐ 3608/QĐ-UBND": {
       "ngay_ban_hanh": "2026-10-02",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=17678528&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án: Kè chống sạt lở bờ sông Chảy, suối Ràng bảo vệ khu dân cư xã B"
+    },
+    "QĐ 361/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-26",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6126B088147CE178E06347FE280A483B&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định phê duyệt kế hoạch ứng phó sự cố tràn dầu của cơ sở Cửa hàng bán lẻ xăng dầu số"
     },
     "QĐ 3613/QĐ-UBND": {
       "ngay_ban_hanh": "2026-10-02",
@@ -2252,22 +2309,198 @@
       "ngay_ban_hanh": "2026-11-18",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60833F80F5193D06E06347FE280A5131&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định phê duyệt Kế hoạch đấu giá quyền khai thác khoáng sản làm vật liệu xây dựng và"
     },
+    "QĐ 4321/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6096D823FFEE8186E06348FE280A1D3B&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt kết quả thẩm định Báo cáo đánh giá tác động môi trường của Dự án Khai thác đá là"
+    },
     "QĐ 433/QĐ-UBND": {
       "ngay_ban_hanh": "2026-02-12",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11568938&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc phê duyệt quy trình nội bộ trong giải quyết thủ tục hành chính trong lĩnh vực hóa"
+    },
+    "QĐ 4335/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C8C4C66852E00E06347FE280A88EE&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Đường đi thôn Mù Cao (đoạn 2), xã Phình Hồ, tỉnh Lào Cai"
+    },
+    "QĐ 4338/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C33DCE747F665E06347FE280AAECC&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Cầu Yên Phú, xã Xuân Ái, tỉnh Lào Cai"
+    },
+    "QĐ 4340/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C36CB6E880D38E06347FE280A3AED&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt thông tin dự án đầu tư kinh doanh Dự án Trường mầm non Hoa Sen"
+    },
+    "QĐ 4342/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C3921105D087DE06347FE280AB57C&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Về việc giao chi tiết kế hoạch đầu tư công trung hạn vốn ngân sách trung ương g"
+    },
+    "QĐ 4346/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C352D1C9E0D0CE06347FE280AD1E2&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định chấp thuận điều chỉnh chủ trương đầu tư dự án Thủy điện Nậm Sài"
+    },
+    "QĐ 4347/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C8A6570172DF4E06347FE280A25EF&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định chấp thuận điều chỉnh chủ trương đầu tư dự án Thủy điện Bản Hồ"
+    },
+    "QĐ 4349/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C82556D582E0EE06347FE280ACE21&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Đường Lao Chải đi Háng Gàng, xã Lao Chải, tỉnh Lào Cai"
+    },
+    "QĐ 4350/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-19",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=609C8117085B2D40E06348FE280A340F&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Mở rộng, cải tạo tuyến đường từ Ngã 3 Minh An, xã Y Can cũ thôn"
+    },
+    "QĐ 4355/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-20",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60AB62C12A46F444E06347FE280A4E53&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt Quy hoạch chung đô thị liên phường (gồm các phường: Nghĩa Lộ, Trung Tâm, Cầu Thi"
+    },
+    "QĐ 4360/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-20",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60CA920B4201EB49E06348FE280AD2D1&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố Danh mục thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực người có"
+    },
+    "QĐ 4361/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-20",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60CA98DE32D9AE40E06347FE280A0825&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt dự án đầu tư xây dựng công trình Cải tạo, sửa chữa nền, mặt đường đường Văn Chấn"
+    },
+    "QĐ 4365/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-22",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60DDDB9AE2F27AA2E06348FE280A3406&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Kiện toàn Hội đồng xét duyệt địa bàn cấp xã không ma túy và đề nghị xét duyệt đ"
+    },
+    "QĐ 4368/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E7A5C5389FD043E06348FE280AFB3B&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc phê duyệt quy trình nội bộ giải quyết thủ tục hành chính trong lĩnh vực đầu tư tại"
+    },
+    "QĐ 4369/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60ED20589E4A8372E06348FE280A12AF&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định: Về việc công nhận đội ngũ Tập huấn viên cấp tỉnh bồi dưỡng nghiệp vụ hòa giải"
+    },
+    "QĐ 4370/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E7B7E622E74BDDE06347FE280A20A3&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt phương án tái thiết kế quy trình thủ tục hành chính (đặc thù) dựa trên dữ liệu t"
+    },
+    "QĐ 4371/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E7A561B943D58FE06348FE280AAF48&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố Danh mục thủ tục hành chính mới ban hành trong lĩnh vực lao động, tiền lươ"
+    },
+    "QĐ 4372/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60E7AE2D8FAB52E6E06347FE280A5C48&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố Danh mục thủ tục hành chính mới ban hành; bãi bỏ trong lĩnh vực việc làm t"
+    },
+    "QĐ 4374/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-23",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=60ED183C66A41C36E06347FE280A8334&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Cầu Tu San 2, thôn Tu San, xã Nậm Có, tỉnh Lào Ca"
     },
     "QĐ 438/QĐ-UBND": {
       "ngay_ban_hanh": "2026-02-12",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11569299&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố Danh mục thủ tục hành chính được sửa đổi, bổ sung; thay thế trong lĩnh vực"
     },
+    "QĐ 4389/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61152CACC95579BCE06348FE280A95C9&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư dự án thủy điện Si"
+    },
     "QĐ 439/QĐ-UBND": {
       "ngay_ban_hanh": "2026-02-12",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11569545&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố Danh mục thủ tục hành chính mới ban hành, thủ tục hành chính được sửa đổi,"
+    },
+    "QĐ 4392/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6116764849E50171E06348FE280A9F2C&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư dự án thủy điện Nậ"
+    },
+    "QĐ 4394/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61166D720D4C4954E06347FE280AC8D3&t=0&hxl=; chưa kiểm ngày hiệu lực; V/v phê duyệt chủ trương đầu tư dự án Khu tái định cư Khe Hỏa, xã Tân Hợp"
+    },
+    "QĐ 4395/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611675286B8648F9E06347FE280A03B7&t=0&hxl=; chưa kiểm ngày hiệu lực; V/v phê duyệt chủ trương đầu tư dự án Mở rộng khu tái định cư thôn 3, xã Bát Xát"
+    },
+    "QĐ 4396/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611674F82A41019EE06348FE280A0E08&t=0&hxl=; chưa kiểm ngày hiệu lực; V/v phê duyệt chủ trương đầu tư dự án Khu tái định cư Khu công nghiệp Minh Quân"
+    },
+    "QĐ 4397/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61166EC3AC4B4905E06347FE280ADD3F&t=0&hxl=; chưa kiểm ngày hiệu lực; V/v phê duyệt chủ trương đầu tư dự án Khu tái định cư Cụm công nghiệp Âu Lâu"
     },
     "QĐ 44/2021/QĐ-UBND": {
       "ngay_ban_hanh": "2021-08-11",
       "bi_thay_the_boi": "QĐ 3556/QĐ-UBND (bãi bỏ từ 30/9/2026)",
       "ghi_chu": "Quy chế dữ liệu TNMT tỉnh Lào Cai cũ — đã bãi bỏ"
+    },
+    "QĐ 4400/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611527C3CD2BBBE4E06347FE280ADD51&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Cầu bản Xa (đường Thanh Niên - Phù Nham), phường Trung Tâm"
+    },
+    "QĐ 4401/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611525F1BAF0BBD9E06347FE280AAFCB&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư dự án thủy điện Ch"
+    },
+    "QĐ 4402/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611528761C6ABBCDE06347FE280A2AB4&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Cầu Quăn Rẹ 1, xã Nghĩa Tâm, tỉnh Lào Cai"
+    },
+    "QĐ 4403/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=611498C56CCF6CFDE06347FE280A4567&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Cầu Trung Thành, xã Mường Lai"
+    },
+    "QĐ 4406/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-25",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6114F6F3150EA717E06347FE280A3F50&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Về việc đính chính Quyết định số 94/2026/QĐ-UBND ngày 27/10/2026 của Ủy ban nhâ"
+    },
+    "QĐ 4407/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-26",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=612575F8E2B35CF4E06347FE280ABE84&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định: Về việc công nhận và trao giải thưởng Cuộc thi trực tuyến “Tìm hiểu pháp luật"
+    },
+    "QĐ 4411/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-26",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61292F949BC641D2E06347FE280A59F6&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố thủ tục hành chính nội bộ mới ban hành giữa cơ quan hành chính nhà nước tr"
+    },
+    "QĐ 4414/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-26",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=612AB0DEE31B5536E06348FE280AF548&t=0&hxl=; chưa kiểm ngày hiệu lực; Điều chỉnh chỉ tiêu “số lượng nhà ở xã hội xây mới” tại Quyết định số 2336/QĐ-UBND ngày 12"
+    },
+    "QĐ 4420/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-27",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6139C6490BD5F41CE06348FE280A1F1F&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Về việc phê duyệt bổ sung di tích vào Danh mục kiểm kê di tích lịch sử - văn hó"
+    },
+    "QĐ 4430/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-27",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=613D1E307FA394BCE06348FE280A378B&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt dự án Xây dựng cầu bê tông cốt thép qua ngầm tràn Nậm Đông (đường từ Nghĩa Lộ đi"
+    },
+    "QĐ 4439/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-27",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=615096340A7C57D3E06348FE280A9D6A&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Phê duyệt Phương án Ứng phó với tình huống khẩn cấp đập, hồ chứa Công trình thủ"
+    },
+    "QĐ 4451/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61744FDC043B7683E06348FE280AF037&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định Phân bổ kế hoạch đầu tư công trung hạn giai đoạn 2026-2030 nguồn vốn ngân sách"
+    },
+    "QĐ 4452/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=617450CF633D767FE06348FE280A35A2&t=0&hxl=; chưa kiểm ngày hiệu lực; Về chủ trương đầu tư dự án Khắc phục, sửa chữa mặt đường từ thôn Suối Xuân đi trụ sở xã Tà"
+    },
+    "QĐ 4453/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61747DBF0F517847E06348FE280AA37E&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt báo cáo phương pháp luận “Bộ Chỉ số năng lực cạnh tranh cấp sở, ban, ngành và đị"
+    },
+    "QĐ 4456/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61750A7DB4E2A118E06347FE280AD087&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định điều chỉnh, phân bổ kế hoạch đầu tư công năm 2026 - tỉnh Lào Cai"
+    },
+    "QĐ 4457/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61749862D7156740E06347FE280A8AB8&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố Danh mục thủ tục hành chính mới liên quan đến cấp giấy phép xuất khẩu, tạm"
+    },
+    "QĐ 4460/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=617478F0C7985BA6E06347FE280A5FD2&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc công bố danh mục thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực công chứn"
+    },
+    "QĐ 4461/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6174B2B629465C32E06347FE280AC1AB&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt Danh mục thủ tục hành chính (đặc thù) thuộc phạm vi quản lý của các sở: Xây dựng"
+    },
+    "QĐ 4464/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=61750559E9A1A13EE06347FE280A468B&t=0&hxl=; chưa kiểm ngày hiệu lực; Phê duyệt phương án tái thiết kế quy trình thủ tục hành chính (đặc thù) dựa trên dữ liệu t"
     },
     "QĐ 45/QĐ-UBND": {
       "ngay_ban_hanh": "2026-01-30",
@@ -2503,6 +2736,10 @@
     "QĐ 74/2026/QĐ-UBND": {
       "ngay_ban_hanh": "2026-09-14",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=17468100&t=0&hxl=; chưa kiểm ngày hiệu lực; Ban hành Quy định về phạm vi vùng phụ cận và cắm mốc chỉ giới phạm vi bảo vệ công trình th"
+    },
+    "QĐ 743/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-09-21",
+      "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=6060044D9B879C2FE06348FE280A421E&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Về việc Kiện toàn Ban Chỉ đạo chống buôn lậu, gian lận thương mại và hàng giả x"
     },
     "QĐ 744/QĐ-UBND": {
       "ngay_ban_hanh": "2026-03-20",

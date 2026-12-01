@@ -7,13 +7,14 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 399 văn bản gốc (399 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 400 văn bản gốc (400 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
 | Số hiệu | Ngày | Tên | Plugin chủ | Đường dẫn | .txt |
 |---|---|---|---|---|---|
 | 4421/GPMT-UBND | 27/11/2026 | GPMT ha tang CCN Phu Thinh 1 | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2026.11.27-4421.GPMT.UBND-GPMT-ha-tang-CCN-Phu-Thinh-1.pdf` | có |
+| 3127/QĐ-BCT | 23/11/2026 | Cong bo TTHC sua doi thanh lap mo rong cum cong nghiep | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2026.11.23-3127.QD.BCT-Cong-bo-TTHC-sua-doi-thanh-lap-mo-rong-cum-cong-nghiep.docx` | có |
 | 418/2026/NĐ-CP | 20/11/2026 | Sua doi ND 143 2024 bao hiem tai nan lao dong tu nguyen | atvsld-sct-vn | `atvsld-sct-vn/skills/atvsld-sct-vn/van-ban-goc/2026.11.20-418.2026.ND.CP-Sua-doi-ND-143-2024-bao-hiem-tai-nan-lao-dong-tu-nguyen.txt` | có |
 | 415/2026/NĐ-CP | 19/11/2026 | Xu phat VPHC khoa hoc cong nghe chuyen giao cong nghe | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/2026.11.19-415.2026.ND.CP-Xu-phat-VPHC-khoa-hoc-cong-nghe-chuyen-giao-cong-nghe.docx` | có |
 | 412/2026/NĐ-CP | 14/11/2026 | Xu phat VPHC bao ve moi truong | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/moi-truong/2026.11.14-412.2026.ND.CP-Xu-phat-VPHC-bao-ve-moi-truong.txt` | có |

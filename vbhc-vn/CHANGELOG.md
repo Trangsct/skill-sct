@@ -1,3 +1,10 @@
+## [2.45.0] - 01/12/2026 — Khóa khối ký, trang ký dư tối thiểu 3 dòng (L021)
+
+- **Nguồn:** công văn trả lời kiến nghị doanh nghiệp 01/12/2026: bản dựng kiểm tra vừa khít 2 trang, Bạn mở bằng Word thì khối ký nhảy trang; lặp lại nhiều lần trong ngày (Bạn chỉ ra).
+- **scripts/giu_khoi_ky.py (mới):** khóa hàng bảng Nơi nhận - ký (`cantSplit`), `keepNext` cho bảng ký và cụm câu kết; đo số dòng dư dưới tên người ký trên bản dựng PDF, dưới 3 dòng thì không đạt.
+- **scripts/kiem_tra_truoc_khi_giao.py:** `--tu-sua` tự khóa khối ký; thêm mục 4 in khoảng dư, `[FAIL KHOIKY]` làm kết quả FAIL.
+- Sổ lỗi L021; checklist rà soát dòng 6a; SKILL.md Nhóm H, bảng lệnh, GATE cuối. `plugin.json` → 2.45.0.
+
 ## [2.43.0] - 19/11/2026 — Cấm lề đoạn âm ở trích yếu, nới ô bằng lưới bảng (R30, L018)
 
 - **Nguồn:** công văn 19/11/2026, trích yếu nới bằng lề đoạn âm; Phó Giám đốc chuyển PDF bằng Word thì chữ bị che hai bên (Bạn chỉ ra).

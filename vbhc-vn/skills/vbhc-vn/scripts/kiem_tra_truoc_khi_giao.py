@@ -6,6 +6,7 @@ Gộp, chạy một lần:
   1. qa_all.py        — thể thức, nội dung, render PDF, quy tắc R01–R23 (R23: số hiệu văn bản quy phạm có nguồn — GATE 0)
   2. cite_check.py    — số, ngày văn bản viện dẫn khớp sổ đăng ký (LỆCH là lỗi)
   3. ra_soat_doc_lap.py — số đo cho GATE cuối, dùng lại PDF qa_all.py vừa render (không render lần hai)
+  4. giu_khoi_ky.py   — khối ký không gãy, không đứng một mình, trang ký dư tối thiểu 3 dòng (L021, 01/12/2026)
 
     python3 scripts/kiem_tra_truoc_khi_giao.py file.docx
     python3 scripts/kiem_tra_truoc_khi_giao.py file.docx --tu-sua      # tự sửa lỗi hình thức rồi kiểm lại (tối đa 2 vòng)
@@ -35,6 +36,7 @@ from docx import Document  # noqa: E402
 from docx.oxml import OxmlElement  # noqa: E402
 from docx.oxml.ns import qn  # noqa: E402
 
+import giu_khoi_ky  # noqa: E402
 import ra_soat_doc_lap  # noqa: E402
 from cite_check import quet as cite_quet  # noqa: E402
 from qa_rules import Ctx, _la_gp_gcn, _o_noi_nhan, _tt  # noqa: E402
@@ -137,12 +139,13 @@ def tu_sua(path: Path) -> list[str]:
     b = sua_bang(doc)
     c = sua_dong_luu(doc)
     d = sua_khoi_ky(doc)
+    e = giu_khoi_ky.khoa(doc)  # L021 (01/12/2026): khối ký không nhảy, không gãy trang
     doc.save(str(path))
-    if a or b or c or d:  # python-docx lưu lại có thể sinh phông mặc định — chuẩn hóa thêm một lần
+    if a or b or c or d or e:  # python-docx lưu lại có thể sinh phông mặc định — chuẩn hóa thêm một lần
         chuan_hoa_file(path, None, tthc=tthc)
     return [f"chuan_hoa_xuat_ban.py{' --tthc' if tthc else ''}", f"dòng trống sau Kính gửi: {a} chỗ",
             f"ô bảng nền trắng, căn giữa dọc: {b} thuộc tính", f"dòng Lưu thiếu tên chuyên viên (ghi tay CN(Tên), trừ GP/GCN): {0 if tthc else c} chỗ",
-            f"khối Nơi nhận - ký căn trên: {d} ô"]
+            f"khối Nơi nhận - ký căn trên: {d} ô", f"khóa khối ký (cantSplit, keepNext): {e} thuộc tính"]
 
 
 def chay_qa_all(path: Path, final: bool, anh: bool) -> tuple[int, list[str]]:
@@ -208,7 +211,22 @@ def main() -> int:
     n_ht = sum(1 for x in do if x["canh_bao"] and x["muc"].startswith(HINH_THUC))
     n_nd = sum(1 for x in do if x["canh_bao"]) - n_ht
     print(f"  {n_ht} chỗ hình thức, {n_nd} chỗ nội dung cần xem")
-    loi = rc_qa != 0 or bool(lech)
+    print("── 4. giu_khoi_ky.py (khối ký không nhảy trang; trang ký dư tối thiểu 3 dòng — L021) ──")
+    ky = giu_khoi_ky.do(path, pdf if pdf.exists() else None)
+    loi_ky = []
+    if ky["trang_ky"] is None:
+        print("  không đo được (không có bảng Nơi nhận - ký hoặc không dựng được PDF) — soát tay")
+    else:
+        if ky["gay"]:
+            loi_ky.append("khối ký GÃY trang")
+        if ky["mot_minh"] and (ky["tong_trang"] or 1) > 1:
+            loi_ky.append("khối ký đứng một mình đầu trang")
+        if ky["du_dong"] is not None and ky["du_dong"] < 3:
+            loi_ky.append(f"trang ký chỉ dư {ky['du_dong']} dòng — vừa khít, mở bằng Word sẽ nhảy trang: rút thân hoặc dồn trang")
+        print(f"  khối ký trang {ky['trang_ky']}/{ky['tong_trang']}, dư {ky['du_dong']} dòng" + ("" if loi_ky else " — ĐẠT"))
+        for x in loi_ky:
+            print("  [FAIL KHOIKY] " + x)
+    loi = rc_qa != 0 or bool(lech) or bool(loi_ky)
     print(f"\nKẾT QUẢ: {'FAIL' if loi else 'PASS'}  |  thời gian: {time.time() - t0:.1f}s (mục tiêu < 30s)")
     return 1 if loi else 0
 

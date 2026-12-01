@@ -1,3 +1,8 @@
+## 01/12/2026 — kccn-sct-vn 1.74.0 — Bản gốc Nghị định 35/2022/NĐ-CP và các văn bản sửa đổi; khu công nghiệp sinh thái
+
+- **kccn-sct-vn 1.74.0**: lưu bản gốc (Word, PDF, `.txt`) NĐ 35/2022/NĐ-CP, NĐ 70/2023/NĐ-CP, NĐ 129/2025/NĐ-CP; ref 62 — bảng đối chiếu văn bản sửa đổi, tiêu chí khu công nghiệp sinh thái (Điều 37), trách nhiệm cơ sở dữ liệu của Ban Quản lý (khoản 3, khoản 5 Điều 36), cách phân vai Sở và Ban.
+- **registry**: NĐ 35/2022 ghi hiệu lực 15/7/2022.
+
 ## 29/11/2026 (lần 6) — kccn-sct-vn 1.73.0, ho-so-sct-vn — Giấy phép môi trường CCN Phú Thịnh 1
 
 - **kccn-sct-vn 1.73.0**: lưu bản gốc ký số Giấy phép môi trường 4421/GPMT-UBND ngày 27/11/2026 (KT. Chủ tịch UBND tỉnh, PCT Phan Trung Bá) cấp Liên danh Đông Đô – Số 9 Bắc Giang cho hạ tầng CCN Phú Thịnh 1, kèm `.txt`; ref 61 tóm tắt nội dung cấp phép; rule `phu-thinh-1-da-co-gpmt`.

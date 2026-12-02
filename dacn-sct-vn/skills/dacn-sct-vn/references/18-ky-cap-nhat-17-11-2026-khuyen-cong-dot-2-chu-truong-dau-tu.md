@@ -91,16 +91,24 @@ Căn cứ nêu trong cả 08 công văn: **Kế hoạch 219/KH-UBND ngày 13/5/2
 - **Chế độ báo cáo nhà đầu tư** ghi trong cả hai QĐ (nguồn số liệu tiến độ dự án cho sổ này): (i) giám sát, đánh giá đầu tư 6 tháng **trước 10/7**, năm **trước 10/02** — khoản 8, 11 Điều 94 NĐ 19/2026/NĐ-CP, mẫu TT 44/2026/TT-BTC; (ii) hoạt động đầu tư quý **trước ngày 10 tháng đầu quý sau**, năm **trước 31/3 năm sau** — điểm a khoản 2 Điều 47 Luật Đầu tư 2025, khoản 1–3 Điều 94 NĐ 96/2026/NĐ-CP, mẫu TT 55/2026/TT-BTC. (Số hiệu NĐ 19/2026/NĐ-CP, TT 44/2026/TT-BTC dẫn lại từ QĐ — kho chưa có bản gốc.)
 - Hệ quả tăng trưởng: 2027–2029 chỉ đóng góp **chỉ tiêu 11 (vốn đầu tư, khoảng 1.031,7 tỷ đồng cộng hai dự án)**; điện thương phẩm (chỉ tiêu 15) và sản lượng điện chỉ từ 2029. Không đưa vào kịch bản tăng trưởng 2026–2028 (reference 07).
 
-## E. Ngưỡng phải xin chủ trương của tổ chức Đảng trước quyết định chủ trương đầu tư (dẫn lại từ Phiếu trình — CHƯA có bản gốc Quy chế)
+## E. Ngưỡng phải xin chủ trương của tổ chức Đảng trước quyết định chủ trương đầu tư (đã đối chiếu bản gốc Quy chế 19-QC/TU, 02/12/2026)
 
-| Cấp cho ý kiến | Loại dự án (theo trích dẫn trong Phiếu trình) | Dẫn chiếu Phiếu trình ghi | Ví dụ tuần này |
+Bản gốc Quy chế số 19-QC/TU ngày 15/10/2026 lưu ở kccn-sct-vn `van-ban-goc/2026.10.15-19.QC.TU-…` (PDF + bản chữ .txt); bảng đầy đủ mọi
+ngưỡng ở kccn-sct-vn ref 67. Phần dùng cho sổ dự án:
+
+| Cấp cho ý kiến | Loại dự án | Điều khoản (bản gốc) | Ví dụ |
 |---|---|---|---|
-| **Ban Thường vụ Tỉnh ủy** | Dự án **ngoài khu, cụm công nghiệp**: nhà đầu tư nước ngoài **trên 30 triệu USD**; nhà đầu tư trong nước, vốn ngoài ngân sách, tổng mức đầu tư **từ 500 tỷ đồng** (không tính bồi thường, GPMB) | tiết b điểm 7.3 khoản 7 Điều 2 Quy chế 19-QC/TU | Khe Mạng 626 tỷ → KL 441-KL/TU |
-| **Thường trực Tỉnh ủy** (Ban Thường vụ ủy quyền) | Nhà đầu tư trong nước, vốn ngoài ngân sách, **từ 300 đến dưới 500 tỷ đồng**; dự án sử dụng đất **từ 05 ha** (hoặc **từ 0,5 ha tại phường**) | mục i điểm 4.3 khoản 4 Điều 3 Quy chế 19-QC/TU | Trung Chải 405 tỷ → TB 1229-TB/TU |
-| **Ban Thường vụ Đảng ủy UBND tỉnh** | Điều chỉnh chủ trương đầu tư làm **tăng tổng vốn trên 20%**, thay đổi quy mô, bổ sung mục tiêu — dự án trong CCN | mục h tiết 4.3.1 điểm 4.3 khoản 4 Điều 3 Quy chế 19-QC/TU (theo Phiếu trình kèm QĐ 4291) | CBCT-083 → NQ 1541-NQ/ĐU |
+| **Ban Thường vụ Tỉnh ủy** | Dự án **ngoài khu, cụm công nghiệp**, trong khu kinh tế cửa khẩu: nhà đầu tư nước ngoài **trên 30 triệu USD**; trong nước, vốn ngoài ngân sách, tổng mức đầu tư **từ 500 tỷ đồng** (không tính bồi thường, GPMB); thăm dò, khai thác, chế biến khoáng sản, dự án có nguy cơ ô nhiễm môi trường | tiết b, c điểm 7.3 khoản 7 Điều 2 | Khe Mạng 626 tỷ → KL 441-KL/TU |
+| **Thường trực Tỉnh ủy** (Ban Thường vụ ủy quyền) | Ngoài khu, cụm công nghiệp: nước ngoài từ 10 đến 30 triệu USD; trong nước vốn ngoài ngân sách **từ 300 đến dưới 500 tỷ đồng**; dự án sử dụng đất **từ 05 ha (xã)** hoặc **từ 0,5 ha (phường)** | điểm i tiết 4.3.1 điểm 4.3 khoản 4 Điều 3 | Trung Chải 405 tỷ → TB 1229-TB/TU |
+| **Ban Thường vụ Đảng ủy UBND tỉnh** (Quy chế của Tỉnh ủy giao) | **Mọi dự án trong KCN, khu công nghệ số tập trung, CCN** (nước ngoài; trong nước vốn ngoài ngân sách), kể cả điều chỉnh; dự án dưới các ngưỡng trên | điểm h tiết 4.3.1 điểm 4.3 khoản 4 Điều 3 | CBCT-083 (CCN Thịnh Hưng) → NQ 1541-NQ/ĐU |
 | Ban Thường vụ Đảng ủy UBND tỉnh (bước trước khi trình Tỉnh ủy) | Trình Thường trực/Ban Thường vụ Tỉnh ủy cho chủ trương | Quy chế 05-QC/ĐU ngày 12/01/2026 | NQ 1415-NQ/ĐU (Trung Chải) |
 
-⚠️ **Ngày Quy chế:** đúng là **Quy chế số 19-QC/TU ngày 15/10/2026** (Văn phòng UBND tỉnh xác nhận 27/11/2026; khớp Phiếu trình kèm QĐ 4293, 4294, NQ 1415-NQ/ĐU, Tờ trình 1357, 1410-TTr/ĐU). Phiếu trình kèm QĐ 4291 ghi nhầm năm 2025 — không chép. Dòng thứ ba của bảng (Ban Thường vụ Đảng ủy UBND tỉnh) lại dẫn Quy chế của **Tỉnh ủy** — có thể nhầm với Quy chế 05-QC/ĐU. Không viện dẫn điều, khoản của Quy chế 19-QC/TU vào văn bản phát hành khi chưa có bản gốc; chỉ dùng bảng này để **ước thời gian thủ tục**: từ báo cáo thẩm định của Sở Tài chính đến QĐ chủ trương mất khoảng 5–6 tuần (Khe Mạng 08/10 → 16/11; Trung Chải 07/10 → 16/11; CBCT-083 12/10 → 16/11/2026).
+- Điều chỉnh dự án vốn ngoài ngân sách (đổi, bổ sung mục tiêu; diện tích đất trên 10%; tổng vốn từ 20% làm đổi quy mô): cấp đã cho
+  chủ trương xem xét — tiết d điểm 7.3 khoản 7 Điều 2 (Ban Thường vụ), điểm l tiết 4.3.1 (Thường trực; điều chỉnh xong mà vượt ngưỡng
+  thì báo cáo Ban Thường vụ).
+- Thường trực Tỉnh ủy cho ý kiến trong 05 ngày (chủ trương), 03 ngày (điều chỉnh) khi hồ sơ hợp lệ — điểm n tiết 4.3.1.
+- Phiếu trình kèm QĐ 4291 ghi nhầm năm Quy chế là 2025 — không chép (lịch sử). Ước thời gian thủ tục: từ báo cáo thẩm định của Sở Tài
+  chính đến QĐ chủ trương khoảng 5–6 tuần (Khe Mạng 08/10 → 16/11; Trung Chải 07/10 → 16/11; CBCT-083 12/10 → 16/11/2026).
 
 ## F. Theo dõi — dự thảo Kế hoạch hành động ứng phó biến đổi khí hậu và tăng trưởng xanh ngành Công Thương 2026–2030 (thay QĐ 2756/QĐ-BCT) — CHƯA BAN HÀNH
 

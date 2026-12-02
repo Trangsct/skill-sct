@@ -135,6 +135,16 @@ RULES = [
         "level": "FAIL",
     },
     {
+        "id": "quy-che-19-qc-tu-da-co-ban-goc",
+        # Bạn gửi bản gốc Quy chế 19-QC/TU (bản quét 52 trang) ngày 02/12/2026; lưu kccn-sct-vn van-ban-goc + bản chữ OCR, bảng thẩm quyền
+        # ref 67. Trước đó dacn ref 18 ghi "dẫn lại từ Phiếu trình, chưa có bản gốc" (lịch sử).
+        "pattern": r"^(?!.*(?:lịch sử|đã đối chiếu)).*(?:chưa có bản gốc(?: Quy chế)?[^\n]{0,30}19-QC/TU|19-QC/TU[^\n]{0,60}chưa có bản gốc)",
+        "why": "Đã có bản gốc Quy chế 19-QC/TU ngày 15/10/2026 trong kccn-sct-vn van-ban-goc (bản chữ .txt) — tra ref 67, không ghi 'chưa có bản gốc'.",
+        "since": "2026-12-02",
+        "level": "FAIL",
+        "skip_rel": ["CHANGELOG.md"],
+    },
+    {
         "id": "khoan-4-dieu-32-nd32-da-thay-boi-nd303",
         # Vụ 13/11/2026 (kccn-sct-vn ref 45): dẫn khoản 4 Điều 32 NĐ 32/2024 với câu "cụm hình thành trước QĐ 105/2009/QĐ-TTg, không có
         # chủ đầu tư hạ tầng" làm căn cứ thẩm định Đề án di dời CCN Đầm Hồng. Điểm c khoản 16 Điều 1 NĐ 303/2026 (hiệu lực 15/9/2026)

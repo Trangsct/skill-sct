@@ -362,7 +362,7 @@ TT 102/2025,TT,1,1,qlks-sct-vn,,,,,,,
 TT 103/2025,TT,1,1,pccc-sct-vn,,,,,,,
 TT 16/2025,TT,2,3,kccn-sct-vn;quy-hoach-ct-vn,,,,,,,
 TT 17/2025,TT,2,4,attp-sct-vn;kccn-sct-vn,bvmt-sct-vn,,,,,,
-TT 19/2025,TT,1,2,qlks-sct-vn,dat-dai-sct-vn;qlks-sct-vn,,,,,,
+TT 19/2025,TT,1,2,qlks-sct-vn,dat-dai-sct-vn;kccn-sct-vn;qlks-sct-vn,,,,,,
 TT 2/2025,TT,4,10,bvmt-sct-vn;kho-vlncn-sct-vn;tkm-sct-vn;xd-sct-vn,kccn-sct-vn;xd-sct-vn,,,,,,
 TT 24/2025,TT,1,22,qlks-sct-vn,bvmt-sct-vn;qlks-sct-vn;quy-hoach-ct-vn;xp-sct-vn,,,,,,
 TT 26/2025,TT,2,3,qlks-sct-vn;quy-hoach-ct-vn,kccn-sct-vn,,,,,,
@@ -1003,7 +1003,7 @@ NQ 66.25/2026/NQ-CP,NQ,8,56,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn;quy-hoach-ct-vn;
 NQ 8/2026/NQ-HĐND,NQ,1,1,dat-dai-sct-vn,bvmt-sct-vn;hnh-sct-vn;kccn-sct-vn;qlks-sct-vn,,,,,,
 NQ 9/2026/NQ-CP,NQ,1,3,attp-sct-vn,bvmt-sct-vn;kccn-sct-vn;pccc-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,
 NQ 9/2026/NQ-HĐND,NQ,1,2,quy-hoach-ct-vn,bvmt-sct-vn;kccn-sct-vn;pccc-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,
-NQ 19/2025/NQ-HĐND,NQ,2,7,dat-dai-sct-vn;kccn-sct-vn,dat-dai-sct-vn;qlks-sct-vn,09/12/2025,01/01/2026,,,,"Bảng giá đất tỉnh Lào Cai; Phụ lục IV giá đất KCN, CCN — dat-dai-sct-vn ref 12"
+NQ 19/2025/NQ-HĐND,NQ,2,7,dat-dai-sct-vn;kccn-sct-vn,dat-dai-sct-vn;kccn-sct-vn;qlks-sct-vn,09/12/2025,01/01/2026,,,,"Bảng giá đất tỉnh Lào Cai; Phụ lục IV giá đất KCN, CCN — dat-dai-sct-vn ref 12"
 NQ 2/2025/NQ-CP,NQ,1,1,qlks-sct-vn,kccn-sct-vn;xd-sct-vn,,,,,,
 NQ 66.10/2025/NQ-CP,NQ,1,1,kccn-sct-vn,,,,,,,
 NQ 66.3/2025/NQ-CP,NQ,1,7,dat-dai-sct-vn,dat-dai-sct-vn,15/9/2025,15/9/2025 → 28/02/2027,,,,Tháo gỡ vướng mắc khi quy hoạch sử dụng đất quốc gia chưa điều chỉnh; k2 Đ2 căn cứ thu hồi đất

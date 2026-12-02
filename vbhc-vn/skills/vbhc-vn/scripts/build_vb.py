@@ -302,7 +302,8 @@ def _p_moi_tu_khuon(khuon, text: str, cang_giua: bool):
 def khung_kinh_gui(doc, ds: list[str], khuon):
     """Khung khối Kính gửi NHIỀU nơi nhận (Bạn chốt 19/11/2026 — bản Bạn sửa tay; sổ lỗi L017; R29).
 
-    Bảng 2 cột không viền, rộng hết phần thân (tỷ lệ cột 3369 : 5919 như bản Bạn sửa tay):
+    Bảng 2 cột không viền, rộng hết phần thân (tỷ lệ cột 3681 : 5409 như bản Bạn sửa tay 02/12/2026;
+    bản 19/11/2026 dùng 3369 : 5919 — lịch sử):
       hàng 1: ô trái "Kính gửi:" căn PHẢI, ô phải để trống;
       hàng 2…: ô trái trống, ô phải mỗi cơ quan một hàng ("- A;" … "- Z."), căn trái.
     Cơ quan đầu tiên vì thế xuống một dòng so với "Kính gửi:", các gạch đầu dòng thẳng cột.
@@ -313,7 +314,7 @@ def khung_kinh_gui(doc, ds: list[str], khuon):
     from docx.shared import Pt
     sec = doc.sections[0]
     rong = int((sec.page_width - sec.left_margin - sec.right_margin) / 635)   # EMU → twip
-    w1 = round(rong * 3369 / 9288); w2 = rong - w1
+    w1 = round(rong * 3681 / 9090); w2 = rong - w1
     bang = doc.add_table(rows=1 + len(ds), cols=2)
     tbl = bang._tbl
     tblPr = tbl.tblPr
@@ -385,28 +386,11 @@ def dat_kinh_gui(doc, dong: str, khuon) -> None:
     # Nhiều nơi nhận: "Kính gửi:" ở trên, danh sách '- A;' … '- Z.' ở dưới.
     ds = [f"- {m};" for m in muc[:-1]] + [f"- {muc[-1].rstrip('.')}."]
     if bang is not None:
-        o_trai, o_phai = None, None
-        for r in bang.rows:
-            for c in r.cells:
-                if re.match(r"^Kính\s+gửi", nfc(c.text).strip()):
-                    o_trai = c
-                elif o_trai is not None and o_phai is None and c is not o_trai:
-                    o_phai = c
-        if o_phai is None:      # bảng một ô: ghi cả khối vào ô đó
-            o_phai = o_trai
-        ps = o_phai.paragraphs
-        khuon_o = ps[0]
-        for extra in ps[1:]:
-            extra._p.getparent().remove(extra._p)
-        viet(khuon_o, ds[0], dam=False, nghieng=False)
-        truoc = khuon_o
-        for dong_ds in ds[1:]:
-            p_moi = _p_moi_tu_khuon(khuon_o, dong_ds, cang_giua=False)
-            p_moi.alignment = khuon_o.alignment
-            truoc._p.addnext(p_moi._p)
-            truoc = p_moi
-        if o_trai is not o_phai:
-            viet(o_trai.paragraphs[0], "Kính gửi:", dam=False, nghieng=False)
+        # Mẫu có sẵn bảng Kính gửi (kể cả mẫu cũ cấp UBND tỉnh xếp danh sách bằng dấu cách trong một ô):
+        # luôn THAY bảng đó bằng khung chuẩn, không ghi đè vào ô cũ (Bạn chốt 02/12/2026, sổ lỗi L022).
+        tbl = khung_kinh_gui(doc, ds, khuon)
+        bang._tbl.addprevious(tbl)
+        bang._tbl.getparent().remove(bang._tbl)
         return
     if p_kg is not None:
         # Mẫu chỉ có đoạn "Kính gửi" (mẫu gửi một nơi) mà văn bản gửi nhiều nơi: dựng KHUNG bảng

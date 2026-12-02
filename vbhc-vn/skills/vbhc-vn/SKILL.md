@@ -182,6 +182,7 @@ văn bản mới hoặc khi QA báo lỗi chưa rõ quy tắc gốc. Dưới đ�
 | Đo trích yếu công văn (số dòng, cân tâm, cách chữ "CỘNG") | `python3 scripts/do_trich_yeu.py <file>.docx` |
 | Nới ô trích yếu bằng lưới bảng, bỏ lề đoạn âm (R30, L018) | `python3 scripts/noi_o_trich_yeu.py <file>.docx [--them 300]` |
 | Chuẩn hóa trước khi xuất: phông, Nơi nhận cỡ 11, 1 dòng trước khối ký (Quy tắc 11) | `python3 scripts/chuan_hoa_xuat_ban.py <file>.docx [--tthc]` |
+| Dựng lại khối Kính gửi của file đã có theo khung chuẩn (nhiều nơi: bảng 2 cột 3681 : 5409; một nơi: một dòng căn giữa) — văn bản dựng tay, mẫu cũ cấp UBND tỉnh, file Bạn gửi (02/12/2026; L022) | `python3 scripts/dung_kinh_gui.py <file>.docx "A; B."` |
 | Khóa khối ký không nhảy, không gãy trang; đo trang ký dư tối thiểu 3 dòng x số trang (Bạn chốt 01/12/2026; sổ lỗi L021) | `python3 scripts/giu_khoi_ky.py <file>.docx` (thêm `--check` để chỉ đo) |
 | Đánh số trang cho file từ 2 trang trở lên (Bạn chốt 17/11/2026; sổ lỗi L016) | `python3 scripts/them_so_trang.py <file>.docx` (thêm `--check` để chỉ kiểm) |
 | Đối chiếu số hiệu văn bản với kho đã kiểm chứng | `python3 scripts/cite_check.py <file>.docx` |

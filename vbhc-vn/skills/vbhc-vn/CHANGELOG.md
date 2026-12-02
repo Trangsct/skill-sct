@@ -1,5 +1,9 @@
 # CHANGELOG vbhc-vn
 
+## 2.46.0 — 02/12/2026 — Khối Kính gửi nhiều nơi nhận theo bản Bạn sửa tay, áp dụng cả công văn UBND tỉnh
+
+- Sổ lỗi L022; mẫu vàng `examples/ubnd/cong-van-ubnd-chap-thuan-dang-ky-xay-dung-vbqppl.docx`; script `scripts/dung_kinh_gui.py`; `build_vb.py` tỷ lệ cột 3681 : 9090 và luôn thay bảng Kính gửi cũ; R29 mở rộng sang /UBND. Chi tiết: `CHANGELOG-v2026.12.02.md`.
+
 ## 2.44.3 — 01/12/2026 — Xác định đúng nơi nhận bài tham gia ý kiến
 
 - Sổ lỗi tự ghi L019: bài tham gia ý kiến phải ghi "Kính gửi" đơn vị soạn dự thảo (xem dòng Lưu, ký hiệu, người lưu tệp của dự thảo), không mặc định gửi người chuyển dự thảo (Bạn chốt 01/12/2026). `reference/the-thuc-van-phong.md` thêm dòng quy ước ở mục công văn nội bộ Phòng.

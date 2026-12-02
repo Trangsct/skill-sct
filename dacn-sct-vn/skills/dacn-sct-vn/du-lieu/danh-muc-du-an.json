@@ -8,9 +8,9 @@
   "Trường nhom và nganh_cap_2 do phân loại tự động theo từ khoá tên dự án - cần rà soát thủ công, đặc biệt nhóm chế biến bột đá CaCO3 (ranh giới giữa CBCT và KS ảnh hưởng trực tiếp tới chỉ tiêu 4)."
  ],
  "_canh_bao_han_dung": "SỐ LIỆU ĐỘNG, CHỈ ĐÚNG TẠI KỲ GHI Ở _ky_so_lieu. Trước mỗi kỳ báo cáo phải cập nhật lại từ báo cáo mới nhất của Ban Quản lý các Khu công nghiệp tỉnh và Ban Quản lý Khu kinh tế tỉnh. Không viện dẫn trực tiếp vào văn bản phát hành nếu chưa đối chiếu kỳ hiện hành.",
- "_pham_vi": "Gồm dự án thứ cấp trong 03 KCN do Ban Quản lý các Khu công nghiệp tỉnh quản lý (phía Nam, Minh Quân, Âu Lâu) và - từ 16/9/2026 - dự án thứ cấp trong CCN được ghi nhận lẻ khi có quyết định chủ trương đầu tư (hiện có 02: CBCT-081, CCN Khánh Yên Thượng; CBCT-083, CCN Thịnh Hưng — nạp 17/11/2026). Từ 12/10/2026 ghi nhận lẻ dự án thứ cấp trong KCN do Ban Quản lý Khu kinh tế tỉnh quản lý khi có GCN ĐKĐT (hiện có 01: CBCT-082, KCN Tằng Loỏng). Từ 17/11/2026 ghi nhận lẻ dự án thủy điện khi có quyết định chấp thuận chủ trương đầu tư (hiện có 02: NL-003 Khe Mạng, NL-004 Trung Chải). CHƯA gồm: các dự án còn lại trong KCN do Ban Quản lý Khu kinh tế tỉnh quản lý, các dự án CCN còn lại, dự án ngoài khu/cụm, dự án khoáng sản, các thuỷ điện còn lại, hạ tầng KCN/CCN.",
+ "_pham_vi": "Gồm dự án thứ cấp trong 03 KCN do Ban Quản lý các Khu công nghiệp tỉnh quản lý (phía Nam, Minh Quân, Âu Lâu) và - từ 16/9/2026 - dự án thứ cấp trong CCN được ghi nhận lẻ khi có quyết định chủ trương đầu tư (hiện có 02: CBCT-081, CCN Khánh Yên Thượng; CBCT-083, CCN Thịnh Hưng — nạp 17/11/2026). Từ 12/10/2026 ghi nhận lẻ dự án thứ cấp trong KCN do Ban Quản lý Khu kinh tế tỉnh quản lý khi có GCN ĐKĐT (hiện có 01: CBCT-082, KCN Tằng Loỏng). Từ 17/11/2026 ghi nhận lẻ dự án thủy điện khi có quyết định chấp thuận chủ trương đầu tư (hiện có 02: NL-003 Khe Mạng, NL-004 Trung Chải). Từ 02/12/2026 ghi nhận lẻ dự án ngoài khu/cụm khi có GCN đăng ký đầu tư hoặc quyết định điều chỉnh (hiện có 01: CBCT-084, Nhà máy xi măng Yên Bái, xã Yên Bình). CHƯA gồm: các dự án còn lại trong KCN do Ban Quản lý Khu kinh tế tỉnh quản lý, các dự án CCN còn lại, các dự án ngoài khu/cụm còn lại, dự án khoáng sản, các thuỷ điện còn lại, hạ tầng KCN/CCN.",
  "_ky_so_lieu": "đến 16/4/2026 (phụ lục cập nhật 12/5/2026)",
- "_ngay_cap_nhat": "2026-11-17",
+ "_ngay_cap_nhat": "2026-12-02",
  "_nguoi_cap_nhat": "",
  "du_an": [
   {
@@ -4867,6 +4867,58 @@
     "nguoi_cap_nhat": ""
    },
    "ghi_chu": "Dự án NGUỒN ĐIỆN NGOÀI khu, cụm — bản ghi thủy điện đầu tiên của sổ (xem _pham_vi). Đấu nối: TBA 110 kV (QĐ ghi 'công suất 25MW') + ĐZ 110 kV mạch kép lên ĐZ 110 kV Sa Pa - Lào Cai. Hạng mục: cụm đầu mối (đập dâng, đập tràn, cống xả môi trường, cống xả thủy lợi), đập phụ, tuyến năng lượng, nhà máy, kênh xả, TBA, đường dây. Thu NSNN dự kiến khoảng 8 tỷ đồng/năm (Phiếu trình). Ưu đãi: theo pháp luật khi đủ điều kiện. Trạng thái CT: chỉ đóng góp chỉ tiêu 11 (vốn đầu tư) trong 2027–2029; chỉ tiêu 15 (điện thương phẩm) và sản lượng điện chỉ tính từ khi phát điện. Đối chiếu Quy hoạch điện VIII điều chỉnh, Quy hoạch tỉnh: plugin quy-hoach-ct-vn. QĐ có số điện thoại nhà đầu tư — không đưa vào văn bản phát hành."
+  },
+  {
+   "ma": "CBCT-084",
+   "ten": "Dự án cải tạo, nâng công suất Nhà máy xi măng Yên Bái lên 800.000 tấn clinker/năm và 910.000 tấn xi măng/năm (tên cũ: Dự án đầu tư xây dựng công trình mở rộng Nhà máy xi măng Yên Bái công suất 300.000 tấn clinker/năm)",
+   "chu_dau_tu": "Công ty cổ phần Xi măng và Khoáng sản Yên Bái",
+   "vi_tri": {
+    "xa_phuong": "Xã Yên Bình (thôn 12; trước là thị trấn Yên Bình, huyện Yên Bình, tỉnh Yên Bái)",
+    "kcn_ccn": "",
+    "toa_do": ""
+   },
+   "nhom": "CBCT",
+   "nganh_cap_2": "chế biến, chế tạo — sản xuất xi măng, vôi, thạch cao (VSIC 2394); kèm phát điện tận dụng nhiệt khí thải 4,0 MW tự dùng, không bán điện",
+   "trang_thai": "MR",
+   "phap_ly": {
+    "loai_van_ban": "Giấy chứng nhận đăng ký đầu tư — chứng nhận điều chỉnh lần thứ nhất (đổi tên; cập nhật nhà đầu tư, địa điểm theo đơn vị hành chính mới; mục tiêu, công suất; tổng vốn, nguồn vốn; thời hạn, tiến độ giai đoạn 2); thay nội dung dự án tại QĐ 184/QĐ-UB ngày 01/6/2005 của Chủ tịch UBND tỉnh Yên Bái",
+    "so_van_ban": "Mã số dự án 2846412383 (chứng nhận lần đầu 01/6/2005; điều chỉnh lần thứ nhất 30/11/2026); về Sở là văn bản đến 781/PG-NB ngày 01/12/2026",
+    "ngay_van_ban": "2026-11-30",
+    "co_quan_cap": "Sở Tài chính tỉnh Lào Cai (KT. Giám đốc, Phó Giám đốc Vũ Lân); chủ trương: Kết luận 447-KL/TU ngày 18/11/2026 của Ban Thường vụ Tỉnh ủy, Văn bản 12294/UBND-XD ngày 27/11/2026 của UBND tỉnh; thẩm định: Báo cáo 1196/BC-STC ngày 07/10/2026"
+   },
+   "quy_mo": {
+    "tong_muc_dau_tu_ty_dong": 670.0,
+    "von_tu_co_ty_dong": 179.0,
+    "von_vay_ty_dong": 491.0,
+    "von_giai_doan_2_ty_dong": 420.057,
+    "dien_tich_dat_m2": 137759.2,
+    "dien_tich_xay_dung_m2": 22855,
+    "mat_do_xay_dung_pct": 17,
+    "cong_suat_thiet_ke": "Lò nung 4.000 tấn clinker/ngày; tối đa 800.000 tấn clinker/năm và 910.000 tấn xi măng/năm; phát điện nhiệt khí thải 4,0 MW (giai đoạn 1: 300.000 tấn clinker/năm ≈ 370.000 tấn xi măng/năm)",
+    "thoi_han_du_an": "50 năm từ 01/6/2005 (đến hết 31/5/2055); đất thuê đến 01/01/2044",
+    "tien_do": "Giai đoạn 1 vận hành từ Quý I/2008; giai đoạn 2: xong thủ tục môi trường, xây dựng và khởi công Quý IV/2027; hoàn thành, vận hành Quý IV/2028"
+   },
+   "tien_do": {
+    "du_kien_van_hanh": "2028-12-31"
+   },
+   "dong_gop": {
+    "chi_tieu_tac_dong": [
+     "3",
+     "4",
+     "5",
+     "11",
+     "15"
+    ]
+   },
+   "diem_nghen": [],
+   "diem_uu_tien": null,
+   "nguon": {
+    "tai_lieu": "GCN đăng ký đầu tư mã số 2846412383 điều chỉnh lần thứ nhất ngày 30/11/2026 (bản ký số Bạn gửi 02/12/2026, không lưu kho công khai); KL 447-KL/TU; VB 12294/UBND-XD. Chi tiết: reference 23",
+    "ky_so_lieu": "đến 30/11/2026 (ngày cấp GCN điều chỉnh lần thứ nhất)",
+    "ngay_cap_nhat": "2026-12-02",
+    "nguoi_cap_nhat": ""
+   },
+   "ghi_chu": "Sản xuất xi măng không thuộc QLNN của Sở Công Thương (Sở Xây dựng); Sở có ý kiến phần quy hoạch, nguồn nguyên liệu khoáng sản, đấu nối điện (2079, 3269, 5282/SCT-KH). Trạng thái MR: giai đoạn 1 đang sản xuất (tính vào sản lượng, IIP); giai đoạn 2 chưa khởi công — không cộng sản lượng tăng thêm cho 2026, 2027. Điều kiện: không vượt 800.000 tấn clinker/năm; nguyên liệu khoáng sản hợp pháp, hợp đồng dài hạn trước khi vận hành giai đoạn 2; giấy phép môi trường; không xả thải ra hồ Thác Bà; không bồi thường phần đầu tư nâng công suất khi thu hồi đất. DN thuộc danh sách 37 DN theo dõi theo CV 10349 (ref 15 dòng 18)."
   }
  ]
 }

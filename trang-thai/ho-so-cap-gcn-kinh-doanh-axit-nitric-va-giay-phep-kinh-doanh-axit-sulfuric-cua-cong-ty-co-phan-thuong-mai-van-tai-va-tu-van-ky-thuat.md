@@ -20,15 +20,17 @@ Plugin liên quan: hc-sct-vn
 
 ## Bước tiếp theo
 
-- Công ty hoàn thành thẩm định Kế hoạch tại Cục Hóa chất (Quyết định 328/QĐ-HC); thống nhất nồng độ axit sulfuric giữa hồ sơ (51 - 98%) và Kế hoạch (90 - 100%); xác định lại quy mô kinh doanh năm; có Quyết định phê duyệt thì điền số, ngày và nộp lại hai hồ sơ
+- Công ty điền chỗ chữ tím (khối lượng, hàm lượng axit nitric theo quyển Kế hoạch 221; số, ngày quyết định ban hành lại Biện pháp; quy mô kinh doanh năm), ký, nộp lại kèm văn bản giải trình; hồ sơ axit nitric chỉ nộp khi Kế hoạch 221 có loại 98% và đủ khối lượng
 
 ## Vướng mắc, câu hỏi còn mở
 
 - (22/11/2026) Axit nitric 98% và hai đê bao 15 m x 12 m chưa đối chiếu được với tình huống sự cố trong bản Kế hoạch được duyệt; hồ sơ GCN không nêu khối lượng tồn trữ lớn nhất tại đê bao số 1; quy mô 100.000.000 kg/năm của hồ sơ axit sulfuric chưa phù hợp tồn trữ dưới 20 tấn
+- (02/12/2026) Chưa có quyển Kế hoạch 221 bản được duyệt để đối chiếu hàm lượng 98%, khối lượng axit nitric tại đê bao số 1
 
 ## Quyết định của Bạn
 
 - (02/12/2026) 02/12/2026: giúp doanh nghiệp hoàn thiện lại hai hồ sơ theo hướng dẫn của Sở, đúng quy định pháp luật
+- (02/12/2026) 02/12/2026 (lần 2): soạn văn bản giải trình, phản biện công văn của Sở, hoàn thiện hồ sơ theo đó
 
 ## Yêu cầu riêng một lần
 
@@ -41,6 +43,6 @@ Plugin liên quan: hc-sct-vn
 - Văn bản đã xuất: 2026.11.22. Hướng dẫn thẩm định hồ sơ HNO3, H2SO4.docx (bản 2)
 
 ### 02/12/2026
-- Việc đã làm: Đọc hai công văn phúc đáp của Sở; soạn lại Văn bản đề nghị (axit nitric 68% - 98% một dòng), Văn bản đề nghị và Phương án kiểm soát axit sulfuric; lập hướng dẫn hoàn thiện từng hồ sơ; hồ sơ nộp lại dùng Quyết định phê duyệt Kế hoạch của Cục Hóa chất thay Quyết định 221 và Biện pháp
-- Văn bản đã xuất: Ho so nop lai - GCN kinh doanh HNO3.zip; Ho so nop lai - Giay phep kinh doanh H2SO4.zip (bản 1)
-- Quyết định của Bạn: 02/12/2026: giúp doanh nghiệp hoàn thiện lại hai hồ sơ theo hướng dẫn của Sở, đúng quy định pháp luật
+- Việc đã làm: Đọc hai công văn phúc đáp của Sở; soạn lại Văn bản đề nghị (axit nitric 68% - 98% một dòng), Văn bản đề nghị và Phương án kiểm soát axit sulfuric; lập hướng dẫn hoàn thiện từng hồ sơ; hồ sơ nộp lại dùng Quyết định phê duyệt Kế hoạch của Cục Hóa chất thay Quyết định 221 và Biện pháp; Đọc lại Điều 33, 35, 36 Nghị định 25/2026, Điều 9, 13 Nghị định 26/2026, Nghị quyết 19/2026; soạn hai văn bản giải trình của Công ty gửi Sở; chỉnh hồ sơ nộp lại: axit nitric giữ Quyết định 221/QĐ-HC, axit sulfuric giữ Biện pháp (khoản 5 Điều 36 Nghị định 25/2026), sửa ba chỗ số liệu trong Biện pháp, ban hành lại bằng quyết định mới
+- Văn bản đã xuất: Ho so nop lai - GCN kinh doanh HNO3.zip; Ho so nop lai - Giay phep kinh doanh H2SO4.zip (bản 1); Ho so giai trinh, nop lai - GCN kinh doanh HNO3.zip; Ho so giai trinh, nop lai - Giay phep kinh doanh H2SO4.zip (bản 2, thay bản 1 cùng ngày)
+- Quyết định của Bạn: 02/12/2026: giúp doanh nghiệp hoàn thiện lại hai hồ sơ theo hướng dẫn của Sở, đúng quy định pháp luật; 02/12/2026 (lần 2): soạn văn bản giải trình, phản biện công văn của Sở, hoàn thiện hồ sơ theo đó

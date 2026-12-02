@@ -86,6 +86,7 @@ Chi tiết: plugin `pccc-sct-vn` ref 04, ref 16.
 - c) Chịu trách nhiệm về nội dung, kết quả kiểm tra thuộc phạm vi thẩm quyền; **không** chịu trách nhiệm thay quy trình/nội dung/kết quả của các văn bản pháp lý liên quan.
 - d) **KTCTNT không thay thế, không làm giảm trách nhiệm của chủ đầu tư và nhà thầu.**
 - Chi phí KTCTNT (khoản 5): chủ đầu tư lập dự toán, tính trong tổng mức đầu tư.
+- Công trình đã áp dụng BIM: CQCM được dùng dữ liệu BIM hỗ trợ KTCTNT (điểm c k5 Điều 8 NĐ 217/2026); nhắc chủ đầu tư cập nhật mô hình BIM hoàn công đã chuẩn hóa vào CSDL quốc gia về hoạt động xây dựng (điểm đ k5 Điều 8; mục 3.3.9b Hướng dẫn chung QĐ 1986/QĐ-BXD) — **reference 13**.
 
 ## V. CHUYỂN TIẾP (Điều 53 khoản 3-4 NĐ 207/2026)
 

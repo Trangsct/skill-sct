@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Bộ plugin nghiệp vụ Sở Công Thương tỉnh Lào Cai — marketplace hợp nhất 20 plugin: an toàn thực phẩm - công nghiệp tiêu dùng thực phẩm, môi trường, hóa chất, huấn luyện - kho - sử dụng - xử phạt VLNCN, xử phạt đa lĩnh vực, HHNH, KCN/CCN, khoáng sản, thiết kế mỏ, VBHC, xây dựng, bài phát biểu, dự án công nghiệp - tăng trưởng, PCCC, quy hoạch Công Thương, tổ chức bộ máy Sở, đọc PDF văn bản hành chính. Gộp trở lại từ marketplace skill-sct-2 ngày 25/7/2026 để chỉ còn một đầu mối quản lý.",
-    "version": "4.11.285"
+    "version": "4.11.287"
   },
   "plugins": [
     {
@@ -113,8 +113,8 @@
     {
       "name": "xd-sct-vn",
       "source": "./xd-sct-vn",
-      "description": "Xay dung - QLNN nganh Cong Thuong Lao Cai: tham dinh BCNCKT/thiet ke, giay phep xay dung, KTCTNT, cong trinh tam, su co, cap cong trinh; phan dinh SCT - SXD - BQL KKT - xa. Khung 01/7/2026 (Luat 135/2025, ND 207+212+217/2026, QD 11/2026) + GATE chuyen tiep ref 11. NHOM LOAI TRU khoi KTCTNT (k1 D25 ND 207/2026: bi mat NN, khan cap, dau tu cong dac biet, CONG TRINH TAM D72) va k3 D53 - dung kiem tra voi cong trinh khoi cong truoc 01/7/2026 khong con thuoc dien. Case Au Lau, Dong Tien.",
-      "version": "1.10.5"
+      "description": "Xay dung - QLNN nganh Cong Thuong Lao Cai: tham dinh BCNCKT/thiet ke, giay phep xay dung, KTCTNT, cong trinh tam, su co, cap cong trinh; phan dinh SCT - SXD - BQL KKT - xa. Khung 01/7/2026 (Luat 135/2025, ND 207+212+217/2026, QD 11/2026) + GATE chuyen tiep ref 11. NHOM LOAI TRU khoi KTCTNT (k1 D25 ND 207/2026, ca CONG TRINH TAM) va k3 D53 - dung kiem tra voi cong trinh khoi cong truoc 01/7/2026 khong con thuoc dien. Case Au Lau, Dong Tien. BIM: D8 ND 217/2026 + QD 1986/QD-BXD (ref 13).",
+      "version": "1.10.6"
     },
     {
       "name": "xp-hc-vlncn-sct-vn",

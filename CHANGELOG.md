@@ -1,3 +1,7 @@
+## 02/12/2026 (lần 3) — xd-sct-vn 1.10.6: BIM — QĐ 1986/QĐ-BXD và Điều 8 NĐ 217/2026
+
+- **xd-sct-vn 1.10.6**: nạp `van-ban-goc/` QĐ 1986/QĐ-BXD ngày 18/11/2026 công bố Hướng dẫn chung áp dụng BIM (thay QĐ 348/QĐ-BXD ngày 02/4/2021) + Hướng dẫn kèm theo 189 trang (PDF ≥ 3 MB export-ignore, có bản .txt); ghi nhận sao y 1238/SY-VPUBND ngày 25/11/2026 (văn bản đến, không lưu kho công khai). Ref 13 mới: Điều 8 NĐ 217/2026 (đối tượng bắt buộc, dữ liệu IFC nộp CQCM, CDE, BIM hỗ trợ thẩm định - KTCTNT, mô hình hoàn công vào CSDL quốc gia) + mục 1.3, 3.6, 3.9, 3.3.9b Hướng dẫn; cách áp dụng tại Sở. SKILL.md mục II (3c), anti-error 16, mục VIII; ref 03, 04 trỏ sang ref 13.
+
 ## 02/12/2026 (lần 2) — kccn-sct-vn 1.77.0: GCN đăng ký đầu tư điều chỉnh KCN Võ Lao
 
 - **kccn-sct-vn 1.77.0**: ref 15 mục V-ter — GCN ĐKĐT KCN Võ Lao (mã 1708417038; lần đầu 09/10/2026, điều chỉnh lần 01 ngày 01/12/2026): tiến độ liền khối 482,6 ha Quý III/2026 – Quý IV/2032, khởi công từ Quý IV/2026, tối thiểu 200 ha đến Quý III/2029; tiến độ 2 giai đoạn của QĐ 2463 thành lịch sử; nhà đầu tư Công ty Cổ phần Tập đoàn Châu Giang; sửa ref 12, 14, 26, 45, 49 (ngày GCN lần đầu 09/10/2026).

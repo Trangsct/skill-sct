@@ -1,6 +1,6 @@
 ---
 name: xd-sct-vn
-description: "XÂY DỰNG - QLNN cấp bộ + tỉnh + xã, Sở Công Thương Lào Cai, chuyên sâu công trình ngành Công Thương. Kích hoạt: cơ quan chuyên môn về xây dựng, thẩm định BCNCKT/BCKTKT/thiết kế, giấy phép xây dựng (cấp hoặc miễn), KTCTNT, điều kiện khởi công, sự cố công trình, công trình tạm, cấp công trình. Dùng khi: xác định SCT có phải cơ quan chuyên môn về xây dựng không; kiểm tra công tác nghiệm thu; bảo trì, đánh giá an toàn; phân định thẩm quyền tỉnh - xã - BQL KKT/KCN; loại, cấp công trình. Khung pháp lý hiệu lực 01/7/2026 (chi tiết mục II). Liên kết plugin kho-vlncn-sct-vn, sd-vlncn-sct-vn, hl-vlncn-sct-vn, kcn-ccn-vn, pccc-sct-vn, vbhc-vn, sct-laocai-org-vn. Từ khóa thêm: Luật Xây dựng 135/2025, NĐ 207/2026, NĐ 217/2026, NĐ 140/2025, NĐ 144/2025, QĐ 11/2026, công trình công nghiệp."
+description: "XÂY DỰNG - QLNN cấp bộ + tỉnh + xã, Sở Công Thương Lào Cai, chuyên sâu công trình ngành Công Thương. Kích hoạt: cơ quan chuyên môn về xây dựng, thẩm định BCNCKT/BCKTKT/thiết kế, giấy phép xây dựng (cấp hoặc miễn), KTCTNT, điều kiện khởi công, sự cố công trình, công trình tạm, cấp công trình. Dùng khi: xác định SCT có phải cơ quan chuyên môn về xây dựng không; kiểm tra công tác nghiệm thu; bảo trì, đánh giá an toàn; phân định thẩm quyền tỉnh - xã - BQL KKT/KCN; loại, cấp công trình. Khung pháp lý hiệu lực 01/7/2026 (chi tiết mục II). Liên kết plugin kho-vlncn-sct-vn, sd-vlncn-sct-vn, hl-vlncn-sct-vn, kcn-ccn-vn, pccc-sct-vn, vbhc-vn, sct-laocai-org-vn. Từ khóa thêm: Luật Xây dựng 135/2025, NĐ 207/2026, NĐ 217/2026, NĐ 140/2025, NĐ 144/2025, QĐ 11/2026, công trình công nghiệp, BIM, mô hình thông tin công trình, dữ liệu BIM, IFC, QĐ 1986/QĐ-BXD."
 ---
 
 # xd-sct-vn — Quản lý nhà nước về xây dựng, chuyên sâu ngành Công Thương (Sở Công Thương Lào Cai)
@@ -41,6 +41,8 @@ Toàn bộ số/ngày dưới đây đã trích xuất từ chính văn bản g�
 2. **Nghị định 207/2026/NĐ-CP ngày 15/6/2026** — quy định chi tiết Luật Xây dựng về **quản lý chất lượng, thi công xây dựng và bảo trì công trình**; **hiệu lực 01/7/2026**, **thay NĐ 06/2021/NĐ-CP** (và các NĐ sửa đổi 35/2023, 175/2024 phần QLCL). Điều then chốt: Đ24 (nghiệm thu hoàn thành), **Đ25-26-27 (kiểm tra công tác nghiệm thu, thẩm quyền, trình tự)**, Đ34-41 (bảo trì, đánh giá an toàn), Đ45-49 (sự cố công trình), Đ52 (hiệu lực), Đ53 (chuyển tiếp). Bãi bỏ Điều 8 NĐ 140/2025 và Điều 13 NĐ 144/2025.
 3. **Nghị định 217/2026/NĐ-CP ngày 19/6/2026** — quy định chi tiết Luật Xây dựng về **quản lý hoạt động xây dựng**; **hiệu lực 01/7/2026**, thay NĐ 175/2024/NĐ-CP. Điều then chốt: Đ5 (phân loại dự án), Đ16-25 (thiết kế), Đ31-38 (thẩm định BCNCKT của CQCM), Đ41-43 (thẩm định thiết kế sau khi dự án được duyệt), Đ49-62 (giấy phép xây dựng: điều kiện, thẩm quyền, hồ sơ, trình tự).
 3b. **Thông tư 34/2026/TT-BXD ngày 25/6/2026** — quy định chi tiết về **cấp công trình xây dựng** (điểm a khoản 2 Điều 6 Luật 135/2025); **hiệu lực 01/7/2026, thay TT 06/2021/TT-BXD**; bãi bỏ Điều 10 TT 09/2025/TT-BXD. Xác định cấp theo Phụ lục I (mức độ quan trọng/công suất), Phụ lục II (quy mô kết cấu), lấy cấp cao nhất; Phụ lục III ví dụ. Cấp công trình là căn cứ nền cho thẩm quyền thẩm định, cấp GPXD, đối tượng KTCTNT. Chi tiết + bảng tra ngành CT: reference `10`.
+
+3c. **BIM — Điều 8 NĐ 217/2026 + Hướng dẫn chung QĐ 1986/QĐ-BXD ngày 18/11/2026** (thay QĐ 348/QĐ-BXD; tài liệu tham khảo; VP UBND tỉnh sao y 1238/SY-VPUBND ngày 25/11/2026). Công trình **xây mới từ cấp II trở lên** áp dụng BIM từ bước lập BCNCKT/BCKTKT (người quyết định đầu tư được quyết định không áp dụng với dự án theo tuyến, khu vực đặc thù, bí mật nhà nước); chủ đầu tư nộp dữ liệu BIM định dạng mở IFC cho CQCM; CQCM dùng BIM **hỗ trợ** thẩm định, KTCTNT, không thay hồ sơ thiết kế, không xác nhận mô hình, không đòi thêm thành phần hồ sơ ngoài quy định. Chi tiết: reference `13`.
 
 **Phân quyền, phân cấp — mô hình chính quyền 02 cấp:**
 4. **Nghị định 140/2025/NĐ-CP ngày 12/6/2025** — **phân định thẩm quyền của chính quyền địa phương 02 cấp** trong lĩnh vực QLNN của Bộ Xây dựng; hiệu lực 01/7/2025, **hết hiệu lực 01/3/2027** (Điều 30). Cốt lõi: nhiệm vụ trước đây của UBND cấp huyện / cơ quan chuyên môn cấp huyện → **UBND cấp xã / cơ quan được giao quản lý xây dựng thuộc UBND cấp xã** (Đ4 GPXD, Đ5 công trình tạm, Đ7 quản lý hoạt động XD, Đ8 QLCL). **Lưu ý: Điều 8 đã bị NĐ 207/2026 bãi bỏ.**
@@ -148,6 +150,8 @@ GĐ6 KHAI THÁC      → bàn giao; bảo hành (Đ64 Luật 135); bảo trì, �
 
 15. **PCCC trong KTCTNT từ 15/9/2026 (NĐ 347/2026):** KTCTNT **không kèm kiểm tra nghiệm thu PCCC** (k5 Đ6 NĐ 105 đã bãi bỏ); không yêu cầu văn bản chấp thuận kết quả nghiệm thu PCCC của Công an trong hồ sơ; chỉ đối chiếu văn bản thẩm định thiết kế PCCC và biên bản nghiệm thu PCCC do chủ đầu tư tổ chức; thông báo KTCTNT nhắc CĐT khai báo CSDL PCCC và báo Công an tỉnh thời gian đưa vào hoạt động (CV 6501/CAT-PCCC). Không dẫn Điều 74 NĐ 217/2026 (đã bãi bỏ) — dẫn khoản 1 Điều 6 NĐ 105 sửa bởi NĐ 347.
 
+16. **BIM là công cụ hỗ trợ, không phải thành phần hồ sơ tự đặt (bổ sung 02/12/2026):** chỉ yêu cầu dữ liệu BIM với công trình xây mới cấp II trở lên chưa có quyết định không áp dụng BIM của người quyết định đầu tư (k1, k3 Điều 8 NĐ 217/2026); dẫn Điều 8 NĐ 217 làm căn cứ, Hướng dẫn QĐ 1986/QĐ-BXD chỉ là tham khảo; không dẫn QĐ 348/QĐ-BXD (đã thay); không đòi BEP, EIR, CDE, định dạng gốc làm thành phần hồ sơ; văn bản thẩm định không viết câu xác nhận mô hình BIM đúng, đủ (mục 3.9 Hướng dẫn) — ref `13`.
+
 ## VIII. CẤU TRÚC PLUGIN
 
 ```
@@ -168,11 +172,16 @@ references/
                                  Hồ sơ BCNCKT chưa đạt: từ chối tiếp nhận (k2 Đ36), yêu cầu bổ sung một lần
                                  (5 ngày), tạm dừng (k4), dừng thẩm định sau 20 ngày (k5); vụ 7704/SCT-KS
                                  dolomit Cốc San: thiếu thẩm tra thiết kế, thiếu văn bản quy hoạch, cấp CT lệch
+  13-bim-huong-dan-chung-qd-1986-bxd.md
+                                 BIM: Điều 8 NĐ 217/2026 (đối tượng bắt buộc, nộp dữ liệu IFC, CQCM dùng BIM
+                                 thẩm định - KTCTNT, mô hình hoàn công vào CSDL quốc gia) + Hướng dẫn chung
+                                 QĐ 1986/QĐ-BXD 18/11/2026 (mục 3.6, 3.9, 3.3.9b); cách áp dụng tại Sở
 mau-van-ban/                     Mẫu KH kiểm tra, TB nghiệm thu, CV thẩm định, phiếu trình
 van-ban-goc/                     Luật 135/2025, NĐ 207/2026, NĐ 217/2026, NĐ 140/2025, NĐ 144/2025,
                                  QĐ 11/2026 (Lào Cai); nhóm CHUYỂN TIẾP: NĐ 06/2021, NĐ 175/2024,
                                  TT 06/2021 + TT 02/2025; TT 36/2026 (chi phí), TT 39/2026 (CSDL);
-                                 TT 32/2026 (kiểm định, giám định, quan trắc — ref 07 mục VI)
+                                 TT 32/2026 (kiểm định, giám định, quan trắc — ref 07 mục VI);
+                                 QĐ 1986/QĐ-BXD + Hướng dẫn chung BIM, sao y 1238/SY-VPUBND (ref 13)
 vi-du-thuc-te/
   au-lau-110kv-tham-dinh-BCNCKT/ Case study thẩm định BCNCKT ĐZ+TBA 110kV Âu Lâu (Phòng QLNL, 8/2026):
                                  14 file hồ sơ + README-BAI-HOC.md (8 nhóm lỗi cần tránh + điểm làm đúng).

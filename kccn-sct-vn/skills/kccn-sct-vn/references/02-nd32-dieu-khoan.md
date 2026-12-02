@@ -75,9 +75,9 @@ Nguyên văn các điều khoản dùng nhiều nhất khi soạn căn cứ phá
 
 **Từ 50 điểm trở lên** được UBND cấp tỉnh xem xét giao làm chủ đầu tư (tại QĐ thành lập). Nhiều đơn vị cùng đề nghị → chọn điểm cao nhất; bằng nhau → theo đề xuất Chủ tịch Hội đồng. Chi tiết: reference 06.
 
-## Điều 21 — Thuê đất, cấp giấy phép xây dựng trong CCN (miễn GPXD)
+## Điều 21 — Thuê đất, cấp giấy phép xây dựng trong CCN
 
-Công trình xây dựng trong CCN **đã có QHCT tỷ lệ 1/500 được phê duyệt và đã được thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở** thì **được miễn giấy phép xây dựng**. Đây là cơ sở rút ngắn thủ tục khi khởi công (xem reference 08).
+Khoản 1 (được sửa đổi tại khoản 11 Điều 1 NĐ 303/2026/NĐ-CP): tổ chức, cá nhân đầu tư vào CCN thuê lại đất gắn với hạ tầng kỹ thuật chung của chủ đầu tư hạ tầng; chỉ được đi vào hoạt động khi CCN đã hoàn thành hệ thống hạ tầng kỹ thuật chung. Khoản 2: việc cấp phép xây dựng công trình không theo tuyến trong CCN **thực hiện theo quy định của pháp luật về xây dựng** — Điều 21 KHÔNG quy định miễn giấy phép xây dựng (bản trước 02/12/2026 ghi có — lịch sử, sai; sổ lỗi L005). Trường hợp không phải có giấy phép: điểm e khoản 2 Điều 43 Luật Xây dựng số 135/2025/QH15 (reference 08).
 
 ## Điều 25-27 — Ưu đãi, hỗ trợ
 

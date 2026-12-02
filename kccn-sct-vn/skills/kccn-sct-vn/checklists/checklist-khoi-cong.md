@@ -1,6 +1,6 @@
 # Checklist xác nhận đủ điều kiện khởi công công trình hạ tầng KCN/CCN
 
-Sử dụng khi Sở Công Thương rà soát điều kiện khởi công của một dự án CCN (hoặc tham gia đánh giá đối với KCN). Áp dụng theo Điều 48 Luật Xây dựng 135/2025 và Điều 21 NĐ 32/2024.
+Sử dụng khi Sở Công Thương rà soát điều kiện khởi công của một dự án CCN (hoặc tham gia đánh giá đối với KCN). Áp dụng theo khoản 1 Điều 48, Điều 43 Luật Xây dựng 135/2025 và Điều 12 NĐ 207/2026 (sửa 02/12/2026 theo bản gốc — reference 08; Điều 21 NĐ 32/2024 không quy định miễn GPXD). Điều 48 có 05 điều kiện; mục "Điều kiện 5" về an toàn, môi trường dưới đây là thủ tục chuyên ngành cần nhắc chủ đầu tư, không phải điều kiện khởi công của Luật 135/2025.
 
 ## I. THÔNG TIN DỰ ÁN
 
@@ -31,10 +31,10 @@ Sử dụng khi Sở Công Thương rà soát điều kiện khởi công của 
 - [ ] GPXD còn hiệu lực.
 - [ ] GPXD phù hợp với thiết kế.
 
-#### Trường hợp B: Miễn GPXD theo Điều 21 NĐ 32/2024 (đối với CCN)
+#### Trường hợp B: Không phải có GPXD theo điểm e khoản 2 Điều 43 Luật XD 135/2025
 
-- [ ] Có Quyết định phê duyệt Quy hoạch chi tiết xây dựng tỷ lệ 1/500 của UBND cấp xã.
-- [ ] Có Văn bản thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở của Sở Xây dựng (đối với công trình cấp II, III) hoặc của chủ đầu tư (đối với công trình cấp IV).
+- [ ] Có thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng và quyết định phê duyệt dự án.
+- [ ] Thông báo khởi công gửi kèm hồ sơ tương ứng hồ sơ đề nghị cấp GPXD (điểm b khoản 3 Điều 43).
 
 #### Trường hợp C: Miễn GPXD theo Điều 43-46 Luật XD 135/2025 (sửa đổi)
 
@@ -167,7 +167,7 @@ Thông báo khởi công cần gửi đến:
 
 - [ ] **Khuyến nghị HOÃN Lễ khởi công** nếu chưa đủ điều kiện cốt lõi (chưa có mặt bằng, chưa có TKBVTC, chưa có Hợp đồng nhà thầu).
 - [ ] **Đề xuất chuyển sang "Lễ động thổ" hoặc "Lễ phát động"** nếu thiếu một số thủ tục nhỏ.
-- [ ] **Chỉ tổ chức Lễ khởi công chính thức** khi đã đủ 06 điều kiện.
+- [ ] **Chỉ tổ chức Lễ khởi công chính thức** khi đã đủ điều kiện khởi công.
 
 ## VII. KẾT LUẬN
 

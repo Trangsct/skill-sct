@@ -1,81 +1,32 @@
 # 08. Điều kiện khởi công xây dựng công trình hạ tầng kỹ thuật CCN/KCN
 
-> **Cập nhật 7/2026:** từ 01/7/2026, áp dụng **Luật Xây dựng số 135/2025/QH15** (thay Luật Xây dựng 2014) và các nghị định hướng dẫn mới. Điều kiện khởi công nay tại **Điều 48 Luật 135/2025**; quản lý hoạt động xây dựng theo **NĐ 217/2026/NĐ-CP** (thay NĐ 217/2026); quản lý chất lượng, thi công theo **NĐ 207/2026/NĐ-CP** (thay NĐ 06/2021). Thẩm định thiết kế, cấp GPXD công trình công nghiệp → xem plugin **`xd-sct-vn`**.
+> **Viết lại 02/12/2026 theo nguyên văn bản gốc** (Luật Xây dựng số 135/2025/QH15, NĐ 207/2026/NĐ-CP, NĐ 32/2024/NĐ-CP trong `van-ban-goc/` của `xd-sct-vn`, `kccn-sct-vn`). Bản trước 02/12/2026 ghi "06 điều kiện" và "miễn GPXD theo Điều 21 NĐ 32" là SAI (lịch sử) — sổ lỗi L005. Mẫu công văn đôn đốc, hướng dẫn chủ đầu tư: `vi-du` nội dung tại mục "KHUÔN CÔNG VĂN" cuối tệp.
 
-## CƠ SỞ PHÁP LÝ
+## CƠ SỞ PHÁP LÝ (đã đối chiếu bản gốc 02/12/2026)
 
-- **Điều 48 Luật Xây dựng số 135/2025/QH15** (điều kiện khởi công; hiệu lực 01/7/2026).
-- **Điều 43-46 Luật 135/2025** (giấy phép xây dựng, trường hợp miễn).
-- **Điều 21 Nghị định 32/2024/NĐ-CP** (thuê đất, GPXD trong CCN — miễn GPXD).
-- **NĐ 217/2026/NĐ-CP ngày 19/6/2026** (quản lý hoạt động xây dựng); **NĐ 207/2026/NĐ-CP ngày 15/6/2026** (QLCL, thi công, bảo trì).
-- QĐ 11/2026/QĐ-UBND ngày 29/01/2026 của UBND tỉnh Lào Cai (quản lý đầu tư và xây dựng trên địa bàn).
-- *(Hồ sơ khởi công phát sinh trước 01/7/2026 áp dụng Luật Xây dựng 2014 và NĐ 175/2024 theo điều khoản chuyển tiếp; từ 01/7/2026 áp dụng Luật Xây dựng 135/2025 và NĐ 217/2026.)*
+- **Khoản 1 Điều 48 Luật Xây dựng số 135/2025/QH15** (hiệu lực 01/7/2026): 05 điều kiện khởi công, điểm a–đ.
+- **Điều 12 NĐ 207/2026/NĐ-CP ngày 15/6/2026** (quản lý chất lượng, thi công xây dựng và bảo trì): khoản 1 dẫn lại Điều 48; khoản 2 thông báo khởi công gửi trực tiếp, qua bưu chính hoặc trực tuyến theo **mẫu Phụ lục V**; khoản 3 bàn giao mặt bằng theo hợp đồng.
+- **Điều 43 Luật 135/2025**: khoản 2 các trường hợp không phải có giấy phép xây dựng — **điểm e: công trình thuộc dự án đã được cơ quan chuyên môn về xây dựng thẩm định Báo cáo nghiên cứu khả thi và đã được phê duyệt**; khoản 3 điểm b: công trình điểm e vẫn phải gửi thông báo khởi công **kèm hồ sơ tương ứng với hồ sơ đề nghị cấp giấy phép xây dựng** (không gồm đơn) đến cơ quan quản lý nhà nước về xây dựng theo phân cấp của UBND cấp tỉnh.
+- **NĐ 32/2024/NĐ-CP**: Điều 14 (trình tự đầu tư hạ tầng CCN: Báo cáo đầu tư → quy hoạch chi tiết → dự án đầu tư xây dựng → thi công); Điều 15 (quy hoạch chi tiết — được sửa đổi tại khoản 8 Điều 1 NĐ 303/2026/NĐ-CP: **chủ đầu tư** tổ chức lập, trình phê duyệt); khoản 2 Điều 16 (chủ đầu tư thực hiện thủ tục đất đai, xây dựng, môi trường, phòng cháy chữa cháy); khoản 1 Điều 19 (chậm triển khai thì bị xử lý theo quy định). **Khoản 2 Điều 21 chỉ quy định: cấp phép xây dựng công trình không theo tuyến trong CCN thực hiện theo pháp luật về xây dựng — KHÔNG có quy định miễn giấy phép xây dựng.**
+- QĐ 11/2026/QĐ-UBND ngày 29/01/2026 của UBND tỉnh (Điều 16 phân cấp tiếp nhận thông báo khởi công; trước khởi công ít nhất 03 ngày) ban hành theo Luật Xây dựng 2014 — **chưa kiểm còn hiệu lực sau 01/7/2026**; trong văn bản mới chỉ viết "theo phân cấp của Ủy ban nhân dân tỉnh", không dẫn số và không ghi "03 ngày" cho đến khi đối chiếu.
 
-## 06 ĐIỀU KIỆN KHỞI CÔNG (ĐIỀU 48 LUẬT XÂY DỰNG 135/2025)
+## 05 ĐIỀU KIỆN KHỞI CÔNG (khoản 1 Điều 48 Luật 135/2025 — nguyên văn)
 
-Khởi công xây dựng công trình phải đảm bảo đầy đủ 06 điều kiện sau:
-
-### Điều kiện 1: Có mặt bằng xây dựng để bàn giao toàn bộ hoặc từng phần theo tiến độ
-
-- Mặt bằng phải được giải phóng đầy đủ; đất đã được giao đất, cho thuê đất.
-- Cho phép bàn giao theo từng phần (phân kỳ) phù hợp với tiến độ thi công.
-- Văn bản chứng minh: Quyết định thu hồi đất; Biên bản bàn giao mặt bằng giữa địa phương và chủ đầu tư.
-
-### Điều kiện 2: Có giấy phép xây dựng (theo Đ.89) hoặc thuộc trường hợp miễn
-
-**Quan trọng**: CCN có thể thuộc trường hợp **miễn Giấy phép xây dựng** theo Điều 21 NĐ 32/2024/NĐ-CP:
-
-> "Các công trình xây dựng trong cụm công nghiệp đã được phê duyệt quy hoạch chi tiết tỷ lệ 1/500 và được thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở thì được miễn giấy phép xây dựng."
-
-Để được miễn GPXD trong CCN, phải có:
-(a) Quyết định phê duyệt Quy hoạch chi tiết xây dựng tỷ lệ 1/500 (UBND cấp xã phê duyệt theo Quy chế CCN Lào Cai); và
-(b) Văn bản thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở của Sở Xây dựng (đối với công trình cấp II, III) hoặc của chủ đầu tư (đối với công trình cấp IV).
-
-**Lưu ý phân loại công trình theo NĐ 217/2026**:
-- Công trình hạ tầng kỹ thuật CCN (san nền, đường nội bộ, cấp điện, cấp thoát nước, xử lý nước thải) thường thuộc cấp III.
-- Công trình cấp III phải thẩm định thiết kế xây dựng tại Sở Xây dựng.
-
-### Điều kiện 3: Có thiết kế bản vẽ thi công đã được phê duyệt
-
-- Chủ đầu tư phê duyệt thiết kế bản vẽ thi công (TKBVTC).
-- TKBVTC phải dựa trên thiết kế cơ sở đã được thẩm định.
-- Văn bản chứng minh: Quyết định phê duyệt TKBVTC của Chủ đầu tư.
-
-### Điều kiện 4: Đã ký hợp đồng với nhà thầu xây dựng
-
-- Nhà thầu được lựa chọn theo Luật Đấu thầu.
-- Có Hợp đồng xây dựng đã ký kết.
-- Nhà thầu phải có chứng chỉ năng lực phù hợp với cấp công trình.
-
-### Điều kiện 5: Có biện pháp bảo đảm an toàn, bảo vệ môi trường trong quá trình thi công
-
-- Quyết định phê duyệt Báo cáo Đánh giá tác động môi trường (ĐTM) hoặc Giấy phép môi trường (theo Luật BVMT 2020).
-- Biện pháp bảo đảm an toàn lao động (theo Luật An toàn vệ sinh lao động).
-- Biện pháp PCCC (theo Luật Phòng cháy chữa cháy).
-- Phương án bảo vệ môi trường trong giai đoạn thi công.
-
-### Điều kiện 6: Gửi thông báo khởi công đến cơ quan QLNN về xây dựng tại địa phương trước ít nhất 03 ngày làm việc
-
-**Cơ quan tiếp nhận thông báo**:
-- **Sở Xây dựng** đối với công trình cấp II, III, IV trên địa bàn tỉnh.
-- **UBND cấp xã** đối với một số công trình theo phân cấp của Sở Xây dựng.
-
-**Lưu ý**: Sở Công Thương KHÔNG phải cơ quan tiếp nhận thông báo khởi công. Sở Công Thương chỉ là cơ quan đầu mối quản lý CCN, không thay thế chức năng QLNN về xây dựng của Sở Xây dựng.
-
-**Thời hạn**: Trước ít nhất **03 ngày làm việc** (không phải 03 ngày dương lịch). Tính theo ngày làm việc.
-
-**Mẫu Thông báo khởi công**: Theo mẫu ban hành kèm NĐ 217/2026/NĐ-CP.
-
-## CHECKLIST RÀ SOÁT TRƯỚC KHI KHỞI CÔNG
-
-| TT | Điều kiện | Tài liệu chứng minh |
+| Điểm | Điều kiện | Tài liệu chứng minh |
 |---|---|---|
-| 1 | Có mặt bằng | QĐ thu hồi đất; Biên bản bàn giao mặt bằng (toàn bộ hoặc theo phân kỳ) |
-| 2 | Có GPXD hoặc miễn GPXD | GPXD; HOẶC: QĐ phê duyệt QH 1/500 + Văn bản thẩm định TKXD |
-| 3 | Có TK bản vẽ thi công đã phê duyệt | QĐ phê duyệt TKBVTC của Chủ đầu tư |
-| 4 | Đã ký HĐ với nhà thầu | HĐ xây dựng; chứng chỉ năng lực nhà thầu |
-| 5 | Biện pháp an toàn, BVMT | QĐ phê duyệt ĐTM/GPMT; biện pháp ATLĐ, PCCC; phương án BVMT thi công |
-| 6 | Thông báo khởi công ≥3 ngày làm việc | Bản gốc + dấu công văn đến của Sở Xây dựng |
+| a | Có mặt bằng xây dựng để bàn giao toàn bộ hoặc từng phần | Quyết định thu hồi đất, giao đất/cho thuê đất; biên bản bàn giao mặt bằng |
+| b | Có giấy phép xây dựng theo Điều 43 | Giấy phép xây dựng; hoặc thông báo kết quả thẩm định Báo cáo nghiên cứu khả thi của cơ quan chuyên môn về xây dựng + quyết định phê duyệt dự án (điểm e khoản 2 Điều 43) |
+| c | Có thiết kế bản vẽ thi công của phần công trình, hạng mục công trình, công trình khởi công đã được phê duyệt | Quyết định phê duyệt của chủ đầu tư |
+| d | Chủ đầu tư đã giao kết hợp đồng xây dựng với nhà thầu | Hợp đồng xây dựng |
+| đ | Chủ đầu tư đã gửi thông báo khởi công bằng văn bản hoặc trực tuyến đến cơ quan quản lý nhà nước về xây dựng tại địa phương | Thông báo theo mẫu Phụ lục V NĐ 207/2026, có dấu đến |
+
+Biện pháp an toàn, bảo vệ môi trường KHÔNG còn là một điều kiện khởi công riêng trong Điều 48 Luật 135/2025 (là điều kiện của Luật Xây dựng 2014 — lịch sử); thủ tục môi trường, phòng cháy chữa cháy là thủ tục chủ đầu tư phải làm theo khoản 2 Điều 16 NĐ 32/2024 và pháp luật chuyên ngành — Sở Công Thương chỉ nhắc, không tự đặt yêu cầu chi tiết (vượt chức năng).
+
+**Cơ quan nhận thông báo khởi công:** cơ quan quản lý nhà nước về xây dựng tại địa phương theo phân cấp của UBND tỉnh. Sở Công Thương KHÔNG phải cơ quan tiếp nhận; chỉ đề nghị chủ đầu tư đồng gửi để theo dõi.
+
+## KHUÔN CÔNG VĂN ĐÔN ĐỐC, HƯỚNG DẪN ĐIỀU KIỆN KHỞI CÔNG (dự thảo 02/12/2026)
+
+Gửi "Các chủ đầu tư hạ tầng cụm công nghiệp trên địa bàn tỉnh"; mở đầu dẫn Thông báo 181/TB-VPUBND ngày 08/10/2026 và Văn bản 5563/SCT-CN ngày 10/9/2026; 04 mục: (1) điều kiện khởi công — 05 gạch đầu dòng theo bảng trên; (2) thủ tục phải hoàn thành — quy hoạch chi tiết, đất đai và giải phóng mặt bằng, môi trường, dự án đầu tư xây dựng, nhà thầu; (3) thông báo khởi công, chỉ tổ chức lễ khi đủ điều kiện, gửi Sở kế hoạch khởi công; (4) báo cáo rà soát có hạn + tiếp tục báo cáo tuần; chế tài dẫn khoản 1 Điều 19 NĐ 32/2024. Nơi nhận: UBND các xã, phường có CCN (p/h); Ban Giám đốc Sở. Khoảng 03 trang.
 
 ## CASES STUDY: CCN THỐNG NHẤT 1
 
@@ -93,7 +44,7 @@ Khởi công xây dựng công trình phải đảm bảo đầy đủ 06 điề
 | TT | Điều kiện | Tình trạng tại CCN Thống Nhất 1 |
 |---|---|---|
 | 1 | Có mặt bằng | Còn 50 ha trong lộ trình GPMB Quý II-IV/2026; phải xác nhận đã có ít nhất một phần mặt bằng theo tiến độ |
-| 2 | Có GPXD hoặc miễn GPXD | **Diện miễn GPXD** theo Điều 21 NĐ 32. Cần xác nhận: (a) đã có QĐ phê duyệt QH 1/500; (b) đã có thẩm định TKXD triển khai sau TKCS |
+| 2 | Có GPXD hoặc thuộc điểm e khoản 2 Điều 43 Luật 135/2025 | Cần xác nhận dự án đã được cơ quan chuyên môn về xây dựng thẩm định Báo cáo nghiên cứu khả thi và đã phê duyệt (bản trước ghi "miễn theo Điều 21 NĐ 32" — lịch sử, sai) |
 | 3 | TK bản vẽ thi công đã phê duyệt | Cần xác nhận QĐ phê duyệt TKBVTC của LCIDI |
 | 4 | Hợp đồng nhà thầu | **Đạt** - Cty TNHH MTV Hoàng Liên Thanh |
 | 5 | An toàn, môi trường | Cần xác nhận QĐ phê duyệt ĐTM/GPMT; biện pháp ATLĐ, PCCC trong tổ chức thi công |
@@ -134,21 +85,7 @@ Nếu Chủ đầu tư đã ấn định lịch Lễ khởi công nhưng chưa �
 
 ## QUY ĐỊNH RIÊNG ĐỐI VỚI CCN/KCN
 
-### Đối với CCN
-
-Điều 21 NĐ 32/2024 cho phép miễn GPXD đối với công trình trong CCN đã có QH 1/500 + thẩm định TKXD. Đây là điểm thuận lợi rút ngắn thủ tục.
-
-Tuy nhiên, vẫn phải đáp ứng các điều kiện khác (có mặt bằng, có TKBVTC phê duyệt, hợp đồng nhà thầu, an toàn-môi trường, thông báo khởi công).
-
-### Đối với KCN
-
-NĐ 35/2022 không có quy định miễn GPXD chung như NĐ 32. Áp dụng theo Luật Xây dựng và NĐ 217/2026.
-
-Một số trường hợp được miễn GPXD theo Điều 43-46 Luật Xây dựng 135/2025:
-- Công trình bí mật nhà nước; công trình xây dựng theo lệnh khẩn cấp;
-- Công trình thuộc dự án sử dụng vốn đầu tư công đã được Thủ tướng/Bộ trưởng/Chủ tịch UBND tỉnh quyết định đầu tư;
-- Công trình tạm phục vụ thi công công trình chính;
-- Công trình đã có quy hoạch chi tiết xây dựng tỷ lệ 1/500 và đã được thẩm định thiết kế xây dựng triển khai sau thiết kế cơ sở (tương tự CCN).
+Không có quy định miễn giấy phép xây dựng riêng cho CCN trong NĐ 32/2024 (khoản 2 Điều 21 dẫn về pháp luật xây dựng). CCN và KCN đều áp dụng khoản 2 Điều 43 Luật 135/2025; trường hợp thường gặp là điểm e (dự án đã được cơ quan chuyên môn về xây dựng thẩm định Báo cáo nghiên cứu khả thi và đã phê duyệt), kèm nghĩa vụ gửi thông báo khởi công và hồ sơ theo điểm b khoản 3 Điều 43.
 
 ## VAI TRÒ CỦA SỞ CÔNG THƯƠNG
 
@@ -191,9 +128,8 @@ Mặc dù không phải cơ quan QLNN về xây dựng, Sở Công Thương có 
 
 ## BÀI HỌC THỰC TIỄN MỚI (7/2026 — từ hồ sơ KCN Phú Xuân, QĐ 2336/QĐ-UBND ngày 02/7/2026)
 
-1. **Miễn GPXD — 2 căn cứ song song, viện dẫn đúng:**
-   - Trong CCN: Điều 21 NĐ 32/2024 (có QHCT 1/500 + thiết kế xây dựng đã thẩm định).
-   - Chung: **điểm e khoản 2 Điều 43 Luật Xây dựng 135/2025** — công trình thuộc dự án đã được cơ quan chuyên môn về xây dựng thẩm định BCNCKT. *(Khoản 2-3 Điều 43 có hiệu lực sớm từ 01/01/2026 theo Điều 94 Luật 135.)*
+1. **Miễn GPXD — viện dẫn đúng (sửa 02/12/2026):**
+   - Căn cứ duy nhất: **điểm e khoản 2 Điều 43 Luật Xây dựng 135/2025** — công trình thuộc dự án đã được cơ quan chuyên môn về xây dựng thẩm định BCNCKT. *(Khoản 2-3 Điều 43 có hiệu lực sớm từ 01/01/2026 theo Điều 94 Luật 135.)*
    - Công trình miễn GPXD **vẫn phải gửi thông báo khởi công kèm hồ sơ** (khoản 3 Điều 43 Luật 135; Điều 16 QĐ 11/2026/QĐ-UBND) đến cơ quan quản lý xây dựng — với CCN gửi Sở Xây dựng; với KCN gửi Ban Quản lý theo phân cấp.
 2. **Giấy phép môi trường (GPMT) phải có TRƯỚC thông báo kết quả thẩm định BCNCKT** của cơ quan chuyên môn về xây dựng (Điều 42 Luật BVMT 2020 sửa đổi) — không phải trước vận hành. Nhiều nhà đầu tư lập tiến độ sai điểm này; đưa GPMT lên giai đoạn chuẩn bị đầu tư.
 3. **Thủ tục ĐTM:** theo Nghị quyết 66.19/2026/NQ-CP (cắt giảm TTHC lĩnh vực môi trường), một số dự án không còn thực hiện thủ tục ĐTM riêng — đối chiếu văn bản hiện hành và plugin `bvmt-sct-vn` trước khi yêu cầu nhà đầu tư.

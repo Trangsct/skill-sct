@@ -1,3 +1,7 @@
+## 02/12/2026 (lần 10) — kccn-sct-vn 1.81.0: điều kiện khởi công hạ tầng CCN viết lại theo bản gốc
+
+- **kccn-sct-vn 1.81.0**: ref 08 viết lại theo nguyên văn Luật Xây dựng 135/2025 (05 điều kiện khởi công khoản 1 Điều 48; điểm e khoản 2, điểm b khoản 3 Điều 43), Điều 12 và Phụ lục V NĐ 207/2026, Điều 14, 15, 16, 19, 21 NĐ 32/2024; bỏ nội dung sai "miễn giấy phép xây dựng theo Điều 21 NĐ 32/2024" và "06 điều kiện"; khuôn công văn đôn đốc, hướng dẫn chủ đầu tư; ref 01, 02, 44, checklist khởi công, SKILL.md sửa theo; sổ lỗi L005.
+
 ## 02/12/2026 (lần 9) — ho-so-sct-vn 1.0.11: nhiệm vụ trọng tâm Quý IV/2026 (TB 6769/TB-SCT, TB 1146-TB/TU)
 
 - **trang-thai/** hồ sơ mới `nhiem-vu-trong-tam-quy-iv-2026-cua-so-cong-thuong-phong-qlcn`: nhiệm vụ Phòng QLCN chủ trì (ít nhất 02 CCN thành lập — Xuân Ái đã tính 01; GPMB 100 ha, tạo lập 100 ha mặt bằng sạch; CCN tồn đọng Phú Thịnh 1, Phú Thịnh 2, Phú Thịnh 3, Y Can, Minh Quân), báo cáo Phòng Kế hoạch - Tổng hợp trước 15/12/2026, số liệu định lượng trước 02/01/2027; Đề án 08 không tính vào Phòng QLCN (Bạn chốt 01/11/2026). Nhật ký `ccn-tan-hop`, `ccn-dam-hong`: mốc Biểu 01 (30/11, 15/12/2026).

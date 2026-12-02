@@ -15,6 +15,7 @@ Plugin liên quan: kccn-sct-vn
 | 4176/SKHCN-QLCN | 23/11/2026 | Sở KH&CN (PGĐ Trần Hùng ký) | Nhất trí công nghệ; rủi ro trung bình, chấp nhận được; bổ sung cam kết xử lý chất thải | kho riêng tư theo-doi/2026/4176_SKHCN-QLCN.md |
 | 6537/BCH-TM | 23/11/2026 | Bộ CHQS tỉnh | Không ảnh hưởng quốc phòng, nhất trí | kho riêng tư theo-doi/2026/6537_BCH-TM.md |
 | 7825/SXD-PTĐT | 25/11/2026 | Sở Xây dựng (PGĐ Trần Đức Tình ký) | Ý kiến phối hợp thẩm định hồ sơ thành lập CCN Bát Xát: hai nhà đầu tư bổ sung năng lực, tọa độ khép góc, đấu nối ĐT.156, khai trường 26, TMĐT theo QĐ 425/QĐ-BXD | kho riêng tư theo-doi/2026/7825_SXD-PTDT.md |
+| 9685/STC-TĐ | 01/12/2026 | Sở Tài chính (PGĐ Vũ Lân ký) | Ý kiến phối hợp thẩm định hồ sơ thành lập CCN Bát Xát: cả hai nhà đầu tư chưa đủ cơ sở xác định năng lực tài chính; thống nhất quy mô 54/57 ha; rà trình tự tiếp nhận hồ sơ | kho riêng tư theo-doi/2026 (bot tải sau) |
 
 ## Bước đã xong
 
@@ -23,10 +24,13 @@ Plugin liên quan: kccn-sct-vn
 3. (24/11/2026) Sở xin ý kiến 7748/SCT-CN ngày 17/11/2026; đã nhận ý kiến UBND xã, Sở KH&CN, Bộ CHQS tỉnh ngày 23/11/2026 — bậc 4
 4. (25/11/2026) Phương án 2: 57,00 ha, 24 điểm VN-2000 KTT 104°45' múi 3°, giữ khoảng 81% phạm vi cũ, cách khu khoáng sản tối thiểu 7 m, cách khu tái định cư khoảng 70 m
 5. (01/12/2026) Nhận ý kiến Sở Xây dựng (7825/SXD-PTĐT ngày 25/11/2026)
+6. (02/12/2026) Nhận ý kiến Sở Tài chính (9685/STC-TĐ ngày 01/12/2026); đã có 05/08 cơ quan trả lời 7748/SCT-CN
 
 ## Bước tiếp theo
 
 - Chủ đầu tư xem phương án 4 (57,00 ha)
+- Chờ ý kiến còn thiếu theo 7748/SCT-CN (hạn 24/11/2026 đã qua): Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh
+- Đủ ý kiến thì soạn công văn của Sở gửi UBND xã Bát Xát đề nghị chỉ đạo hai nhà đầu tư hoàn thiện hồ sơ, tổng hợp ý kiến các sở, ngành
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -37,12 +41,16 @@ Plugin liên quan: kccn-sct-vn
 - (25/11/2026) Ranh giới 54,09 ha theo Báo cáo 429/BC-UBND chồng 8,69 ha Khai trường 26; còn 8 nhà (theo OpenStreetMap) trong phạm vi cũ
 - (25/11/2026) Hồ nước góc đông nam (gần điểm 16, 17) có để trong ranh giới không
 - (01/12/2026) Sở Xây dựng không tham gia ý kiến phần khác vì hồ sơ chưa đầy đủ; Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành đề xuất 54 ha, khác 57 ha theo QĐ 525
+- (02/12/2026) Sở Tài chính: Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành (54 ha, tổng vốn 570.000 triệu đồng) — vốn vay 78,95% chưa có cam kết hỗ trợ tài chính hoặc bảo lãnh theo điểm d khoản 1 Điều 9 NĐ 32/2024 (sửa bởi NĐ 303/2026); vốn chủ sở hữu 21,05% chưa có tài liệu chứng minh đã góp đủ vốn điều lệ
+- (02/12/2026) Sở Tài chính: Công ty cổ phần Cụm công nghiệp Kim Thành (khoảng 57 ha, tổng vốn 685.000 triệu đồng) — vốn chủ sở hữu theo vốn điều lệ chỉ đạt 9,64%, thấp hơn mức 15% (điểm c khoản 2 Điều 9 Luật Kinh doanh bất động sản 2023; điểm b khoản 1 Điều 6 NĐ 96/2024/NĐ-CP); văn bản ngân hàng ngày 13/11/2026 không có giá trị bảo lãnh và ban hành sau thời điểm kết thúc tiếp nhận (17h00 ngày 09/11/2026) — Sở Công Thương xem xét tính hợp lệ
+- (02/12/2026) Sở Tài chính đề nghị Sở Công Thương rà điều kiện thành lập (khoản 1 Điều 8 NĐ 32/2024, sửa tại khoản 3 Điều 1 NĐ 303/2026), thống nhất quy mô 54/57 ha làm cơ sở tính vốn chủ sở hữu tối thiểu, rà trình tự tiếp nhận (TB 699, 701, 705/TB-UBND; khoản 1 Điều 10 NĐ 32/2024), rà đủ nội dung Báo cáo đầu tư (khoản 2 Điều 9 NĐ 32/2024)
 
 ## Quyết định của Bạn
 
 - (25/11/2026) Giữ nguyên phạm vi cũ, bỏ phần chồng Khai trường 26, mở rộng tiếp giáp Đường tỉnh 156 ở hai đầu, không chồng khu tái định cư, hạn chế khoanh vào nhà dân (Bạn vẽ tay 25/11/2026)
 - (28/11/2026) Ranh giới theo đề xuất của chủ đầu tư, 9 điểm, cạnh thẳng; cách khu vực quy hoạch khoáng sản tối thiểu 10 m; bỏ mũi giáp cầu Bản Qua; mặt tiền Đường tỉnh 156 đoạn điểm 4-6, cách tim đường 20 m; không chồng khu tái định cư
 - (28/11/2026) Phương án 4: 9 điểm, cạnh thẳng, 57,00 ha; mặt tiền Đường tỉnh 156 đoạn điểm 4-6 tới nút giao với đường hiện có của khu tái định cư; cạnh đông giáp đường đó, không chồng khu tái định cư; cách khu vực quy hoạch khoáng sản tối thiểu 10 m; không giáp cầu Bản Qua
+- (02/12/2026) Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát
 
 ## Yêu cầu riêng một lần
 
@@ -66,3 +74,7 @@ Plugin liên quan: kccn-sct-vn
 
 ### 01/12/2026
 - Việc đã làm: Lượt nâng cấp 01/12/2026: đọc ý kiến Sở Xây dựng 7825/SXD-PTĐT
+
+### 02/12/2026
+- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh
+- Quyết định của Bạn: Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát

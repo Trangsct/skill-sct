@@ -1,3 +1,12 @@
+## 02/12/2026 (lần 5) — dacn-sct-vn 1.20.0, kccn-sct-vn 1.78.0: Đề án 08 tháng 11/2026
+
+- **dacn-sct-vn 1.20.0**: ref 24 (mới) — Đề án 08-ĐA/TU: chế độ báo cáo hằng tháng trước ngày 20 gửi Ủy ban Kiểm tra Tỉnh ủy (CV 815-CV/UBKTTU, 3056-CV/ĐU, 11439/UBND-TH) và đề cương; bảng chỉ tiêu (hiện trạng 2025, mục tiêu 2030, kế hoạch 2026, lũy kế tháng 11/2026); nhu cầu vốn KH 113/KH-UBND; ref 05 thêm chế độ báo cáo thứ ba.
+- **kccn-sct-vn 1.78.0**: ref 65 (mới) — số liệu KCN, CCN Báo cáo 7822/BC-SCT ngày 19/11/2026: 12 KCN 3.474,88 ha, 26 CCN 1.103,78 ha; KCN Trấn Yên mốc tháng 11/2026; KCN Minh Quân mở rộng QĐ 3899/QĐ-UBND; giải ngân hạ tầng 04 KCN mới; ref 36 ghi chú số mới.
+
+## 02/12/2026 (lần 4) — dacn-sct-vn 1.19.0: Nhà máy xi măng Yên Bái nâng công suất
+
+- **dacn-sct-vn 1.19.0**: ref 23 (mới) — GCN đăng ký đầu tư điều chỉnh lần thứ nhất ngày 30/11/2026 (Sở Tài chính) Dự án cải tạo, nâng công suất Nhà máy xi măng Yên Bái lên 800.000 tấn clinker/năm và 910.000 tấn xi măng/năm (xã Yên Bình; vận hành giai đoạn 2 Quý IV/2028); Kết luận 447-KL/TU ngày 18/11/2026; Văn bản 12294/UBND-XD ngày 27/11/2026; khuôn ý kiến của Sở qua 2079, 3269, 5282/SCT-KH; sổ dự án thêm CBCT-084.
+
 ## 02/12/2026 (lần 3) — xd-sct-vn 1.10.6: BIM — QĐ 1986/QĐ-BXD và Điều 8 NĐ 217/2026
 
 - **xd-sct-vn 1.10.6**: nạp `van-ban-goc/` QĐ 1986/QĐ-BXD ngày 18/11/2026 công bố Hướng dẫn chung áp dụng BIM (thay QĐ 348/QĐ-BXD ngày 02/4/2021) + Hướng dẫn kèm theo 189 trang (PDF ≥ 3 MB export-ignore, có bản .txt); ghi nhận sao y 1238/SY-VPUBND ngày 25/11/2026 (văn bản đến, không lưu kho công khai). Ref 13 mới: Điều 8 NĐ 217/2026 (đối tượng bắt buộc, dữ liệu IFC nộp CQCM, CDE, BIM hỗ trợ thẩm định - KTCTNT, mô hình hoàn công vào CSDL quốc gia) + mục 1.3, 3.6, 3.9, 3.3.9b Hướng dẫn; cách áp dụng tại Sở. SKILL.md mục II (3c), anti-error 16, mục VIII; ref 03, 04 trỏ sang ref 13.

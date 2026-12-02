@@ -28,7 +28,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Đề nghị chủ đầu tư bổ sung, hoàn thiện Báo cáo đầu tư; chờ ý kiến Sở Tài chính, Sở NN&MT, Sở VHTTDL, Công an tỉnh; lập Hội đồng đánh giá lựa chọn chủ đầu tư (02 nhà đầu tư)
+- Doanh nghiệp bổ sung phần bôi tím (kinh nghiệm, nhân sự, cổ đông và chứng từ góp vốn, thông báo ngân hàng cập nhật, số hộ, tên suối, giá cho thuê lại đất, bảng hiện trạng 56,96 ha) rồi nộp lại tại UBND xã Bát Xát
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -50,6 +50,7 @@ Plugin liên quan: kccn-sct-vn
 - (28/11/2026) Ranh giới theo đề xuất của chủ đầu tư, 9 điểm, cạnh thẳng; cách khu vực quy hoạch khoáng sản tối thiểu 10 m; bỏ mũi giáp cầu Bản Qua; mặt tiền Đường tỉnh 156 đoạn điểm 4-6, cách tim đường 20 m; không chồng khu tái định cư
 - (28/11/2026) Phương án 4: 9 điểm, cạnh thẳng, 57,00 ha; mặt tiền Đường tỉnh 156 đoạn điểm 4-6 tới nút giao với đường hiện có của khu tái định cư; cạnh đông giáp đường đó, không chồng khu tái định cư; cách khu vực quy hoạch khoáng sản tối thiểu 10 m; không giáp cầu Bản Qua
 - (02/12/2026) Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát
+- (02/12/2026) Tổng mức đầu tư tính lại theo suất vốn QĐ 425/QĐ-BXD, hệ số vùng 0,902: 762.770 triệu đồng; vốn chủ sở hữu 120 tỷ đồng (15,73%); cơ cấu đất: nhà máy, kho tàng 39,03 ha; dịch vụ 1,49 ha; hạ tầng kỹ thuật 1,12 ha; cây xanh, mặt nước 8,60 ha; giao thông 6,76 ha
 
 ## Yêu cầu riêng một lần
 
@@ -75,5 +76,6 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Lượt nâng cấp 01/12/2026: đọc ý kiến Sở Xây dựng 7825/SXD-PTĐT
 
 ### 02/12/2026
-- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh; Rà soát Báo cáo đầu tư bản 30/11/2026 của Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành, bản đồ, bảng tọa độ, tài liệu ngân hàng đối chiếu ý kiến 7825/SXD-PTĐT và bộ tiêu chí chuẩn (khuôn QĐ 3936/QĐ-HĐ)
-- Quyết định của Bạn: Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát
+- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh; Rà soát Báo cáo đầu tư bản 30/11/2026 của Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành, bản đồ, bảng tọa độ, tài liệu ngân hàng đối chiếu ý kiến 7825/SXD-PTĐT và bộ tiêu chí chuẩn (khuôn QĐ 3936/QĐ-HĐ); Hoàn thiện lại bộ hồ sơ để Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành nộp lại từ đầu: Văn bản đề nghị theo Mẫu số 01, Báo cáo đầu tư sửa toàn bộ, bản đồ vị trí ranh giới, sơ đồ định hướng tổ chức không gian, bảng tọa độ, KMZ, DXF
+- Quyết định của Bạn: Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát; Tổng mức đầu tư tính lại theo suất vốn QĐ 425/QĐ-BXD, hệ số vùng 0,902: 762.770 triệu đồng; vốn chủ sở hữu 120 tỷ đồng (15,73%); cơ cấu đất: nhà máy, kho tàng 39,03 ha; dịch vụ 1,49 ha; hạ tầng kỹ thuật 1,12 ha; cây xanh, mặt nước 8,60 ha; giao thông 6,76 ha
+- Văn bản đã xuất: Hồ sơ nộp lại CCN Bát Xát (02/12/2026)

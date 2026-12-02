@@ -431,3 +431,26 @@ ghi_expect(p, ['R27 FAIL'],
            'Tách trích yếu V/v thành hai đoạn riêng — trích yếu phải là một đoạn liền, tự xuống dòng (Bạn chốt 10/11/2026).')
 
 print('Đã sinh', len(list(OUT.glob('*.docx'))), 'file lỗi')
+
+# R29 (mở rộng 02/12/2026): công văn cấp UBND tỉnh do Sở dự thảo, khối Kính gửi dựng bằng bảng MỘT cột lùi lề
+# (vụ dự thảo công văn UBND tỉnh chấp thuận đăng ký xây dựng VBQPPL; sổ lỗi L022).
+p = sao('ubnd/cong-van-ubnd-chap-thuan-dang-ky-xay-dung-vbqppl.docx', 'r29b-kinh-gui-ubnd-bang-mot-cot.docx')
+d = Document(str(p))
+_kg = None
+for _t in d.tables:
+    if _t.rows[0].cells[0].text.strip().startswith('Kính gửi'):
+        _kg = _t
+if _kg is None: sys.exit('R29b: không tìm được khung Kính gửi')
+_tbl = _kg._tbl
+_grid = _tbl.tblGrid
+_cols = _grid.findall(qn('w:gridCol'))
+# Gộp: bỏ cột phải, chuyển chữ cơ quan nhận sang cột trái (bảng một cột như bản lỗi).
+for _r in _kg.rows:
+    _o = _r.cells
+    _chu = _o[1].text.strip()
+    if _chu:
+        dat_text(_o[0].paragraphs[0], _chu) if _o[0].paragraphs[0].runs else _o[0].paragraphs[0].add_run(_chu)
+    _o[1]._tc.getparent().remove(_o[1]._tc)
+_grid.remove(_cols[1])
+d.save(str(p))
+ghi_expect(p, ['R29 WARN'], 'Bỏ cột phải của khung Kính gửi, dồn tên cơ quan nhận vào một cột (bảng một cột).')

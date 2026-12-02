@@ -1613,9 +1613,13 @@ def rule_R29(doc, ctx) -> list[Finding]:
     cơ quan đầu tiên cùng dòng với "Kính gửi:".
     Nguồn: Bạn chốt 19/11/2026 (bản Bạn sửa tay công văn gửi ba cơ quan); sổ lỗi L017; Quy tắc 27(a);
     Nghị định 30/2020/NĐ-CP Phụ lục I (gửi hai nơi trở lên thì xuống dòng, gạch đầu dòng thẳng hàng).
-    Mức: WARN — chỉ xét văn bản ký hiệu của Sở (/SCT…); mẫu thật cấp UBND tỉnh căn bằng cách khác.
+    Mức: WARN — xét văn bản ký hiệu của Sở (/SCT…) và từ 02/12/2026 cả công văn cấp UBND tỉnh do Sở dự thảo
+    (/UBND-…): Bạn sửa tay dự thảo công văn UBND tỉnh theo đúng khung này (cột 3681 : 5409 twip) và yêu cầu
+    ghi vào plugin (sổ lỗi L022; mẫu vàng examples/ubnd/cong-van-ubnd-chap-thuan-dang-ky-xay-dung-vbqppl.docx).
+    Mẫu cũ examples/ubnd/cong-van-ubnd-tinh-chi-dao.docx (6/2026) xếp danh sách bằng dấu cách trong một ô — kiểu
+    trước khi Bạn chốt, không dùng làm khuôn khối Kính gửi; dựng lại khối bằng scripts/dung_kinh_gui.py.
     """
-    if not re.search(r"Số\s*:[\s\d.…]*/\s*[\w-]*SCT", ctx.full_text):
+    if not re.search(r"Số\s*:[\s\d.…]*/\s*[\w-]*(SCT|UBND)", ctx.full_text):
         return []
     kg = _khoi_kinh_gui(doc, ctx)
     if kg is None:

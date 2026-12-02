@@ -1,3 +1,7 @@
+## 02/12/2026 — vbhc-vn 2.46.0: khối Kính gửi nhiều nơi nhận theo bản Bạn sửa tay
+
+- **vbhc-vn 2.46.0**: sổ lỗi L022 — khối Kính gửi nhiều nơi nhận (cả công văn cấp UBND tỉnh do Sở dự thảo) dựng khung bảng 2 cột không viền 3681 : 5409 twip, "Kính gửi:" căn phải ô trái, cơ quan nhận mỗi hàng ở ô phải từ hàng 2; mẫu vàng `examples/ubnd/cong-van-ubnd-chap-thuan-dang-ky-xay-dung-vbqppl.docx`; script mới `scripts/dung_kinh_gui.py`; `build_vb.py` luôn thay bảng Kính gửi cũ; R29 mở rộng sang /UBND, file lỗi r29b.
+
 ## 01/12/2026 (lần 9) — Lượt nâng cấp thứ Ba: 16 plugin từ bản tin EGOV 25/11–01/12/2026 (quy tắc hai tầng)
 
 - **quy-hoach-ct-vn 1.12.0**: ref 17 (mới): Quy hoạch điện VIII điều chỉnh đợt lấy ý kiến 2 (10013/BCT-ĐL; 12126/UBND-KT; bảng ý kiến sở, ngành, Điện lực Lào Cai, các xã); điện mặt trời mái nhà (thông báo Mẫu 01 cấp xã, rà soát trụ sở cơ quan, Nghị quyết HĐND chuyển sang Sở Tư pháp thẩm định); Báo cáo 44/BC-ĐĐBQH giám sát điện lực; chấp thuận nhà đầu tư lưới điện theo NQ 253/2025/QH15, NĐ 272/2026/NĐ-CP (khung ý kiến 7947/SCT-KH); góp ý dự thảo Thông tư an toàn đập lần 2; đề xuất điều chỉnh quy hoạch tỉnh của xã Yên Bình (KCN, CCN Thịnh Hưng); SKILL.md ghi QĐ 768/QĐ-TTg đang điều chỉnh (bản thảo lần 4); ref 11 dẫn sang ref 17.

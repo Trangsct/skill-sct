@@ -43,7 +43,8 @@ Nhóm này có header, ký hiệu, thể thức người ký KHÁC HẲN văn b�
 | Loại văn bản | Cơ quan ban hành | Ký hiệu | File mẫu | Người ký (mẫu) |
 |---|---|---|---|---|
 | Giấy mời họp | UBND tỉnh | `/GM-UBND` (VP: `/GM-VPUBND`) | `examples/ubnd/giay-moi-hop-ubnd.docx` | TL. CHỦ TỊCH - KT. CHÁNH VĂN PHÒNG - PHÓ CHÁNH VĂN PHÒNG |
-| Công văn chỉ đạo của UBND tỉnh | UBND tỉnh | `/UBND-KT` | `examples/ubnd/cong-van-ubnd-tinh-chi-dao.docx` | KT. CHỦ TỊCH - PHÓ CHỦ TỊCH (Ngô Hạnh Phúc) |
+| Công văn chỉ đạo của UBND tỉnh | UBND tỉnh | `/UBND-KT` | `examples/ubnd/cong-van-ubnd-tinh-chi-dao.docx` | KT. CHỦ TỊCH - PHÓ CHỦ TỊCH (Ngô Hạnh Phúc) — khối Kính gửi của mẫu này là kiểu cũ (dấu cách trong một ô), không dùng làm khuôn |
+| Công văn của UBND tỉnh chấp thuận, giao việc gửi một số sở (vd chấp thuận đăng ký xây dựng VBQPPL, áp dụng trình tự rút gọn) | UBND tỉnh | `/UBND-KT` | `examples/ubnd/cong-van-ubnd-chap-thuan-dang-ky-xay-dung-vbqppl.docx` | KT. CHỦ TỊCH - PHÓ CHỦ TỊCH — **mẫu vàng 02/12/2026 (Bạn sửa tay)** cho khối Kính gửi nhiều nơi (khung 2 cột 3681 : 5409, L022) và khối Nơi nhận - ký kẻ dòng như công văn Sở ("Nơi nhận:" ngang "KT. CHỦ TỊCH", 6 dòng trống ô ký) |
 | Công văn VP UBND truyền đạt/đề nghị | VP UBND tỉnh (TL. Chủ tịch) | `/UBND-KT` | `examples/ubnd/cong-van-vp-ubnd-truyen-dat.docx` | TL. CHỦ TỊCH - KT. CHÁNH VĂN PHÒNG - PHÓ CHÁNH VĂN PHÒNG (Hoàng Ngọc Bích) |
 | Thông báo Kết luận của Chủ tịch UBND tỉnh | VP UBND tỉnh | `/TB-VP` | `examples/ubnd/thong-bao-ket-luan-ubnd.docx` | CHÁNH VĂN PHÒNG (Lê Trí Hà) |
 | Phiếu trình giải quyết công việc | VP UBND tỉnh (nội bộ) | (không cấp số) | `examples/ubnd/phieu-trinh-giai-quyet-cong-viec.docx` | Chuyên viên/Lãnh đạo VP trình |

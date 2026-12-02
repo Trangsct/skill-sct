@@ -9,6 +9,8 @@
 
 Không gộp hai báo cáo; bản trước ngày 10 là đầu vào cho bản trước ngày 20.
 
+Chế độ thứ ba, độc lập với NQ 169: báo cáo kết quả thực hiện **Đề án 08-ĐA/TU** (và các nghị quyết chiến lược Sở là cơ quan thường trực) **trước ngày 20 hằng tháng** gửi Ủy ban Kiểm tra Tỉnh ủy, đồng thời Sở Tài chính, Văn phòng UBND tỉnh, Đảng ủy UBND tỉnh, theo đề cương CV 815-CV/UBKTTU — xem ref 24.
+
 ---
 
 ## I. QUY ĐỊNH GỐC (mục III.7 Công văn triển khai UBND tỉnh)

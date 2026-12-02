@@ -9,14 +9,18 @@ Plugin liên quan: hc-sct-vn
 |---|---|---|---|---|
 | 1709/SCT-CN | 01/4/2026 | Sở Công Thương | Từ chối cấp GCN kinh doanh axit nitric (hồ sơ 01TV/2026) | sổ văn bản đi |
 | 221/QĐ-HC | 25/8/2025 | Cục Hóa chất | Phê duyệt Kế hoạch phòng ngừa, ứng phó sự cố hóa chất kho Lô F19 | hồ sơ doanh nghiệp nộp |
+| 8193/SCT-CN | 01/12/2026 | Sở Công Thương | Phúc đáp hồ sơ đề nghị cấp GCN kinh doanh axit nitric | sổ văn bản đi |
+| 8224/SCT-CN | 02/12/2026 | Sở Công Thương | Phúc đáp hồ sơ đề nghị cấp Giấy phép kinh doanh axit sulfuric | sổ văn bản đi |
+| 328/QĐ-HC | 26/10/2026 | Cục Hóa chất | Thành lập Hội đồng thẩm định Kế hoạch phòng ngừa, ứng phó sự cố hóa chất kho bãi Lô F19 | hồ sơ doanh nghiệp |
 
 ## Bước đã xong
 
 1. (22/11/2026) Xác định hai hồ sơ (03/KDHC và 02/KDHC ngày 15/11/2026) đủ thành phần; Kế hoạch 221 có axit nitric lưu chứa ngắn ngày trên xe chuyên dụng tại khu vực bãi riêng, ngoài kho số 1; axit sulfuric đi theo Biện pháp (khoản 5 Điều 36 NĐ 25/2026)
+2. (02/12/2026) (02/12/2026) Sở phúc đáp hai hồ sơ bằng Công văn 8193/SCT-CN và 8224/SCT-CN; đã soạn bộ hồ sơ nộp lại, chờ Quyết định phê duyệt Kế hoạch của Cục Hóa chất
 
 ## Bước tiếp theo
 
-- Chuyên viên lấy ngày tiếp nhận trên hệ thống; đối chiếu bản Kế hoạch có chứng thực Sở lưu (nồng độ axit nitric trong tình huống sự cố, kích thước và số đê bao, khối lượng); tổ chức kiểm tra thực tế hai hồ sơ; sửa lại hai dự thảo
+- Công ty hoàn thành thẩm định Kế hoạch tại Cục Hóa chất (Quyết định 328/QĐ-HC); thống nhất nồng độ axit sulfuric giữa hồ sơ (51 - 98%) và Kế hoạch (90 - 100%); xác định lại quy mô kinh doanh năm; có Quyết định phê duyệt thì điền số, ngày và nộp lại hai hồ sơ
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -24,7 +28,7 @@ Plugin liên quan: hc-sct-vn
 
 ## Quyết định của Bạn
 
-- chưa có thông tin trong kho
+- (02/12/2026) 02/12/2026: giúp doanh nghiệp hoàn thiện lại hai hồ sơ theo hướng dẫn của Sở, đúng quy định pháp luật
 
 ## Yêu cầu riêng một lần
 
@@ -35,3 +39,8 @@ Plugin liên quan: hc-sct-vn
 ### 22/11/2026
 - Việc đã làm: tạo tệp trạng thái từ mẫu; Rà hai dự thảo công văn phúc đáp của chuyên viên (19/11/2026); lập ý kiến hướng dẫn thẩm định; đánh giá lại Văn bản 1709/SCT-CN; đối chiếu bản thảo Kế hoạch (8/2024) và ảnh các trang 28, 30, 42, 50 quyển Kế hoạch kèm Quyết định 221/QĐ-HC do Công ty gửi
 - Văn bản đã xuất: 2026.11.22. Hướng dẫn thẩm định hồ sơ HNO3, H2SO4.docx (bản 2)
+
+### 02/12/2026
+- Việc đã làm: Đọc hai công văn phúc đáp của Sở; soạn lại Văn bản đề nghị (axit nitric 68% - 98% một dòng), Văn bản đề nghị và Phương án kiểm soát axit sulfuric; lập hướng dẫn hoàn thiện từng hồ sơ; hồ sơ nộp lại dùng Quyết định phê duyệt Kế hoạch của Cục Hóa chất thay Quyết định 221 và Biện pháp
+- Văn bản đã xuất: Ho so nop lai - GCN kinh doanh HNO3.zip; Ho so nop lai - Giay phep kinh doanh H2SO4.zip (bản 1)
+- Quyết định của Bạn: 02/12/2026: giúp doanh nghiệp hoàn thiện lại hai hồ sơ theo hướng dẫn của Sở, đúng quy định pháp luật

@@ -11,6 +11,7 @@ Plugin liên quan: kccn-sct-vn
 | 4093/QĐ-UBND | 02/11/2026 | Chủ tịch UBND tỉnh | Thành lập Tổ hỗ trợ doanh nghiệp KCN Đông Phố Mới phải di chuyển | vlncn-laocai/theo-doi/2026/4093_QD-UBND.md |
 | 279-TB/VPTU | 12/10/2026 | Văn phòng Tỉnh ủy | Kết luận Trưởng BCĐ GPMB các dự án trọng điểm về GPMB đường sắt (mục 4: KCN Đông Phố Mới) | đính kèm 4093_QD-UBND (kho riêng tư) |
 | 7696/SCT-KH | 16/11/2026 | Sở Công Thương | Tham gia ý kiến hồ sơ Nhiệm vụ Quy hoạch phân khu xây dựng Ga và vùng phụ cận đường sắt Lào Cai - Hà Nội - Hải Phòng (lần 2) | — |
+| 700/BC-TGV | 21/10/2026 | Tổ Giúp việc BCĐ GPMB đường sắt LC-HN-HP | Tình hình GPMB đến 18/10/2026 (kỳ trước BC 727); egov1 vào sổ 700/BC-SXD | kho riêng tư; tóm tắt kccn-sct-vn ref 56 mục H |
 
 ## Bước đã xong
 
@@ -26,6 +27,7 @@ Plugin liên quan: kccn-sct-vn
 - (12/11/2026) Khu Bản Qua: ref 17 ghi 95 ha, BC 727 ghi khoảng 75 ha — chưa có QĐ 1406/QĐ-UBND bản gốc để chốt
 - (12/11/2026) Quan hệ Khu Thống Nhất (san gạt 23,6 ha, QĐ 1841/QĐ-UBND) với CCN Thống Nhất 35 ha (QĐ 525) chưa có văn bản xác nhận
 - (12/11/2026) BC 727 dẫn cả TB 153 và TB 158/TB-VPUBND ngày 04/9/2026 — đối chiếu bản gốc
+- (02/12/2026) QĐ 1889/QĐ-BXD: BC 700 ghi ngày 29/10/2025, BC 727 ghi 30/10/2025 — đối chiếu bản gốc
 
 ## Quyết định của Bạn
 
@@ -43,3 +45,7 @@ Plugin liên quan: kccn-sct-vn
 
 ### 17/11/2026
 - Việc đã làm: Lượt nâng cấp plugin 17/11/2026: đọc 7696/SCT-KH
+
+### 02/12/2026
+- Việc đã làm: Nạp Báo cáo 700/BC-TGV ngày 21/10/2026 (GPMB đến 18/10/2026) vào kho riêng tư; kccn-sct-vn ref 56 mục H (đối chiếu với BC 727)
+- Câu hỏi chưa được trả lời: QĐ 1889/QĐ-BXD: BC 700 ghi ngày 29/10/2025, BC 727 ghi 30/10/2025 — đối chiếu bản gốc

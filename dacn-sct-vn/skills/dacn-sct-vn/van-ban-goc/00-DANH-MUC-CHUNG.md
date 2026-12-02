@@ -7,7 +7,7 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 406 văn bản gốc (406 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 407 văn bản gốc (407 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
@@ -38,6 +38,7 @@ Thống kê: 406 văn bản gốc (406 có bản .txt) ở 20 plugin; 30 văn b�
 | 496/KH-UBND | 19/10/2026 | Phat trien KHCN DMST tinh Lao Cai 2026 2030 | dacn-sct-vn | `dacn-sct-vn/skills/dacn-sct-vn/van-ban-goc/2026.10.19-496.KH.UBND-Phat-trien-KHCN-DMST-tinh-Lao-Cai-2026-2030.pdf` | có |
 | 3865/QĐ-UBND | 17/10/2026 | Thanh lap CCN Xuan Ai | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2026.10.17-3865.QD.UBND-Thanh-lap-CCN-Xuan-Ai.pdf` | có |
 | 36/2026/NQ-HĐND | 15/10/2026 | Sua doi bo sung bang gia dat Lao Cai | dat-dai-sct-vn | `dat-dai-sct-vn/skills/dat-dai-sct-vn/van-ban-goc/tinh/2026.10.15-36.2026.NQ.HDND-Sua-doi-bo-sung-bang-gia-dat-Lao-Cai.docx` | có |
+| 40/2026/NQ-HĐND | 15/10/2026 | Noi dung muc chi QLNN thi hanh phap luat XLVPHC | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/chung/2026.10.15-40.2026.NQ.HDND-Noi-dung-muc-chi-QLNN-thi-hanh-phap-luat-XLVPHC.pdf` | có (OCR) |
 | 10349/UBND-KT | 09/10/2026 | Tang cuong theo doi nam bat SXKD doanh nghiep | dacn-sct-vn | `dacn-sct-vn/skills/dacn-sct-vn/van-ban-goc/2026.10.09-10349.UBND.KT-Tang-cuong-theo-doi-nam-bat-SXKD-doanh-nghiep.pdf` | có (OCR) |
 | 8280788124/GCNDKDT | 09/10/2026 | Dieu chinh lan 5 Bao Bi thung phuy KCN Tang Loong | dacn-sct-vn | `dacn-sct-vn/skills/dacn-sct-vn/van-ban-goc/2026.10.09-8280788124.GCNDKDT-Dieu-chinh-lan-5-Bao-Bi-thung-phuy-KCN-Tang-Loong.pdf` | có |
 | 3628/QĐ-UBND | 02/10/2026 |  | sct-laocai-org-vn | `sct-laocai-org-vn/skills/sct-laocai-org-vn/van-ban-goc/2026.10.02-QD-3628-QD-UBND.pdf` | có (OCR) |

@@ -1,5 +1,9 @@
 # CHANGELOG — xp-sct-vn
 
+## 1.12.0 — 02/12/2026 — Nạp NQ 40/2026/NQ-HĐND (mức chi quản lý nhà nước về thi hành pháp luật XLVPHC)
+
+- Bản gốc + `.txt` tại `van-ban-goc/chung/`; `references/00` mục J; INDEX. Chi tiết: `CHANGELOG-v2026.12.02.md`.
+
 ## 1.8.1 — 18/10/2026 — Căn cứ chức năng Sở: QĐ 3628/QĐ-UBND ngày 02/10/2026 thay QĐ 05/2025/QĐ-UBND (chuyển từ PR 112/115)
 
 - Thay dẫn QĐ 05/2025/QĐ-UBND → **QĐ 3628/QĐ-UBND ngày 02/10/2026** (Quy định CNNV, quyền hạn, cơ cấu tổ chức Sở Công Thương — 06 phòng, có Phòng Quản lý khoáng sản; không có khu công nghiệp) trong mẫu văn bản, reference: `SKILL.md`; `mau-van-ban/01-QD-kiem-tra-Mau-03.md`; `mau-van-ban/07-QD-XPHC-Mau-02-ND118.md`; `mau-van-ban/11-QD-tam-dung-dinh-chi-Mau-07-08.md`; `mau-van-ban/13-QD-giao-nhiem-vu-lap-bien-ban-VPHC.md`; `references/00-phan-chung-luat-xlvphc.md`; `references/01-vlncn-hoachat/07-quy-trinh-kiem-tra-chuyen-nganh-tt56.md`; `references/09-doi-chieu-ban-goc-cac-nhanh.md`. Dòng nói về văn bản đã ký trước 02/10/2026 giữ nguyên dẫn cũ, ghi "lịch sử". Nguồn: `sct-laocai-org-vn` ref 04; bản gốc + `.txt`: `sct-laocai-org-vn/skills/sct-laocai-org-vn/van-ban-goc/2026.10.02-QD-3628-QD-UBND.pdf`. Máy kiểm: rule `qd-05-2025-da-thay-bang-qd-3628` trong `scripts/check_facts.py`.

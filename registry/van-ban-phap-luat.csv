@@ -439,6 +439,7 @@ TT 38/2018,TT,1,1,attp-sct-vn,,,,,,,
 TT 43/2018,TT,2,21,attp-sct-vn;xp-sct-vn,attp-sct-vn,,,,,,
 TT 57/2018,TT,1,5,attp-sct-vn,attp-sct-vn,,,,,,
 TT 8/2018,TT,1,1,attp-sct-vn,,,,,,,
+TT 19/2017,TT,1,1,xp-sct-vn,,,,,,,
 TT 32/2017,TT,1,2,hc-sct-vn,,,,,,,
 TT 34/2017,TT,1,1,hl-vlncn-sct-vn,,,,,,,
 TT 40/2017,TT,1,1,qlks-sct-vn,,,,,,,
@@ -640,7 +641,7 @@ QĐ 23/2026/QĐ-TTG,QĐ,1,1,kccn-sct-vn,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn,,,,,
 QĐ 232/2026/QĐ-GTYB,QĐ,1,1,sd-vlncn-sct-vn,,,,,,,
 QĐ 28/2026/QĐ-UBND,QĐ,1,2,ho-so-sct-vn,bvmt-sct-vn;qlks-sct-vn,05/05/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=14732017&t=0&hxl=; chưa kiểm ngày hiệu lực; Sửa đổi, bổ sung một số điều của Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước "
 QĐ 38/2026/QĐ-UBND,QĐ,1,1,ho-so-sct-vn,,,,,,,
-QĐ 40/2026/QĐ-UBND,QĐ,3,18,dat-dai-sct-vn;ho-so-sct-vn;kccn-sct-vn,bvmt-sct-vn;dat-dai-sct-vn,31/5/2026,01/6/2026,QĐ 47/2026/QĐ-UBND (bãi bỏ Điều 4 từ 28/6/2026),,,Phân cấp thẩm quyền đất đai cho Chủ tịch UBND cấp xã (Lào Cai); PCT Nguyễn Thành Sinh ký
+QĐ 40/2026/QĐ-UBND,QĐ,3,18,dat-dai-sct-vn;ho-so-sct-vn;kccn-sct-vn,bvmt-sct-vn;dat-dai-sct-vn;xp-sct-vn,31/5/2026,01/6/2026,QĐ 47/2026/QĐ-UBND (bãi bỏ Điều 4 từ 28/6/2026),,,Phân cấp thẩm quyền đất đai cho Chủ tịch UBND cấp xã (Lào Cai); PCT Nguyễn Thành Sinh ký
 QĐ 42/2026/QĐ-TTG,QĐ,2,20,bvmt-sct-vn;kccn-sct-vn,bvmt-sct-vn,,25/9/2026,,,,Danh mục cơ sở kiểm kê KNK (18 cơ sở công thương Lào Cai)
 QĐ 43/2026/QĐ-UBND,QĐ,1,6,dat-dai-sct-vn,dat-dai-sct-vn,16/6/2026,25/6/2026,,,,"Giám sát, nghiệm thu sản phẩm dịch vụ công lĩnh vực đất đai dùng NSNN (Lào Cai)"
 QĐ 46/2026/QĐ-TTG,QĐ,1,1,kccn-sct-vn,attp-sct-vn,,,,,,
@@ -992,6 +993,7 @@ NQ 21/2026/NQ-HĐND,NQ,1,1,quy-hoach-ct-vn,bvmt-sct-vn;pccc-sct-vn;qlks-sct-vn,,
 NQ 24/2026/NQ-CP,NQ,1,2,xd-sct-vn,hc-sct-vn;xd-sct-vn,,,,,,
 NQ 28/2026/NQ-CP,NQ,1,1,qlks-sct-vn,bvmt-sct-vn;qlks-sct-vn,,,,,,
 NQ 36/2026/NQ-HĐND,NQ,1,1,dat-dai-sct-vn,dat-dai-sct-vn;xd-sct-vn,,,,,,
+NQ 40/2026/NQ-HĐND,NQ,1,1,xp-sct-vn,bvmt-sct-vn;dat-dai-sct-vn;xp-sct-vn,15/10/2026,01/11/2026,,,,"HĐND tỉnh Lào Cai — nội dung, mức chi quản lý nhà nước về thi hành pháp luật XLVPHC; bãi bỏ NQ 13/2017/NQ-HĐND, NQ 16/2019/NQ-HĐND; bản gốc xp-sct-vn/van-ban-goc/chung; đối chiếu bản quét 02/12/2026"
 NQ 66.11/2026/NQ-CP,NQ,1,2,dat-dai-sct-vn,dat-dai-sct-vn,06/01/2026,06/01/2026 → 28/02/2027,,,,Đấu giá quyền sử dụng đất khi giao đất ở
 NQ 66.13/2026/NQ-CP,NQ,1,2,attp-sct-vn,attp-sct-vn,,,,,,
 NQ 66.16/2026/NQ-CP,NQ,1,6,attp-sct-vn,,,,,,,
@@ -1007,12 +1009,15 @@ NQ 66.10/2025/NQ-CP,NQ,1,1,kccn-sct-vn,,,,,,,
 NQ 66.3/2025/NQ-CP,NQ,1,7,dat-dai-sct-vn,dat-dai-sct-vn,15/9/2025,15/9/2025 → 28/02/2027,,,,Tháo gỡ vướng mắc khi quy hoạch sử dụng đất quốc gia chưa điều chỉnh; k2 Đ2 căn cứ thu hồi đất
 NQ 66.4/2025/NQ-CP,NQ,1,5,qlks-sct-vn,,,,,,,
 NQ 2/2024/NQ-HĐTP,NQ,1,1,pccc-sct-vn,,,,,,,
+NQ 16/2019/NQ-HĐND,NQ,1,1,xp-sct-vn,,,,,,,
 NQ 19/2019/NQ-HĐND,NQ,1,1,dat-dai-sct-vn,,,,,,,
+NQ 13/2017/NQ-HĐND,NQ,1,1,xp-sct-vn,,17/7/2017,,NQ 16/2019/NQ-HĐND,NQ 40/2026/NQ-HĐND (bãi bỏ từ 01/11/2026),,HĐND tỉnh Lào Cai — mức chi quản lý nhà nước về thi hành pháp luật XLVPHC; hết hiệu lực 01/11/2026 theo k2 Đ4 NQ 40/2026/NQ-HĐND
 NQ 1/NQ-CP,NQ,2,9,bpb-sct-vn;dacn-sct-vn,,,,,,,
 NQ 109/NQ-CP,NQ,1,2,dacn-sct-vn,,,,,,,
 NQ 110/NQ-CP,NQ,2,2,qlks-sct-vn;quy-hoach-ct-vn,,,,,,,
 NQ 111/NQ-CP,NQ,1,5,ho-so-sct-vn,,,,,,,
 NQ 119/NQ-CP,NQ,2,2,qlks-sct-vn;quy-hoach-ct-vn,,,,,,,
+NQ 12/NQ-HĐND,NQ,1,1,xp-sct-vn,kccn-sct-vn,,,,,,
 NQ 122/NQ-CP,NQ,1,2,bvmt-sct-vn,,,,,,,
 NQ 168/NQ-CP,NQ,1,1,qlks-sct-vn,,,,,,,
 NQ 169/NQ-CP,NQ,2,14,bpb-sct-vn;dacn-sct-vn,,27/6/2026,,,,,Mục tiêu tăng trưởng — dacn-sct-vn

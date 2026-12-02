@@ -28,9 +28,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Chủ đầu tư xem phương án 4 (57,00 ha)
-- Chờ ý kiến còn thiếu theo 7748/SCT-CN (hạn 24/11/2026 đã qua): Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh
-- Đủ ý kiến thì soạn công văn của Sở gửi UBND xã Bát Xát đề nghị chỉ đạo hai nhà đầu tư hoàn thiện hồ sơ, tổng hợp ý kiến các sở, ngành
+- Đề nghị chủ đầu tư bổ sung, hoàn thiện Báo cáo đầu tư; chờ ý kiến Sở Tài chính, Sở NN&MT, Sở VHTTDL, Công an tỉnh; lập Hội đồng đánh giá lựa chọn chủ đầu tư (02 nhà đầu tư)
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -44,6 +42,7 @@ Plugin liên quan: kccn-sct-vn
 - (02/12/2026) Sở Tài chính: Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành (54 ha, tổng vốn 570.000 triệu đồng) — vốn vay 78,95% chưa có cam kết hỗ trợ tài chính hoặc bảo lãnh theo điểm d khoản 1 Điều 9 NĐ 32/2024 (sửa bởi NĐ 303/2026); vốn chủ sở hữu 21,05% chưa có tài liệu chứng minh đã góp đủ vốn điều lệ
 - (02/12/2026) Sở Tài chính: Công ty cổ phần Cụm công nghiệp Kim Thành (khoảng 57 ha, tổng vốn 685.000 triệu đồng) — vốn chủ sở hữu theo vốn điều lệ chỉ đạt 9,64%, thấp hơn mức 15% (điểm c khoản 2 Điều 9 Luật Kinh doanh bất động sản 2023; điểm b khoản 1 Điều 6 NĐ 96/2024/NĐ-CP); văn bản ngân hàng ngày 13/11/2026 không có giá trị bảo lãnh và ban hành sau thời điểm kết thúc tiếp nhận (17h00 ngày 09/11/2026) — Sở Công Thương xem xét tính hợp lệ
 - (02/12/2026) Sở Tài chính đề nghị Sở Công Thương rà điều kiện thành lập (khoản 1 Điều 8 NĐ 32/2024, sửa tại khoản 3 Điều 1 NĐ 303/2026), thống nhất quy mô 54/57 ha làm cơ sở tính vốn chủ sở hữu tối thiểu, rà trình tự tiếp nhận (TB 699, 701, 705/TB-UBND; khoản 1 Điều 10 NĐ 32/2024), rà đủ nội dung Báo cáo đầu tư (khoản 2 Điều 9 NĐ 32/2024)
+- (02/12/2026) Báo cáo đầu tư bản 30/11/2026: bảng tọa độ sai dấu thập phân (gấp 10 lần), thiếu hệ tọa độ; còn số liệu theo 54 ha (cơ cấu đất, mục tiêu, kinh phí bồi thường); tổng mức đầu tư 780 tỷ khác 570 tỷ trong thông báo ngân hàng; chưa có tài liệu năng lực, kinh nghiệm; lao động, đất công nghiệp, lấp đầy không thống nhất
 
 ## Quyết định của Bạn
 
@@ -76,5 +75,5 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Lượt nâng cấp 01/12/2026: đọc ý kiến Sở Xây dựng 7825/SXD-PTĐT
 
 ### 02/12/2026
-- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh
+- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh; Rà soát Báo cáo đầu tư bản 30/11/2026 của Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành, bản đồ, bảng tọa độ, tài liệu ngân hàng đối chiếu ý kiến 7825/SXD-PTĐT và bộ tiêu chí chuẩn (khuôn QĐ 3936/QĐ-HĐ)
 - Quyết định của Bạn: Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát

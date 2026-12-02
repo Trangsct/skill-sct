@@ -142,19 +142,37 @@ danh mục):
 
 ## V. KCN VÕ LAO — QĐ 2463/QĐ-UBND ngày 16/7/2026
 
+> Cập nhật 02/12/2026: GCN đăng ký đầu tư điều chỉnh lần thứ 01 ngày 01/12/2026 đổi tiến độ thành liền khối, không chia giai đoạn, hoàn thành Quý IV/2032 — mục V-ter.
+
 > Cập nhật 07/10/2026: Ban Chỉ đạo KCN Võ Lao, Bản Qua (QĐ 2029/QĐ-UBND 10/6/2026) và kết luận Chủ tịch UBND tỉnh ngày 29/9/2026 (TB 173/TB-VPUBND 01/10/2026: bàn giao ≥ 20 ha trong tháng 10, ~100 ha cuối tháng 11, khởi công tháng 11/2026) — reference `45`.
 
 | Nội dung | Chi tiết |
 |---|---|
 | Văn bản | Quyết định số 2463/QĐ-UBND ngày 16/7/2026 của **UBND tỉnh Lào Cai** (TM. UBND, Chủ tịch Nguyễn Tuấn Anh ký; lưu VT, KT (Long)) |
-| Nhà đầu tư | **Công ty CP đầu tư hạ tầng Châu Giang**; GCN ĐKDN 5300826822 (cấp lần đầu 30/9/2024, điều chỉnh bổ sung lần 3 ngày 22/10/2025); trụ sở số 348 đường Nhạc Sơn, phường Lào Cai; Tổng Giám đốc Bùi Trung Hiếu |
+| Nhà đầu tư | **Công ty Cổ phần Tập đoàn Châu Giang** (QĐ 2463 cấp cho Công ty Cổ phần Đầu tư Châu Giang; các văn bản trước 12/2026 có chỗ ghi "Công ty CP Đầu tư hạ tầng Châu Giang" — lịch sử); GCN ĐKDN 5300826822 (cấp lần đầu 30/9/2024, điều chỉnh bổ sung lần 4 ngày 05/10/2026); trụ sở số 348 đường Nhạc Sơn, phường Lào Cai; Tổng Giám đốc Bùi Trung Hiếu |
 | Dự án | Đầu tư xây dựng và kinh doanh kết cấu hạ tầng KCN Võ Lao — KCN tổng hợp, đa ngành (cơ khí, chế tạo, điện tử, điện lạnh, chế biến, hàng tiêu dùng, công nghiệp phụ trợ và chế biến sâu sản phẩm của KCN Tằng Loỏng, theo quy hoạch phân khu tại QĐ 03/QĐ-UBND ngày 03/01/2025) |
 | Địa điểm | **Xã Võ Lao và xã Tằng Loỏng, tỉnh Lào Cai** (KHÔNG chỉ riêng xã Võ Lao) |
 | Quy mô | **482,6 ha** ⚠️ LƯU Ý: QĐ 525 quy hoạch Võ Lao GĐ1 = 500 ha; diện tích được chấp thuận CTĐT là 482,6 ha. Quy hoạch dùng 500 ha (QĐ 525), dự án cụ thể dùng 482,6 ha (QĐ 2463) |
 | Tổng vốn | 5.171,344 tỷ đồng (vốn góp NĐT 775,7016 tỷ = 15%; vốn vay TCTD 4.395,6424 tỷ = 85%) |
 | Thời hạn | 70 năm kể từ ngày được Nhà nước giao đất, cho thuê đất, chuyển mục đích sử dụng đất |
-| Tiến độ | 2 giai đoạn: **GĐ1 (200 ha)** — chuẩn bị đầu tư QIII/2026-QII/2027, khởi công QII/2027, xây dựng đến QIII/2029, hoàn thành đưa vào sử dụng QIII/2029; **GĐ2 (282,6 ha còn lại, sau năm 2030)** — thủ tục QIII/2030-QII/2031, khởi công QII/2031, hoàn thành QIV/2032 |
+| Tiến độ | **Từ 01/12/2026 theo GCN ĐKĐT điều chỉnh lần thứ 01 (mục V-ter dưới đây): không chia giai đoạn, toàn bộ 482,6 ha, Quý III/2026 – Quý IV/2032.** Tiến độ gốc QĐ 2463 (lịch sử, đã thay): 2 giai đoạn: **GĐ1 (200 ha)** — chuẩn bị đầu tư QIII/2026-QII/2027, khởi công QII/2027, xây dựng đến QIII/2029, hoàn thành đưa vào sử dụng QIII/2029; **GĐ2 (282,6 ha còn lại, sau năm 2030)** — thủ tục QIII/2030-QII/2031, khởi công QII/2031, hoàn thành QIV/2032 |
 | Căn cứ chính | Kết luận 301-KL/TU ngày 03/7/2026 của BTV Tỉnh ủy; Văn bản 12258/ANKT-ANTCĐT ngày 14/7/2026 của Cục An ninh kinh tế - Bộ Công an; Báo cáo thẩm định 17/BC-BQL ngày 23/01/2026 và Báo cáo thẩm định bổ sung 217/BC-BQL ngày 09/7/2026 của BQL KKT; hồ sơ NĐT nộp lần 1 ngày 21/11/2025, chỉnh sửa 10/01/2026 |
+
+## V-ter. KCN VÕ LAO — GCN ĐĂNG KÝ ĐẦU TƯ (mã số dự án 1708417038)
+
+Ban Quản lý Khu kinh tế tỉnh cấp (Trưởng ban Vương Trinh Quốc ký). GCN không có số văn bản, viện dẫn bằng mã số dự án và ngày chứng nhận.
+
+| Nội dung | Chi tiết |
+|---|---|
+| Chứng nhận lần đầu | **09/10/2026** (ref 49 trước đây ghi "GCNĐKĐT 16/10/2026" — sai, đã sửa theo GCN) |
+| Điều chỉnh lần thứ 01 | **01/12/2026** — chỉ điều chỉnh **tiến độ thực hiện dự án**; thay thế GCN cấp ngày 09/10/2026, hiệu lực từ ngày ký |
+| Căn cứ điều chỉnh | QĐ 2463/QĐ-UBND ngày 16/7/2026; hồ sơ đề nghị điều chỉnh nhà đầu tư nộp 04/11/2026; Văn bản 12342/UBND-XD ngày 30/11/2026 của UBND tỉnh về rà soát, giải quyết đề nghị điều chỉnh; Báo cáo thẩm định 57/BC-QHXD ngày 01/12/2026 của Phòng Quản lý Quy hoạch, Xây dựng và Đầu tư (BQL KKT); Luật Đầu tư 143/2025/QH15, NĐ 96/2026/NĐ-CP, TT 55/2026/TT-BTC, QĐ 17/2025/QĐ-UBND |
+| Nhà đầu tư | Công ty Cổ phần Tập đoàn Châu Giang (GCN ĐKDN 5300826822, điều chỉnh lần 4 ngày 05/10/2026) |
+| Giữ nguyên | Quy mô và diện tích đất 482,6 ha; địa điểm xã Võ Lao và xã Tằng Loỏng; tổng vốn 5.171,344 tỷ đồng (góp 15% = 775,7016 tỷ; vay 85% = 4.395,6424 tỷ); thời hạn 70 năm; 05 mục tiêu VSIC 4299, 6810, 3700, 3600, 5210 |
+| **Tiến độ mới** | Thực hiện liên tục trên toàn bộ 482,6 ha, **không phân chia giai đoạn**, Quý III/2026 – Quý IV/2032: (1) chuẩn bị đầu tư Quý III/2026 – Quý II/2029 (thủ tục để được giao đất, cấp phép xây dựng toàn bộ diện tích: GPMB, ĐTM, PCCC, rà phá bom mìn, báo cáo nghiên cứu khả thi…); (2) **khởi công từ Quý IV/2026** (đợt đầu trên phần diện tích đã bàn giao mặt bằng, các phân khu sau cuốn chiếu); (3) xây dựng Quý IV/2026 – Quý IV/2032: **đến Quý III/2029 hoàn thành tối thiểu 200 ha**, Quý IV/2029 – Quý IV/2032 phần còn lại; (4) hoàn thành đưa toàn bộ vào hoạt động **Quý IV/2032**, phân khu xong trước được khai thác từng phần |
+| Trách nhiệm Sở Công Thương | Cùng BQL KKT giám sát thực hiện dự án; hướng dẫn, theo dõi, đôn đốc nhà đầu tư (Điều 3 khoản 3); nhận báo cáo giám sát, đánh giá đầu tư hằng quý, cả năm của nhà đầu tư (cùng BQL KKT, UBND xã Võ Lao, UBND xã Tằng Loỏng) |
+
+Cách dùng: báo cáo, văn bản từ 01/12/2026 nêu tiến độ KCN Võ Lao theo GCN điều chỉnh này; không còn viết tiến độ 2 giai đoạn của QĐ 2463 (lịch sử: GĐ1 200 ha khởi công Quý II/2027, GĐ2 sau năm 2030). Mốc 200 ha đến Quý III/2029 là mốc xây dựng tối thiểu trong một dự án liền khối, không gọi là "giai đoạn 1".
 
 ## V-bis. TIẾN ĐỘ SAU CHẤP THUẬN CTĐT + KCN CAM ĐƯỜNG (Báo cáo BQL KKT tháng 7/2026)
 

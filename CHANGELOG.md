@@ -1,3 +1,9 @@
+## 02/12/2026 (lần 2) — kccn-sct-vn 1.77.0: GCN đăng ký đầu tư điều chỉnh KCN Võ Lao
+
+- **kccn-sct-vn 1.77.0**: ref 15 mục V-ter — GCN ĐKĐT KCN Võ Lao (mã 1708417038; lần đầu 09/10/2026, điều chỉnh lần 01 ngày 01/12/2026): tiến độ liền khối 482,6 ha Quý III/2026 – Quý IV/2032, khởi công từ Quý IV/2026, tối thiểu 200 ha đến Quý III/2029; tiến độ 2 giai đoạn của QĐ 2463 thành lịch sử; nhà đầu tư Công ty Cổ phần Tập đoàn Châu Giang; sửa ref 12, 14, 26, 45, 49 (ngày GCN lần đầu 09/10/2026).
+- **dacn-sct-vn 1.18.1**, **qlks-sct-vn 2.16.1**: sửa tên nhà đầu tư KCN Võ Lao (dacn ref 10 + du-an-hoan-thanh-2026.json; qlks ref 21).
+- **check_facts.py**: rule `vo-lao-nha-dau-tu-tap-doan-chau-giang`.
+
 ## 02/12/2026 — vbhc-vn 2.46.0: khối Kính gửi nhiều nơi nhận theo bản Bạn sửa tay
 
 - **vbhc-vn 2.46.0**: sổ lỗi L022 — khối Kính gửi nhiều nơi nhận (cả công văn cấp UBND tỉnh do Sở dự thảo) dựng khung bảng 2 cột không viền 3681 : 5409 twip, "Kính gửi:" căn phải ô trái, cơ quan nhận mỗi hàng ở ô phải từ hàng 2; mẫu vàng `examples/ubnd/cong-van-ubnd-chap-thuan-dang-ky-xay-dung-vbqppl.docx`; script mới `scripts/dung_kinh_gui.py`; `build_vb.py` luôn thay bảng Kính gửi cũ; R29 mở rộng sang /UBND, file lỗi r29b.

@@ -28,7 +28,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Doanh nghiệp bổ sung phần bôi tím (kinh nghiệm, nhân sự, cổ đông và chứng từ góp vốn, thông báo ngân hàng cập nhật, số hộ, tên suối, giá cho thuê lại đất, bảng hiện trạng 56,96 ha) rồi nộp lại tại UBND xã Bát Xát
+- Doanh nghiệp bổ sung kinh nghiệm, nhân sự, số hộ, tên suối, bảng hiện trạng 56,96 ha, gia hạn thông báo ngân hàng; ký và nộp tại UBND xã Bát Xát
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -52,6 +52,7 @@ Plugin liên quan: kccn-sct-vn
 - (02/12/2026) Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát
 - (02/12/2026) Tổng mức đầu tư tính lại theo suất vốn QĐ 425/QĐ-BXD, hệ số vùng 0,902: 762.770 triệu đồng; vốn chủ sở hữu 120 tỷ đồng (15,73%); cơ cấu đất: nhà máy, kho tàng 39,03 ha; dịch vụ 1,49 ha; hạ tầng kỹ thuật 1,12 ha; cây xanh, mặt nước 8,60 ha; giao thông 6,76 ha
 - (02/12/2026) Vốn theo năm: 2027 là 137.629 triệu đồng (vốn chủ sở hữu 120.000), 2028 là 270.273, năm 2029 - quý I/2030 là 354.868 triệu đồng
+- (02/12/2026) Bạn chốt tổng mức đầu tư 570 tỷ đồng: vốn chủ sở hữu 120.000 triệu đồng (21,05%), vay 450.000 triệu đồng; giá cho thuê lại đất 3.500 đồng/m²/tháng
 
 ## Yêu cầu riêng một lần
 
@@ -77,6 +78,6 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Lượt nâng cấp 01/12/2026: đọc ý kiến Sở Xây dựng 7825/SXD-PTĐT
 
 ### 02/12/2026
-- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh; Rà soát Báo cáo đầu tư bản 30/11/2026 của Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành, bản đồ, bảng tọa độ, tài liệu ngân hàng đối chiếu ý kiến 7825/SXD-PTĐT và bộ tiêu chí chuẩn (khuôn QĐ 3936/QĐ-HĐ); Hoàn thiện lại bộ hồ sơ để Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành nộp lại từ đầu: Văn bản đề nghị theo Mẫu số 01, Báo cáo đầu tư sửa toàn bộ, bản đồ vị trí ranh giới, sơ đồ định hướng tổ chức không gian, bảng tọa độ, KMZ, DXF; Rà soát trình bày Báo cáo đầu tư; hoàn thiện Bản cam kết và Kế hoạch bố trí, huy động vốn theo tổng mức đầu tư 762.770 triệu đồng, 57 ha; gộp bộ hồ sơ 01-08 thành tệp nén để doanh nghiệp ký lại
-- Quyết định của Bạn: Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát; Tổng mức đầu tư tính lại theo suất vốn QĐ 425/QĐ-BXD, hệ số vùng 0,902: 762.770 triệu đồng; vốn chủ sở hữu 120 tỷ đồng (15,73%); cơ cấu đất: nhà máy, kho tàng 39,03 ha; dịch vụ 1,49 ha; hạ tầng kỹ thuật 1,12 ha; cây xanh, mặt nước 8,60 ha; giao thông 6,76 ha; Vốn theo năm: 2027 là 137.629 triệu đồng (vốn chủ sở hữu 120.000), 2028 là 270.273, năm 2029 - quý I/2030 là 354.868 triệu đồng
-- Văn bản đã xuất: Hồ sơ nộp lại CCN Bát Xát (02/12/2026); Hồ sơ CCN Bát Xát.zip (bản 2)
+- Việc đã làm: Đọc 9685/STC-TĐ ngày 01/12/2026 của Sở Tài chính (bản ký số, đọc bằng pdftotext); tra sổ: chưa có ý kiến Sở Nông nghiệp và Môi trường, Sở Văn hóa, Thể thao và Du lịch, Công an tỉnh; Rà soát Báo cáo đầu tư bản 30/11/2026 của Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành, bản đồ, bảng tọa độ, tài liệu ngân hàng đối chiếu ý kiến 7825/SXD-PTĐT và bộ tiêu chí chuẩn (khuôn QĐ 3936/QĐ-HĐ); Hoàn thiện lại bộ hồ sơ để Công ty cổ phần Đầu tư và Phát triển Tân Kim Thành nộp lại từ đầu: Văn bản đề nghị theo Mẫu số 01, Báo cáo đầu tư sửa toàn bộ, bản đồ vị trí ranh giới, sơ đồ định hướng tổ chức không gian, bảng tọa độ, KMZ, DXF; Rà soát trình bày Báo cáo đầu tư; hoàn thiện Bản cam kết và Kế hoạch bố trí, huy động vốn theo tổng mức đầu tư 762.770 triệu đồng, 57 ha; gộp bộ hồ sơ 01-08 thành tệp nén để doanh nghiệp ký lại; Chốt tổng mức đầu tư 570.000 triệu đồng, tính lại toàn bộ hồ sơ; bổ sung ngành nghề, cổ đông sáng lập từ hồ sơ đăng ký doanh nghiệp; làm bìa hồ sơ, bìa báo cáo đầu tư và danh mục thành phần hồ sơ
+- Quyết định của Bạn: Lưu ý kiến Sở Tài chính vào plugin; đủ ý kiến các cơ quan mới soạn công văn gửi UBND xã Bát Xát; Tổng mức đầu tư tính lại theo suất vốn QĐ 425/QĐ-BXD, hệ số vùng 0,902: 762.770 triệu đồng; vốn chủ sở hữu 120 tỷ đồng (15,73%); cơ cấu đất: nhà máy, kho tàng 39,03 ha; dịch vụ 1,49 ha; hạ tầng kỹ thuật 1,12 ha; cây xanh, mặt nước 8,60 ha; giao thông 6,76 ha; Vốn theo năm: 2027 là 137.629 triệu đồng (vốn chủ sở hữu 120.000), 2028 là 270.273, năm 2029 - quý I/2030 là 354.868 triệu đồng; Bạn chốt tổng mức đầu tư 570 tỷ đồng: vốn chủ sở hữu 120.000 triệu đồng (21,05%), vay 450.000 triệu đồng; giá cho thuê lại đất 3.500 đồng/m²/tháng
+- Văn bản đã xuất: Hồ sơ nộp lại CCN Bát Xát (02/12/2026); Hồ sơ CCN Bát Xát.zip (bản 2); Hồ sơ CCN Bát Xát.zip (bản 3)

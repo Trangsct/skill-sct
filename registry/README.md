@@ -1,6 +1,6 @@
 # Sổ đăng ký văn bản pháp luật dùng chung (tự sinh — không sửa tay file này)
 
-- Tổng số văn bản được trích dẫn trong 20 plugin: **1064** (Luật 42, NĐ 270, TT 143, QĐ 511, NQ 50, khác 48).
+- Tổng số văn bản được trích dẫn trong 20 plugin: **1066** (Luật 42, NĐ 270, TT 143, QĐ 513, NQ 50, khác 48).
 - Có trạng thái do người duy trì ghi (`trang-thai.csv`): **235**.
 - Dựng lại: `python3 scripts/build_registry.py`; kiểm dẫn chiếu văn bản đã bị thay thế: `--check`.
 

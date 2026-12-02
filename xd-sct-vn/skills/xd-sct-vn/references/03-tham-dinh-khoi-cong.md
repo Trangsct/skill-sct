@@ -24,6 +24,8 @@
 
 **Hồ sơ - trình tự - thời gian - kết quả:** Điều 35-38 NĐ 217/2026. Hồ sơ trình thẩm định Đ35; trình tự Đ36; thời gian Đ37; nội dung, kết quả Đ38. Hồ sơ không hợp lệ / thiếu: phân biệt **từ chối tiếp nhận (k2 Đ36) – yêu cầu bổ sung một lần trong 05 ngày làm việc (điểm a k3 Đ36) – tạm dừng không quá 01 lần (k4) – dừng thẩm định sau 20 ngày làm việc (k5)**; thực tiễn và checklist tiếp nhận BCNCKT dự án khai thác, chế biến khoáng sản: **reference 12**.
 
+**Dữ liệu BIM (Điều 8 NĐ 217/2026):** công trình xây mới từ cấp II trở lên — ngoài hồ sơ trình thẩm định, chủ đầu tư nộp dữ liệu BIM định dạng mở IFC (hoặc có quyết định không áp dụng BIM của người quyết định đầu tư đối với dự án theo tuyến, khu vực đặc thù, bí mật nhà nước); CQCM dùng BIM hỗ trợ thẩm định theo 5 bước mục 3.9 Hướng dẫn chung QĐ 1986/QĐ-BXD: **reference 13**.
+
 ## B. THẨM ĐỊNH, PHÊ DUYỆT THIẾT KẾ (Điều 29 Luật 135; Điều 41-43 NĐ 217/2026)
 
 - **Điều 29 Luật 135** — thẩm định, phê duyệt thiết kế xây dựng; **Điều 30** — nội dung thẩm định thiết kế của chủ đầu tư.

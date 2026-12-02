@@ -68,3 +68,43 @@ Mục tiêu 2030 ghi trong biểu (theo QĐ 525/QĐ-UBND 25/02/2026): IIP bình 
 3. **XLNT KCN:** đoạn môi trường ghi 11 tháng 33,3%, ước cả năm 50% (119,9% KH 41,7%) — cả năm cần thêm 01 KCN hoàn thành XLNT trong tháng 12; chỉ tiêu do Sở NN&MT chủ trì.
 4. Phụ lục Excel đánh số cột lặp (8), (9) và đảo (12)/(11); ghi chú Excel về GRDP 2027 chờ số 29/11 — không trích số GRDP 2027 như số chốt.
 5. Lấp đầy CCN 62% là **bình quân cụm đang hoạt động**; khác 30,49% (ref 42 kccn, bình quân toàn bộ cụm theo xã, CĐT) — không đặt cạnh nhau khi chưa nêu cách tính.
+
+## VII. Mốc trước: số liệu Sở gửi Sở Tài chính tại CV 7179/SCT-KH ngày 02/11/2026 (bổ sung 02/12/2026)
+
+**Nguồn (đọc số/ngày bằng extract_metadata.py từ bản ký số, 02/12/2026):**
+
+| Văn bản | Nội dung | Ghi chú |
+|---|---|---|
+| **CV 10894/UBND-TH ngày 23/10/2026** của UBND tỉnh (TL. Chủ tịch, KT. Chánh Văn phòng, Phó Chánh Văn phòng Nguyễn Thanh Tú ký) | Thực hiện **CV 16896/BTC-NSNN ngày 22/10/2026** của Bộ Tài chính: các sở, ngành rà soát chỉ tiêu tăng trưởng (ước 2026, mục tiêu 2027, giai đoạn 2026–2030), phù hợp KL 18-KL/TW, KL 106-KL/TW, NQ Đại hội Đảng bộ tỉnh lần thứ nhất; gửi Sở Tài chính trước **03/11/2026**; Sở Tài chính tổng hợp trình UBND tỉnh trước **07/11/2026** | Văn bản giao việc |
+| **CV 7179/SCT-KH ngày 02/11/2026** của Sở Công Thương (Giám đốc Hoàng Chí Hiền ký) gửi Sở Tài chính | Cập nhật kết quả 2026 (số 10 tháng) và đề xuất chỉ tiêu 2027 | Phòng Kế hoạch - Tổng hợp tham mưu (Lưu: VT, KH); Phòng QLCN không chủ trì |
+
+**Phần việc CV 10894 giao Sở Công Thương:** IIP; tăng trưởng công nghiệp, công nghiệp CBCT; tỷ trọng và giá trị tăng thêm bình quân đầu người ngành CBCT; tăng trưởng bán buôn, bán lẻ, tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng; kim ngạch xuất khẩu, nhập khẩu (phối hợp Chi cục Hải quan khu vực VII); điện thương phẩm; tỷ lệ doanh nghiệp công nghiệp áp dụng giải pháp tiết kiệm năng lượng. Thống kê tỉnh: GRDP, giá trị tăng thêm các khu vực. Ban Quản lý Khu kinh tế tỉnh, Ban Quản lý các khu công nghiệp tỉnh: tỷ lệ KCN có XLNT tập trung đạt chuẩn.
+
+**Kết quả 2026 nêu tại CV 7179 (mốc 10 tháng):**
+- GTSXCN lũy kế 10 tháng ước **64.116,7 tỷ đồng** (+11% cùng kỳ, 80,9% KH); ước cả năm **79.252 tỷ** (+5,6% so 2025, 100% mục tiêu).
+- IIP 10 tháng **+7,83%**; ước cả năm +12% (100% KH).
+- Bán lẻ hàng hóa và doanh thu dịch vụ 10 tháng **78.200 tỷ** (+22%, 81,5% KH); ước cả năm **96.000 tỷ** (+12%).
+- XNK, mua bán, trao đổi qua cửa khẩu 10 tháng **3.275,70 triệu USD** (+28,83%, 53,4% KH, 78,54% kịch bản); ước cả năm **4.193,05 triệu USD** (+31,3% so 2025, 68,3% KH).
+
+**Bảng chỉ tiêu Sở đề xuất (CV 7179, mục II; bản gốc bỏ trống STT 7):**
+
+| STT | Chỉ tiêu | Đơn vị | Mục tiêu GĐ 2026–2030 | Mục tiêu 2026 | Ước 2026 | Mục tiêu 2027 |
+|---|---|---|---|---|---|---|
+| 1 | Tốc độ tăng IIP | % | >12 | 13 | 12 | **12** |
+| 2 | Tăng trưởng ngành công nghiệp | % | 14,68 | 14,8 | 10,69 | **15** |
+| 3 | Tăng trưởng công nghiệp CBCT | % | 15,25 | 11,4 | 7,06 | **14** |
+| 4 | Tỷ trọng CBCT trong GRDP | % | 13,8 | 11,8 | 10,9 | **11,5** |
+| 5 | Giá trị tăng thêm CBCT bình quân đầu người | USD | 685 | 415 | 410 | **508** |
+| 6 | Tăng trưởng tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng | % | 11,8 | 12,9 | 12,9 | **10,4** |
+| 8 | Tăng trưởng kim ngạch xuất khẩu | % | 23 | 93,5 | 70 | **30** |
+| 9 | Tăng trưởng kim ngạch nhập khẩu | % | 27 | 108,3 | 30 | **74** |
+| 10 | Tăng trưởng điện thương phẩm bình quân | % | >11 | 12,1 | 12,1 | **12** |
+| 11 | Tỷ lệ DN công nghiệp áp dụng giải pháp sử dụng năng lượng tiết kiệm, hiệu quả | % | 62 | 50 | 50 | **55** |
+
+**Đối chiếu với mốc 25/11/2026 (mục I–III) — đọc trước khi trích:**
+1. Số trong CV 7179 là **đề xuất của Sở, mốc 10 tháng**; mốc mới nhất vẫn là dự thảo BC kèm TTr 1451 (mục I–III). Báo cáo hiện trạng dùng mốc 11 tháng, chỉ dẫn CV 7179 khi cần nêu Sở đã đề xuất gì.
+2. **Bán lẻ:** ước cả năm 96.000 tỷ (CV 7179) đã lạc hậu — 11 tháng đã đạt 87.050 tỷ, dự thảo BC ước 110.000 tỷ. Không dùng 96.000.
+3. **XNK ước 2026:** 4.193,05 (CV 7179) và 4.171 triệu USD (TTr 1451) lệch nhau; mức +31,3% của CV 7179 ngầm gốc 2025 khoảng 3.193 triệu USD, khác TH 2025 = 4.000 ở Phụ lục 01 → cùng lỗi hai gốc so sánh như cảnh báo 2 mục VI. Ghi rõ nguồn và kỳ khi trích.
+4. **XNK 2027:** CV 7179 đề xuất theo tốc độ (xuất khẩu +30%, nhập khẩu +74%), không nêu số tuyệt đối; con số 4.800 triệu USD ở mục III là đề xuất được ghi trong chú thích dự thảo BC — chưa xác định văn bản Sở đề xuất số này. Không quy 4.800 về CV 7179.
+5. **Bán lẻ 2027 +10,4%** thấp hơn ước 2026 (+12,9%) và mục tiêu giai đoạn (11,8%) — khi bị hỏi phải giải trình (mặt bằng 2026 cao).
+6. Tăng trưởng ngành công nghiệp ước 2026 **10,69%** (CV 7179) khác giá trị tăng thêm công nghiệp **+12,32%** (dự thảo BC, mục I) — hai mốc, hai nguồn; số Thống kê tỉnh là chuẩn.

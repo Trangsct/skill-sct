@@ -44,6 +44,7 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 ## Vướng mắc, câu hỏi còn mở
 
 - (01/12/2026) Dự thảo QĐ thành lập (kèm 1932/VPUBND-KT) còn dòng Nơi nhận 'Công ty CP Đầu tư XDHT CRC' chép từ mẫu Mông Sơn
+- (02/12/2026) Mốc thành lập 30/11/2026 theo Biểu 01 kèm TB 1146-TB/TU đã qua
 
 ## Quyết định của Bạn
 
@@ -71,3 +72,6 @@ Plugin liên quan: kccn-sct-vn, dat-dai-sct-vn, vbhc-vn
 
 ### 01/12/2026
 - Việc đã làm: Lượt nâng cấp plugin 01/12/2026: đọc văn bản mới của hồ sơ
+
+### 02/12/2026
+- Việc đã làm: Ghi mốc Biểu 01 kèm TB 1146-TB/TU: PCT Ngô Hạnh Phúc chỉ đạo thành lập Cụm công nghiệp Tân Hợp trước 30/11/2026; cụm thuộc nhiệm vụ số 1 Trục II TB 6769/TB-SCT (ít nhất 02 cụm thành lập trước 31/12/2026)

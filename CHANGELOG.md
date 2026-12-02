@@ -1,3 +1,8 @@
+## 02/12/2026 (lần 9) — ho-so-sct-vn 1.0.11: nhiệm vụ trọng tâm Quý IV/2026 (TB 6769/TB-SCT, TB 1146-TB/TU)
+
+- **trang-thai/** hồ sơ mới `nhiem-vu-trong-tam-quy-iv-2026-cua-so-cong-thuong-phong-qlcn`: nhiệm vụ Phòng QLCN chủ trì (ít nhất 02 CCN thành lập — Xuân Ái đã tính 01; GPMB 100 ha, tạo lập 100 ha mặt bằng sạch; CCN tồn đọng Phú Thịnh 1, Phú Thịnh 2, Phú Thịnh 3, Y Can, Minh Quân), báo cáo Phòng Kế hoạch - Tổng hợp trước 15/12/2026, số liệu định lượng trước 02/01/2027; Đề án 08 không tính vào Phòng QLCN (Bạn chốt 01/11/2026). Nhật ký `ccn-tan-hop`, `ccn-dam-hong`: mốc Biểu 01 (30/11, 15/12/2026).
+- **ho-so-sct-vn 1.0.11**: bản chép sinh lại.
+
 ## 02/12/2026 (lần 8) — kccn-sct-vn 1.80.0, dacn-sct-vn 1.22.1, qlks-sct-vn 2.17.0: bản gốc Quy chế 19-QC/TU
 
 - **kccn-sct-vn 1.80.0**: nạp bản gốc Quy chế số 19-QC/TU ngày 15/10/2026 của Tỉnh ủy (bản quét 52 trang + bản chữ OCR); ref 67 (mới) bảng thẩm quyền cho chủ trương: thành lập, mở rộng CCN, hạ tầng KCN — Ban Thường vụ Tỉnh ủy (điểm 7.4 khoản 7 Điều 2); điều chỉnh nội dung CCN, mọi dự án trong KCN, CCN — Ban Thường vụ Đảng ủy UBND tỉnh; ngưỡng 500 tỷ / 300 tỷ / 05 ha; khoáng sản; thời hạn. Ref 60 dẫn sang ref 67.

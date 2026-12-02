@@ -107,3 +107,6 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Rà văn bản mới (đến 24/11/2026); đọc bản quét 8070/CAT-ANKT; sửa công văn đề nghị phường Yên Bái hoàn thiện Đề án
 - Văn bản đã xuất: 2026.11.25. Công văn đề nghị UBND phường Yên Bái hoàn thiện Đề án di dời CCN Đầm Hồng.docx (bản 2)
 - Câu hỏi chưa được trả lời: Văn bản 3476/UBND-KTHT ngày 20/11/2026 tham gia ý kiến thẩm định Đề án: chưa có toàn văn, chưa rõ phường nào
+
+### 02/12/2026
+- Việc đã làm: Ghi mốc Biểu 01 kèm TB 1146-TB/TU: PCT Ngô Hạnh Phúc phê duyệt Đề án sắp xếp, di dời các cơ sở sản xuất, kinh doanh tại Cụm công nghiệp Đầm Hồng trước 15/12/2026

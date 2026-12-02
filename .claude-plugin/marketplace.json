@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Bộ plugin nghiệp vụ Sở Công Thương tỉnh Lào Cai — marketplace hợp nhất 20 plugin: an toàn thực phẩm - công nghiệp tiêu dùng thực phẩm, môi trường, hóa chất, huấn luyện - kho - sử dụng - xử phạt VLNCN, xử phạt đa lĩnh vực, HHNH, KCN/CCN, khoáng sản, thiết kế mỏ, VBHC, xây dựng, bài phát biểu, dự án công nghiệp - tăng trưởng, PCCC, quy hoạch Công Thương, tổ chức bộ máy Sở, đọc PDF văn bản hành chính. Gộp trở lại từ marketplace skill-sct-2 ngày 25/7/2026 để chỉ còn một đầu mối quản lý.",
-    "version": "4.11.293"
+    "version": "4.11.294"
   },
   "plugins": [
     {
@@ -156,7 +156,7 @@
       "name": "ho-so-sct-vn",
       "source": "./ho-so-sct-vn",
       "description": "TRẠNG THÁI HỒ SƠ đang làm của Sở Công Thương Lào Cai, dùng chung mọi plugin: mỗi hồ sơ một tệp (văn bản đã phát hành, bước đã xong, bước tiếp theo, vướng mắc, quyết định của Bạn, nhật ký phiên). GATE đọc trước khi soạn: tim_ho_so.py chọn tệp từ câu yêu cầu; ghi_nhat_ky.py ghi nhật ký cuối phiên. Khởi tạo 17/10/2026: 4 CCN (Phú Thịnh 1, Thống Nhất 1, Mông Sơn, Châu Quế), ủy quyền GĐ Sở, Bài toán lớn số 2, Làng Cang 2, KH 130.",
-      "version": "1.0.10"
+      "version": "1.0.11"
     },
     {
       "name": "mau-dgrr-khuc-vlncn",

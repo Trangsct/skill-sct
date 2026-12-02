@@ -16,12 +16,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Nhiệm vụ số 1 Trục II (Phòng QLCN, PGĐ Nguyễn Đình Chiến): thành lập, lựa chọn chủ đầu tư ít nhất 02 cụm công nghiệp đủ điều kiện — trước 31/12/2026 (còn ít nhất 01 cụm)
-- Nhiệm vụ số 2, 3 Trục II (Phòng QLCN): giải phóng mặt bằng ít nhất 100 ha đất công nghiệp; tạo lập ít nhất 100 ha mặt bằng sạch — trước 31/12/2026
-- Mục II.7.a: xử lý dứt điểm hoặc đề xuất phương án các cụm công nghiệp tồn đọng Phú Thịnh 1, Phú Thịnh 2, Phú Thịnh 3, Y Can, Minh Quân — trước 31/12/2026
 - Nhiệm vụ số 11 Trục II: kế hoạch kiểm tra chuyên ngành năm 2027 theo từng lĩnh vực — trước 31/12/2026
-- Mục III.2: báo cáo kết quả Quý IV/2026 và đăng ký nhiệm vụ trọng tâm Quý I/2027 gửi Phòng Kế hoạch - Tổng hợp trước 15/12/2026
-- Mục III.3: rà soát, thống nhất số liệu chỉ tiêu định lượng (số cụm thành lập, ha GPMB, ha mặt bằng sạch) để Sở báo cáo UBND tỉnh xác nhận, gửi Văn phòng Tỉnh ủy, Ban Tổ chức Tỉnh ủy trước 02/01/2027 (Quy định 48-QĐ/TU)
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -40,3 +35,6 @@ Plugin liên quan: kccn-sct-vn
 ### 02/12/2026
 - Việc đã làm: tạo tệp trạng thái từ mẫu; Nạp TB 6769/TB-SCT (bản ký số) và bộ tài liệu TB 1146-TB/TU kèm Biểu 01–04 Bạn gửi; tách nhiệm vụ của Phòng QLCN; ghi 05 mục q4-26-* vào sổ nhiệm vụ Phòng (kho riêng tư, PR vlncn-laocai #377)
 - Quyết định của Bạn: Đề án 08 (nhiệm vụ số 13 Trục II, TB 6769 ghi Phòng QLCN chủ trì) là việc của Phòng Kế hoạch - Tổng hợp; không đưa vào kết quả của Phòng QLCN (Bạn chốt 01/11/2026)
+
+### 03/12/2026
+- Việc đã làm: Gộp trùng với sổ nhiệm vụ Phòng: 05 việc (thành lập 02 cụm, giải phóng mặt bằng 100 ha, cụm tồn đọng, báo cáo Quý IV gửi Phòng Kế hoạch - Tổng hợp, số liệu định lượng) đã có mục riêng q4-26 trong sổ nhiệm vụ Phòng ở kho riêng tư, có người phụ trách và hạn; tệp này chỉ giữ bước chưa có trong sổ để mỗi việc chỉ nhắc một lần

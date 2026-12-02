@@ -1,5 +1,7 @@
 # CHANGELOG — dacn-sct-vn
 
+## 1.21.1 — 02/12/2026 — Rút gọn mô tả về dưới giới hạn (plugin.json 500, SKILL.md 1024 ký tự)
+
 ## [1.21.0] - 02/12/2026 — Đề xuất chỉ tiêu tăng trưởng 2027 của Sở (CV 7179/SCT-KH)
 - Chi tiết: `CHANGELOG-v2026.12.02-3.md`.
 

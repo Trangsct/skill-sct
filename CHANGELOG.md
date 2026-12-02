@@ -1,3 +1,8 @@
+## 02/12/2026 (lần 6) — xp-sct-vn 1.12.0: NQ 40/2026/NQ-HĐND mức chi quản lý nhà nước về thi hành pháp luật XLVPHC
+
+- **xp-sct-vn 1.12.0**: nạp `van-ban-goc/chung/` Nghị quyết 40/2026/NQ-HĐND ngày 15/10/2026 của HĐND tỉnh Lào Cai (hiệu lực 01/11/2026; bãi bỏ NQ 13/2017/NQ-HĐND, NQ 16/2019/NQ-HĐND) — bản quét PDF + `.txt` đã soát; ref 00 mục J (500.000 đồng/hồ sơ xử phạt phức tạp; dẫn TT 19/2017/TT-BTC); INDEX.
+- **dacn-sct-vn 1.21.1**: rút gọn mô tả plugin.json, SKILL.md về dưới giới hạn ký tự (CI).
+
 ## 02/12/2026 (lần 5) — dacn-sct-vn 1.20.0, kccn-sct-vn 1.78.0: Đề án 08 tháng 11/2026
 
 - **dacn-sct-vn 1.20.0**: ref 24 (mới) — Đề án 08-ĐA/TU: chế độ báo cáo hằng tháng trước ngày 20 gửi Ủy ban Kiểm tra Tỉnh ủy (CV 815-CV/UBKTTU, 3056-CV/ĐU, 11439/UBND-TH) và đề cương; bảng chỉ tiêu (hiện trạng 2025, mục tiêu 2030, kế hoạch 2026, lũy kế tháng 11/2026); nhu cầu vốn KH 113/KH-UBND; ref 05 thêm chế độ báo cáo thứ ba.

@@ -26,7 +26,7 @@ Cơ quan đầu mối hướng dẫn nhà đầu tư: Sở Tài chính. Giao Th�
 |---|---|---|---|---|---|
 | 1 | Bản Qua | xã Bát Xát | 107 ha | 1.284 | Chưa GPMB → **đã chấp thuận CTĐT: QĐ 2170/QĐ-UBND 23/6/2026, 76,39 ha (reference 15)** |
 | 2 | Cốc Mỳ - Trịnh Tường | xã Trịnh Tường | 500 ha | 6.000 | Chưa GPMB |
-| 3 | Võ Lao | xã Võ Lao | 500 ha | 6.000 | Chưa GPMB — ĐÃ chấp thuận CTĐT tại QĐ 2463/QĐ-UBND 16/7/2026 (482,6 ha, NĐT Công ty CP đầu tư hạ tầng Châu Giang; reference `15`) |
+| 3 | Võ Lao | xã Võ Lao | 500 ha | 6.000 | Chưa GPMB — ĐÃ chấp thuận CTĐT tại QĐ 2463/QĐ-UBND 16/7/2026 (482,6 ha, NĐT Công ty Cổ phần Tập đoàn Châu Giang; reference `15`) |
 | 4 | Phú Xuân | **xã Gia Phú** | 300 ha | 3.600 | Chưa GPMB → **đã chấp thuận CTĐT: QĐ 2336/QĐ-UBND 02/7/2026, NĐT Linh Linh (reference 15)** |
 | 5 | Phú Xuân 1 | **xã Gia Phú** | 200 ha | 2.400 | Chưa GPMB → **đã chấp thuận CTĐT: QĐ 2338/QĐ-UBND 02/7/2026, NĐT Linh Linh (reference 15)** |
 | 6 | Cam Đường | phường Cam Đường | 200 ha | 2.400 | Chưa GPMB |

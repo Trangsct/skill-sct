@@ -44,6 +44,16 @@ ALLOW_LINE = re.compile(
 
 RULES = [
     {
+        "id": "vo-lao-nha-dau-tu-tap-doan-chau-giang",
+        # GCN ĐKĐT điều chỉnh lần 01 KCN Võ Lao (mã 1708417038) ngày 01/12/2026 của BQL KKT: nhà đầu tư là Công ty Cổ phần
+        # Tập đoàn Châu Giang (QĐ 2463 cấp cho Công ty Cổ phần Đầu tư Châu Giang); tiến độ không chia giai đoạn — kccn ref 15 mục V-ter.
+        "pattern": r"^(?!.*(?:Tập đoàn Châu Giang|lịch sử)).*[Hh]ạ tầng Châu Giang",
+        "why": "Nhà đầu tư KCN Võ Lao là Công ty Cổ phần Tập đoàn Châu Giang (GCN ĐKĐT điều chỉnh 01/12/2026, kccn-sct-vn ref 15 mục V-ter).",
+        "since": "2026-12-01",
+        "level": "WARN",
+        "skip_rel": ["CHANGELOG.md"],
+    },
+    {
         "id": "phu-thinh-1-da-co-gpmt",
         # GPMT 4421/GPMT-UBND ngày 27/11/2026 cấp hạ tầng CCN Phú Thịnh 1 (kccn-sct-vn ref 61, Bạn gửi bản ký số 29/11/2026).
         "pattern": r"^(?!.*(?:4421/GPMT|lịch sử|không viết|không còn viết|trước 27/11/2026)).*Phú Thịnh 1[^\n]{0,150}(?:đang trình|chưa có) (?:ĐTM|GPMT|giấy phép môi trường)",
@@ -289,7 +299,8 @@ RULES = [
         # TB 173/TB-VPUBND ngày 01/10/2026 (kết luận Chủ tịch UBND tỉnh họp 29/9/2026): KCN Võ Lao khởi công trong tháng 11/2026
         # (xã bàn giao ≥ 20 ha tháng 10, ~100 ha cuối tháng 11). Nhận định "khởi công quý II/2027" (báo cáo BQL 9/2026) là lịch sử.
         "pattern": r"^(?!.*(?:lịch sử|173/TB|11/2026)).*Võ Lao[^\n]{0,80}khởi công[^\n]{0,20}quý II/2027",
-        "why": "Mốc chỉ đạo mới nhất: KCN Võ Lao khởi công trong tháng 11/2026 (TB 173/TB-VPUBND ngày 01/10/2026 — kccn-sct-vn ref 45); 'quý II/2027' chỉ ghi kèm 'lịch sử'.",
+        # Từ 01/12/2026: GCN ĐKĐT điều chỉnh lần 01 ghi khởi công từ Quý IV/2026 (kccn ref 15 mục V-ter).
+        "why": "KCN Võ Lao khởi công từ Quý IV/2026 theo GCN ĐKĐT điều chỉnh lần 01 ngày 01/12/2026 (kccn-sct-vn ref 15 mục V-ter; mốc chỉ đạo tháng 11/2026 tại TB 173/TB-VPUBND); 'quý II/2027' chỉ ghi kèm 'lịch sử'.",
         "since": "2026-10-01",
         "level": "WARN",
     },

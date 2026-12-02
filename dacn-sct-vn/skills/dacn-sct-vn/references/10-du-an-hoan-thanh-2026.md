@@ -90,7 +90,7 @@ Tài liệu chia 05 nhóm theo mã chữ cái của bản gốc:
 | Bản Qua | 76,39 ha | xã Bát Xát | Công ty cổ phần Đầu tư phát triển công nghiệp Lào Cai |
 | Phú Xuân | 300 ha | **xã Gia Phú** | Công ty cổ phần Công nghiệp Linh Linh |
 | Phú Xuân 1 | 200 ha | **xã Gia Phú** | Công ty cổ phần Công nghiệp Linh Linh |
-| Võ Lao | 482,6 ha | xã Võ Lao và xã Tằng Loỏng | Công ty cổ phần Đầu tư hạ tầng Châu Giang |
+| Võ Lao | 482,6 ha | xã Võ Lao và xã Tằng Loỏng | Công ty Cổ phần Tập đoàn Châu Giang |
 | Cam Đường | 196,3 ha | phường Cam Đường | Công ty cổ phần Đầu tư Lê Premium |
 
 - **Ban Quản lý Khu kinh tế tỉnh chủ trì** hướng dẫn nhà đầu tư hoàn thành thủ tục sau chấp thuận (quy hoạch, đất đai, môi trường, xây dựng).

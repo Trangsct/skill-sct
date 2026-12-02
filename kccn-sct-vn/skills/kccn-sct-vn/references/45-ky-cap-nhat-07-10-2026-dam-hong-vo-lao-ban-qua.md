@@ -130,7 +130,7 @@ Ban Chỉ đạo khác (để không nhầm): QĐ 3117/QĐ-UBND ngày 27/8/2026 
 
 ## D. Kết luận Chủ tịch UBND tỉnh về KCN Võ Lao (TB 173/TB-VPUBND ngày 01/10/2026; họp 29/9/2026)
 
-Chủ trì: Chủ tịch Nguyễn Tuấn Anh; dự: PCT Nguyễn Thành Sinh, thành viên BCĐ theo QĐ 2029, Đảng ủy và UBND xã Võ Lao, **Công ty CP Công nghệ Viễn thông Sài Gòn (Saigontel)**, **Công ty CP Đầu tư hạ tầng Châu Giang** (NĐT).
+Chủ trì: Chủ tịch Nguyễn Tuấn Anh; dự: PCT Nguyễn Thành Sinh, thành viên BCĐ theo QĐ 2029, Đảng ủy và UBND xã Võ Lao, **Công ty CP Công nghệ Viễn thông Sài Gòn (Saigontel)**, **Công ty CP Đầu tư hạ tầng Châu Giang** (NĐT; cách ghi của TB 173 — lịch sử, nay là Công ty Cổ phần Tập đoàn Châu Giang).
 
 | Đơn vị | Nhiệm vụ, mốc |
 |---|---|
@@ -139,9 +139,9 @@ Chủ trì: Chủ tịch Nguyễn Tuấn Anh; dự: PCT Nguyễn Thành Sinh, th
 | Sở Tài chính | Khẩn trương thẩm định, tham mưu phê duyệt CTĐT dự án **hạ tầng kỹ thuật sắp xếp dân cư, tái định cư xã Võ Lao** (Tờ trình **259/TTr-UBND ngày 25/9/2026** của xã) |
 | Sở Xây dựng | Tham mưu nâng cấp, kết nối đường bộ, đường sắt phục vụ dân và vận chuyển hàng khi KCN hoạt động |
 | BQL KKT tỉnh | Hướng dẫn NĐT thủ tục sau CTĐT (quy hoạch, ký quỹ, môi trường, đất đai, PCCC, xây dựng, điều chỉnh CTĐT nếu có); phối hợp Trung tâm Phát triển quỹ đất hỗ trợ nhân lực GPMB cho xã; báo cáo định kỳ UBND tỉnh |
-| **Công ty CP Đầu tư hạ tầng Châu Giang** | Bố trí nguồn lực phối hợp kiểm đếm, bồi thường; hoàn thiện thủ tục pháp lý; **bảo đảm đủ điều kiện khởi công trong tháng 11/2026**; nghiên cứu hồ sơ điều chỉnh quy hoạch, quy mô, giai đoạn đầu tư (nếu có) gửi BQL KKT |
+| **Nhà đầu tư** (TB 173 ghi Công ty CP Đầu tư hạ tầng Châu Giang — lịch sử; nay là Công ty Cổ phần Tập đoàn Châu Giang) | Bố trí nguồn lực phối hợp kiểm đếm, bồi thường; hoàn thiện thủ tục pháp lý; **bảo đảm đủ điều kiện khởi công trong tháng 11/2026**; nghiên cứu hồ sơ điều chỉnh quy hoạch, quy mô, giai đoạn đầu tư (nếu có) gửi BQL KKT |
 
 **Lưu ý dùng số:**
-- Mốc **khởi công KCN Võ Lao tháng 11/2026** là mốc chỉ đạo mới nhất (TB 173), sớm hơn nhận định "GĐ1 khởi công quý II/2027" trong báo cáo BQL kỳ 06/9/2026 (ref 30 — lịch sử). Tiến độ đã chấp thuận tại QĐ 2463 (GĐ1 200 ha hoàn thành QIII/2029; GĐ2 sau 2030) giữ nguyên cho đến khi có QĐ điều chỉnh.
+- Mốc **khởi công KCN Võ Lao tháng 11/2026** là mốc chỉ đạo mới nhất (TB 173), sớm hơn nhận định "GĐ1 khởi công quý II/2027" trong báo cáo BQL kỳ 06/9/2026 (ref 30 — lịch sử). Tiến độ gốc tại QĐ 2463 (GĐ1 200 ha hoàn thành QIII/2029; GĐ2 sau 2030) là lịch sử: từ 01/12/2026 tiến độ theo GCN ĐKĐT điều chỉnh lần 01 — khởi công từ Quý IV/2026, không chia giai đoạn, hoàn thành Quý IV/2032 (ref 15 mục V-ter).
 - Sở Công Thương **không có nhiệm vụ riêng** trong TB 173; tham gia qua PGĐ Chiến (thành viên BCĐ). Khi báo cáo NQ 34 hoặc tăng trưởng (dacn-sct-vn), dẫn TB 173 cho mốc GPMB/khởi công Võ Lao.
 - Chỉ đạo GPMB cấp xã: đối chiếu quy trình 12 bước trong plugin `dat-dai-sct-vn`.

@@ -25,7 +25,7 @@ Quản lý KCN theo địa bàn: vùng Lào Cai cũ → **BQL Khu kinh tế tỉ
 | Bản Qua (GĐ 1) | **Xã Bát Xát** | 107 QH / **76,39 chấp thuận** | QĐ 2170/QĐ-UBND 23/6/2026 (UBND tỉnh); GCN ĐKĐT 30/6/2026 |
 | **Phú Xuân** | **Xã Gia Phú** | 300 | QĐ 2336/QĐ-UBND 02/7/2026 (Chủ tịch UBND tỉnh); NĐT Linh Linh |
 | **Phú Xuân 1** | **Xã Gia Phú** | 200 | QĐ 2338/QĐ-UBND 02/7/2026 (Chủ tịch UBND tỉnh); NĐT Linh Linh |
-| **Võ Lao (GĐ 1)** | **Xã Võ Lao, xã Tằng Loỏng** | 500 QH / **482,6 chấp thuận** | QĐ 2463/QĐ-UBND 16/7/2026 (UBND tỉnh); NĐT Công ty CP đầu tư hạ tầng Châu Giang |
+| **Võ Lao (GĐ 1)** | **Xã Võ Lao, xã Tằng Loỏng** | 500 QH / **482,6 chấp thuận** | QĐ 2463/QĐ-UBND 16/7/2026 (UBND tỉnh); GCN ĐKĐT 09/10/2026, điều chỉnh lần 01 ngày 01/12/2026 (tiến độ Quý III/2026 – Quý IV/2032, không chia giai đoạn); NĐT Công ty Cổ phần Tập đoàn Châu Giang |
 | **Cam Đường** | **Phường Cam Đường** | 200 QH / **196,3 chấp thuận** | QĐ 2548/QĐ-UBND 23/7/2026 (Chủ tịch UBND tỉnh); NĐT Công ty CP đầu tư Lê Premium |
 
 → Tổng số KCN đã thành lập/có QĐ chấp thuận CTĐT đến 23/7/2026: **12 KCN** (07 hiện hữu + 05 trên).

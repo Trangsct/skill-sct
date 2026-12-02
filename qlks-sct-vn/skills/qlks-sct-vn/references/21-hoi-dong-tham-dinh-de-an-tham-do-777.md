@@ -53,7 +53,7 @@ Rà theo **Phụ lục II (KCN) và Phụ lục III (CCN) QĐ 525/QĐ-UBND** c�
 
 | Địa bàn thường gặp | KCN/CCN phải nêu |
 |---|---|
-| Xã Võ Lao | KCN Võ Lao GĐ1 — 482,6 ha, xã Võ Lao và xã Tằng Loỏng, QĐ 2463/QĐ-UBND ngày 16/7/2026 (NĐT Công ty CP Đầu tư hạ tầng Châu Giang) |
+| Xã Võ Lao | KCN Võ Lao GĐ1 — 482,6 ha, xã Võ Lao và xã Tằng Loỏng, QĐ 2463/QĐ-UBND ngày 16/7/2026 (NĐT Công ty Cổ phần Tập đoàn Châu Giang) |
 | Xã Lục Yên | KCN Lục Yên GĐ1 — 221 ha (xã Lục Yên, xã Tân Lĩnh); CCN Yên Thế — 39,97 ha (xã Lục Yên); CCN Tân Lĩnh — 75 ha (xã Tân Lĩnh) |
 
 Cách viết an toàn khi **chưa có tọa độ ranh giới KCN/CCN** để chồng lớp: KHÔNG khẳng định "không chồng lấn"; viết "Đề án chưa rà soát mối quan hệ với ... , đề nghị bổ sung và khẳng định rõ khu vực thăm dò không chồng lấn ranh giới khu, cụm công nghiệp".

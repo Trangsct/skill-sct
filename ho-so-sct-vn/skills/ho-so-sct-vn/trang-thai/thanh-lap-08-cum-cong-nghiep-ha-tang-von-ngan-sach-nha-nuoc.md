@@ -37,10 +37,11 @@ Plugin liên quan: kccn-sct-vn
 8. (21/11/2026) Âu Lâu (75 ha, 11 tổ chức 27,75 ha, 340 tỷ), Sơn Thịnh (58,76 ha, 04 tổ chức 15,6 ha, 310 tỷ), Yên Thế (39,97 ha, 05 tổ chức 23,78 ha, 106 tỷ) đã gửi hồ sơ tiếp thu, giải trình; Báo cáo đề nghị thành lập 05 cụm Bắc Văn Yên, Đông An, Yên Thế, Âu Lâu, Sơn Thịnh
 9. (24/11/2026) Phát hành Báo cáo thẩm định riêng Âu Lâu, Bắc Văn Yên, Đông An, Báo Đáp và Tờ trình chung 7936/TTr-SCT ngày 23/11/2026; dự thảo QĐ ghi thời hạn 50 năm kể từ ngày QĐ có hiệu lực — bậc 9
 10. (01/12/2026) Xã Trấn Yên giải trình 3 điểm chưa đủ cơ sở của Báo cáo thẩm định Báo Đáp (1998/UBND-KTHT)
+11. (02/12/2026) Dự thảo Tờ trình chung 07 cụm (Báo Đáp đủ cơ sở theo 1998/UBND-KTHT)
 
 ## Bước tiếp theo
 
-- Thịnh Hưng: xác định tách khỏi nhóm cụm vốn ngân sách, áp dụng trình tự có Hội đồng lựa chọn CĐT (ref 64 mục G)
+- Bạn chốt các chữ tím (7562/CAT-ANKT, 5322/BCH-TM, tiến độ Âu Lâu, bổ sung Hưng Khánh, 50 năm, có thay thế 7936 hay không), trình Giám đốc ký
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -102,3 +103,7 @@ Plugin liên quan: kccn-sct-vn
 
 ### 01/12/2026
 - Việc đã làm: Lượt nâng cấp 01/12/2026: đọc 695/BC-UBND (Sơn Thịnh), 1998/UBND-KTHT (Báo Đáp), 533/TTr-UBND (Thịnh Hưng)
+
+### 02/12/2026
+- Việc đã làm: Soạn Tờ trình chung trình UBND tỉnh thành lập 07 cụm sau Báo cáo bổ sung 8144/BC-SCT
+- Văn bản đã xuất: 2026.12.02. Tờ trình thành lập 07 cụm công nghiệp hạ tầng vốn ngân sách nhà nước.docx (bản 1)

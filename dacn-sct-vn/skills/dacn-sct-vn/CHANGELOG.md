@@ -1,5 +1,8 @@
 # CHANGELOG — dacn-sct-vn
 
+## [1.21.0] - 02/12/2026 — Đề xuất chỉ tiêu tăng trưởng 2027 của Sở (CV 7179/SCT-KH)
+- Chi tiết: `CHANGELOG-v2026.12.02-3.md`.
+
 ## [1.20.0] - 02/12/2026 — Đề án 08: chỉ tiêu, chế độ báo cáo (ref 24)
 - Chi tiết: `CHANGELOG-v2026.12.02-2.md`.
 

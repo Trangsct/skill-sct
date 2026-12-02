@@ -1,5 +1,5 @@
-# CHANGELOG kccn-sct-vn v1.78.0 — 02/12/2026 (lần 2)
+# kccn-sct-vn 1.79.0 — 02/12/2026 (lần 2)
 
-- ref 65 (mới): số liệu KCN, CCN trong Báo cáo Đề án 08 tháng 11/2026 (7822/BC-SCT ngày 19/11/2026): diện tích tách 12 KCN 3.474,88 ha, 26 CCN 1.103,78 ha (số 3.422,77 ha trong thân báo cáo là số lệch); KCN Trấn Yên mốc tháng 11/2026; KCN Minh Quân mở rộng (QĐ 3899/QĐ-UBND ngày 20/10/2026); giải ngân hạ tầng 04 KCN mới; CCN đang chuẩn bị hồ sơ; xử lý nước thải, KCN Tằng Loỏng sinh thái, di dời KCN Đông Phố Mới.
-- ref 36: ghi chú số KCN Trấn Yên mới hơn ở ref 65.
-- SKILL.md bảng reference: thêm ref 65.
+- Ref 66 (mới): trang thông tin KCN, CCN tích hợp trí tuệ nhân tạo theo Thông báo 181/TB-VPUBND — Báo cáo 8132/BC-SCT ngày 29/11/2026, phương án hai giai đoạn (mốc 15/12/2026, 31/12/2026, 30/9/2027); căn cứ khoản 4 Điều 33, điểm a khoản 2 Điều 27 NĐ 32/2024/NĐ-CP; hồ sơ bổ sung danh mục chuyển đổi số phải rà trùng lặp theo Biểu 01, 02 Công văn 3724/SKHCN-CĐS (QĐ 1132/QĐ-TTg, Kho dữ liệu dùng chung, QĐ 580/QĐ-UBND, khoản 1 Điều 30 NĐ 32/2024 sửa tại NĐ 303/2026).
+- Tệp trạng thái hồ sơ mới: `trang-thai/xay-dung-trang-thong-tin-khu-cong-nghiep-cum-cong-nghiep-theo-thong-bao-181-tb-vpubnd.md`.
+- SKILL.md bảng reference; plugin.json → 1.79.0.

@@ -1,3 +1,9 @@
+# CHANGELOG — ho-so-sct-vn v1.0.11 (02/12/2026)
+
+- Bản chép `trang-thai/` sinh lại: thêm hồ sơ `nhiem-vu-trong-tam-quy-iv-2026-cua-so-cong-thuong-phong-qlcn.md` (TB 6769/TB-SCT
+  ngày 20/10/2026, TB 1146-TB/TU ngày 16/10/2026 — nhiệm vụ của Phòng QLCN, mốc 15/12/2026, 31/12/2026, 02/01/2027); nhật ký
+  `ccn-tan-hop`, `ccn-dam-hong` ghi mốc Biểu 01. `plugin.json` 1.0.10 → 1.0.11.
+
 # CHANGELOG — ho-so-sct-vn v1.0.2 (19/10/2026, đợt 2)
 
 - Bản chép `trang-thai/` sinh lại: thêm hồ sơ `ctr-130-thuong-truc-tinh-uy-kiem-tra-du-an.md` (Chương trình 130-CTr/TU —

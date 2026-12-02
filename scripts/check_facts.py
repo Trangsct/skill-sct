@@ -137,9 +137,9 @@ RULES = [
     {
         "id": "quy-che-19-qc-tu-da-co-ban-goc",
         # Bạn gửi bản gốc Quy chế 19-QC/TU (bản quét 52 trang) ngày 02/12/2026; lưu kccn-sct-vn van-ban-goc + bản chữ OCR, bảng thẩm quyền
-        # ref 66. Trước đó dacn ref 18 ghi "dẫn lại từ Phiếu trình, chưa có bản gốc" (lịch sử).
+        # ref 67. Trước đó dacn ref 18 ghi "dẫn lại từ Phiếu trình, chưa có bản gốc" (lịch sử).
         "pattern": r"^(?!.*(?:lịch sử|đã đối chiếu)).*(?:chưa có bản gốc(?: Quy chế)?[^\n]{0,30}19-QC/TU|19-QC/TU[^\n]{0,60}chưa có bản gốc)",
-        "why": "Đã có bản gốc Quy chế 19-QC/TU ngày 15/10/2026 trong kccn-sct-vn van-ban-goc (bản chữ .txt) — tra ref 66, không ghi 'chưa có bản gốc'.",
+        "why": "Đã có bản gốc Quy chế 19-QC/TU ngày 15/10/2026 trong kccn-sct-vn van-ban-goc (bản chữ .txt) — tra ref 67, không ghi 'chưa có bản gốc'.",
         "since": "2026-12-02",
         "level": "FAIL",
         "skip_rel": ["CHANGELOG.md"],

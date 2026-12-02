@@ -94,7 +94,7 @@ Căn cứ nêu trong cả 08 công văn: **Kế hoạch 219/KH-UBND ngày 13/5/2
 ## E. Ngưỡng phải xin chủ trương của tổ chức Đảng trước quyết định chủ trương đầu tư (đã đối chiếu bản gốc Quy chế 19-QC/TU, 02/12/2026)
 
 Bản gốc Quy chế số 19-QC/TU ngày 15/10/2026 lưu ở kccn-sct-vn `van-ban-goc/2026.10.15-19.QC.TU-…` (PDF + bản chữ .txt); bảng đầy đủ mọi
-ngưỡng ở kccn-sct-vn ref 66. Phần dùng cho sổ dự án:
+ngưỡng ở kccn-sct-vn ref 67. Phần dùng cho sổ dự án:
 
 | Cấp cho ý kiến | Loại dự án | Điều khoản (bản gốc) | Ví dụ |
 |---|---|---|---|

@@ -1,4 +1,4 @@
-# Reference 66 — Quy chế số 19-QC/TU ngày 15/10/2026: thẩm quyền cho chủ trương đầu tư của Ban Thường vụ, Thường trực Tỉnh ủy, Ban Thường vụ Đảng ủy UBND tỉnh
+# Reference 67 — Quy chế số 19-QC/TU ngày 15/10/2026: thẩm quyền cho chủ trương đầu tư của Ban Thường vụ, Thường trực Tỉnh ủy, Ban Thường vụ Đảng ủy UBND tỉnh
 
 > NGUỒN: bản gốc Bạn gửi 02/12/2026 (bản quét 52 trang, có dấu, chữ ký) — `van-ban-goc/2026.10.15-19.QC.TU-Quy-che-lam-viec-BCH-BTV-TTTU-nhiem-ky-2025-2030.pdf`
 > (≥ 3 MB, chỉ có trên GitHub) và bản chữ OCR cùng tên `.txt` (luôn có trong gói). Số, ngày, người ký đọc từ ảnh trang 1, trang 52.

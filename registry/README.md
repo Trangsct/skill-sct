@@ -1,7 +1,7 @@
 # Sổ đăng ký văn bản pháp luật dùng chung (tự sinh — không sửa tay file này)
 
-- Tổng số văn bản được trích dẫn trong 20 plugin: **1068** (Luật 42, NĐ 270, TT 143, QĐ 515, NQ 50, khác 48).
-- Có trạng thái do người duy trì ghi (`trang-thai.csv`): **236**.
+- Tổng số văn bản được trích dẫn trong 20 plugin: **1079** (Luật 42, NĐ 271, TT 144, QĐ 519, NQ 55, khác 48).
+- Có trạng thái do người duy trì ghi (`trang-thai.csv`): **239**.
 - Dựng lại: `python3 scripts/build_registry.py`; kiểm dẫn chiếu văn bản đã bị thay thế: `--check`.
 
 ## Văn bản dùng ở nhiều plugin nhất (khi thay đổi phải rà tất cả plugin trong cột)
@@ -59,6 +59,7 @@
 | QĐ 59/QĐ-SCT | attp-sct-vn, sct-laocai-org-vn, sd-vlncn-sct-vn | QĐ 6226/QĐ-SCT (02/10/2026) |  | Quy định CNNV Văn phòng và các phòng thuộc Sở Công Thương (lịch sử) — thay bằng QĐ 6226/QĐ-SCT ngày 02/10/2026 |
 | QĐ 766/QĐ-SCT | sct-laocai-org-vn, sd-vlncn-sct-vn | QĐ 6320/QĐ-SCT (06/10/2026) |  | Phân công nhiệm vụ GĐ, PGĐ (lịch sử) — thay bằng QĐ 6320/QĐ-SCT ngày 06/10/2026 |
 | QĐ 866/QĐ-TTG | dacn-sct-vn, kccn-sct-vn, qlks-sct-vn, quy-hoach-ct-vn, tkm-sct-vn |  | Dự thảo điều chỉnh toàn diện (Cục ĐC&KS, 3/2026 — chưa ký) | Quy hoạch thăm dò, khai thác, chế biến, sử dụng các loại khoáng sản (nhóm I). KH thực hiện: QĐ 333/QĐ-TTg 23/4/2024. Bản thuyết minh QHT 07/6/2026 ghi nhầm ngày 17/8/2023 — ngày đúng 18/7/2023. Từ 15/9/2026 kiến nghị điều chỉnh gửi Bộ Công Thương |
+| NQ 13/2017/NQ-HĐND | xp-sct-vn | NQ 40/2026/NQ-HĐND (bãi bỏ từ 01/11/2026) |  | HĐND tỉnh Lào Cai — mức chi quản lý nhà nước về thi hành pháp luật XLVPHC; hết hiệu lực 01/11/2026 theo k2 Đ4 NQ 40/2026/NQ-HĐND |
 
 ## Dùng ở ≥3 plugin nhưng chưa có trạng thái — cần rà bản gốc rồi ghi vào `trang-thai.csv`
 

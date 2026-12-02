@@ -1,9 +1,18 @@
-## 02/12/2026 (lần 6) — kccn-sct-vn 1.79.0, dacn-sct-vn 1.21.1, qlks-sct-vn 2.17.0: bản gốc Quy chế 19-QC/TU
+## 02/12/2026 (lần 8) — kccn-sct-vn 1.80.0, dacn-sct-vn 1.22.1, qlks-sct-vn 2.17.0: bản gốc Quy chế 19-QC/TU
 
-- **kccn-sct-vn 1.79.0**: nạp bản gốc Quy chế số 19-QC/TU ngày 15/10/2026 của Tỉnh ủy (bản quét 52 trang + bản chữ OCR); ref 66 (mới) bảng thẩm quyền cho chủ trương: thành lập, mở rộng CCN, hạ tầng KCN — Ban Thường vụ Tỉnh ủy (điểm 7.4 khoản 7 Điều 2); điều chỉnh nội dung CCN, mọi dự án trong KCN, CCN — Ban Thường vụ Đảng ủy UBND tỉnh; ngưỡng 500 tỷ / 300 tỷ / 05 ha; khoáng sản; thời hạn. Ref 60 dẫn sang ref 66.
-- **dacn-sct-vn 1.21.1**: ref 18 mục E viết lại theo bản gốc (sửa dẫn chiếu, bỏ ghi chú "chưa có bản gốc").
+- **kccn-sct-vn 1.80.0**: nạp bản gốc Quy chế số 19-QC/TU ngày 15/10/2026 của Tỉnh ủy (bản quét 52 trang + bản chữ OCR); ref 67 (mới) bảng thẩm quyền cho chủ trương: thành lập, mở rộng CCN, hạ tầng KCN — Ban Thường vụ Tỉnh ủy (điểm 7.4 khoản 7 Điều 2); điều chỉnh nội dung CCN, mọi dự án trong KCN, CCN — Ban Thường vụ Đảng ủy UBND tỉnh; ngưỡng 500 tỷ / 300 tỷ / 05 ha; khoáng sản; thời hạn. Ref 60 dẫn sang ref 67.
+- **dacn-sct-vn 1.22.1**: ref 18 mục E viết lại theo bản gốc (sửa dẫn chiếu, bỏ ghi chú "chưa có bản gốc").
 - **qlks-sct-vn 2.17.0**: SKILL.md thêm thẩm quyền cho chủ trương dự án khoáng sản theo Quy chế 19-QC/TU.
 - **check_facts.py**: rule `quy-che-19-qc-tu-da-co-ban-goc`.
+
+## 02/12/2026 (lần 7) — xp-sct-vn 1.12.0: NQ 40/2026/NQ-HĐND mức chi quản lý nhà nước về thi hành pháp luật XLVPHC
+
+- **xp-sct-vn 1.12.0**: nạp `van-ban-goc/chung/` Nghị quyết 40/2026/NQ-HĐND ngày 15/10/2026 của HĐND tỉnh Lào Cai (hiệu lực 01/11/2026; bãi bỏ NQ 13/2017/NQ-HĐND, NQ 16/2019/NQ-HĐND) — bản quét PDF + `.txt` đã soát; ref 00 mục J (500.000 đồng/hồ sơ xử phạt phức tạp; dẫn TT 19/2017/TT-BTC); INDEX.
+
+## 02/12/2026 (lần 6) — kccn-sct-vn 1.79.0, dacn-sct-vn 1.22.0: trang thông tin KCN, CCN (TB 181); Kế hoạch 496/KH-UBND
+
+- **kccn-sct-vn 1.79.0**: ref 66 (mới) — trang thông tin KCN, CCN tích hợp trí tuệ nhân tạo theo TB 181/TB-VPUBND: Báo cáo 8132/BC-SCT ngày 29/11/2026, phương án hai giai đoạn, việc Sở làm ngay (khoản 4 Điều 33 NĐ 32/2024), rà trùng lặp hồ sơ bổ sung danh mục chuyển đổi số theo CV 3724/SKHCN-CĐS; tệp trạng thái hồ sơ mới.
+- **dacn-sct-vn 1.22.0**: nạp bản gốc + .txt Kế hoạch 496/KH-UBND ngày 19/10/2026 (KH,CN&ĐMST 2026–2030); ref 25 (mới) — Sở chủ trì nhiệm vụ 20 Phụ lục II, phối hợp nhiệm vụ 21, 30.
 
 ## 02/12/2026 (lần 5) — dacn-sct-vn 1.20.0, kccn-sct-vn 1.78.0: Đề án 08 tháng 11/2026
 

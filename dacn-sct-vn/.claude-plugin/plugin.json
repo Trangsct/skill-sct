@@ -1,7 +1,7 @@
 {
   "name": "dacn-sct-vn",
-  "version": "1.21.1",
-  "description": "Danh mục dự án công nghiệp phục vụ tăng trưởng tỉnh Lào Cai (NQ 169/NQ-CP): 09 chỉ tiêu SCT chủ trì, dự án động lực, SXCN hằng tháng, điểm nghẽn, báo cáo trước ngày 20, ước cả năm 2026 và chỉ tiêu 2027, đề xuất CV 7179/SCT-KH (ref 20); Phụ biểu khởi công 2026–2027; QĐ 21/2026/QĐ-TTg, Bài toán lớn số 2; hợp tác Trung Quốc; khuyến công; SXKD CV 10349; tính GTSX, tăng trưởng (ref 17); TB 1244-TB/TU (ref 21); xi măng Yên Bái (ref 23); Đề án 08-ĐA/TU: chỉ tiêu, báo cáo tháng (ref 24).",
+  "version": "1.22.1",
+  "description": "Danh mục dự án công nghiệp phục vụ tăng trưởng tỉnh Lào Cai (NQ 169/NQ-CP): 09 chỉ tiêu SCT chủ trì, dự án động lực, SXCN hằng tháng, điểm nghẽn, báo cáo trước ngày 20, ước cả năm 2026 và chỉ tiêu 2027, đề xuất CV 7179/SCT-KH (ref 20); QĐ 21/2026/QĐ-TTg, Bài toán lớn số 2; hợp tác Trung Quốc; khuyến công; SXKD doanh nghiệp CV 10349; tính GTSX, tăng trưởng (ref 17); TB 1244-TB/TU (ref 21); xi măng Yên Bái (ref 23); Đề án 08-ĐA/TU (ref 24); KH 496/KH-UBND KH,CN&ĐMST (ref 25).",
   "author": {
     "name": "Phòng Quản lý Công nghiệp - Sở Công Thương tỉnh Lào Cai"
   },

@@ -1,5 +1,7 @@
 # 36 — Số liệu KHU CÔNG NGHIỆP kỳ 12/9/2026: Báo cáo Đề án 08 tháng 8/2026 của 02 Ban Quản lý, hồ sơ điều chỉnh cục bộ QHPK KCN Trấn Yên (GĐ I) và bộ số dùng cho biểu thống kê giá trị xây dựng
 
+> ⚠️ Từ 02/12/2026: số KCN Trấn Yên mốc tháng 11/2026 (san nền 80%, mương 2.000 m, rà phá bom mìn, nhà đầu tư thứ cấp) ở **ref 65**; bảng dưới đây là lịch sử mốc tháng 8/2026.
+
 > NGUỒN (Bạn cung cấp ngày 12/9/2026): (1) Báo cáo kết quả thực hiện Đề án 08-ĐA/TU tháng 8/2026 của **Ban Quản lý các khu công nghiệp** (bản .docx chưa cấp số/ngày, Trưởng ban **Đỗ Việt Bách**) + **Biểu 01 và Biểu 02 đính kèm** (file Excel); (2) **Báo cáo số 257/BC-BQL ngày 13/8/2026** của **Ban Quản lý Khu kinh tế** (bản ký số, Trưởng ban **Vương Trinh Quốc**) cùng nội dung Đề án 08 tháng 8/2026; (3) trọn bộ hồ sơ điều chỉnh cục bộ QHPK tỷ lệ 1/2000 KCN Trấn Yên (GĐ I): QĐ 1506/QĐ-UBND ngày 31/8/2022, BC thẩm định 149/BC-BQLCKCN ngày 02/6/2026, TTr 290/TTr-BQL-DALC ngày 06/6/2026, văn bản Sở Xây dựng thống nhất (tháng 6/2026, bản chưa cấp số); (4) hiện trạng GPMB 02 KCN Phú Xuân do Bạn chốt.
 >
 > ⚠️ SỐ LIỆU ĐỘNG — chốt đến **12/9/2026**. Reference này MỚI HƠN reference `25` (05/8/2026) và `30` (06/9/2026) về hiện trạng KCN Trấn Yên, tỷ lệ lấp đầy 03 KCN và giá trị khối lượng xây dựng. Số/ngày văn bản viện dẫn là cố định.

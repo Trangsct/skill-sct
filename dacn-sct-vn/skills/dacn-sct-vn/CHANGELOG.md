@@ -1,5 +1,8 @@
 # CHANGELOG — dacn-sct-vn
 
+## [1.20.0] - 02/12/2026 — Đề án 08: chỉ tiêu, chế độ báo cáo (ref 24)
+- Chi tiết: `CHANGELOG-v2026.12.02-2.md`.
+
 ## [1.19.0] - 02/12/2026 — Nhà máy xi măng Yên Bái nâng công suất 800.000 tấn clinker/năm (ref 23)
 - Ref 23 mới: GCN đăng ký đầu tư điều chỉnh lần thứ nhất 30/11/2026, KL 447-KL/TU, VB 12294/UBND-XD, chuỗi ý kiến 2079, 3269, 5282/SCT-KH; sổ dự án thêm CBCT-084. Chi tiết: `CHANGELOG-v2026.12.02.md`.
 

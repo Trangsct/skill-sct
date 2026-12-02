@@ -108,3 +108,12 @@ Nơi nhận: - Như Điều 3; - Lãnh đạo Sở; - Lưu: VT, Hồ sơ(3).   C
 ## I. Hồ sơ vụ việc xử phạt (Điều 57) — thứ tự lưu
 
 1. Quyết định kiểm tra / văn bản chỉ đạo / kết luận thanh tra (nếu có) → 2. Kế hoạch, thông báo, biên bản công bố → 3. Biên bản kiểm tra + phụ lục hồ sơ DN cung cấp → 4. Biên bản VPHC + chứng cứ → 5. Văn bản giải trình, biên bản làm việc giải trình trực tiếp → 6. Biên bản xác minh (nếu có) → 7. Tờ trình/công văn chuyển hồ sơ (nếu vượt thẩm quyền) → 8. Quyết định xử phạt + biên nhận giao → 9. Chứng từ nộp phạt, báo cáo khắc phục → 10. Báo cáo kết quả kiểm tra, văn bản nhận xét của người ra QĐ. Đánh số bút lục, lưu **HSKT** tại phòng QLCN, bản sao Văn phòng Sở.
+
+## J. Kinh phí công tác quản lý nhà nước về thi hành pháp luật xử lý vi phạm hành chính trên địa bàn tỉnh
+
+- **Nghị quyết số 40/2026/NQ-HĐND ngày 15/10/2026** của Hội đồng nhân dân tỉnh Lào Cai (khóa XVII, Kỳ họp thứ 6 chuyên đề; Chủ tịch Hoàng Giang ký) quy định nội dung, mức chi cho công tác quản lý nhà nước về thi hành pháp luật xử lý vi phạm hành chính trên địa bàn tỉnh; **hiệu lực từ 01/11/2026**. Bản gốc (bản quét) và bản trích chữ: `van-ban-goc/chung/2026.10.15-40.2026.NQ.HDND-Noi-dung-muc-chi-QLNN-thi-hanh-phap-luat-XLVPHC.pdf` (`.txt` cạnh). Chưa có bản Word.
+- Điều 2 khoản 1: chi hỗ trợ cán bộ, công chức kiểm tra, đánh giá văn bản, tài liệu trong hồ sơ xử phạt vi phạm hành chính có nội dung phức tạp, phạm vi rộng, ảnh hưởng quyền, lợi ích hợp pháp của nhiều cá nhân, tổ chức: **500.000 đồng/hồ sơ**.
+- Điều 2 khoản 2, 3: nội dung, mức chi khác thực hiện theo **Thông tư số 19/2017/TT-BTC ngày 28/02/2017** của Bộ trưởng Bộ Tài chính; nội dung đã có nghị quyết riêng của Hội đồng nhân dân tỉnh thì theo nghị quyết đó.
+- Điều 3: kinh phí do ngân sách nhà nước bảo đảm theo phân cấp, bố trí trong dự toán hằng năm của cơ quan, đơn vị.
+- Điều 4 khoản 2, 3: bãi bỏ toàn bộ Nghị quyết số 13/2017/NQ-HĐND ngày 17/7/2017 và Nghị quyết số 16/2019/NQ-HĐND ngày 06/12/2019 của Hội đồng nhân dân tỉnh Lào Cai; số thứ tự 5, 6 mục I Phụ lục I kèm Nghị quyết số 12/NQ-HĐND ngày 08/7/2025 hết hiệu lực từ 01/11/2026.
+- Dùng khi: lập dự toán kinh phí kiểm tra, xử phạt của Sở; đề nghị chi hỗ trợ thẩm định hồ sơ xử phạt phức tạp.

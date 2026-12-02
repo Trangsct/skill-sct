@@ -28,7 +28,8 @@ Giữ nguyên thể thức ba tệp mẫu của Văn phòng UBND tỉnh (dựng 
 
 - **Quy chế số 19-QC/TU ngày 15/10/2026** của Tỉnh ủy Lào Cai ban hành Quy chế làm việc của Ban Chấp hành Đảng bộ tỉnh, Ban Thường vụ,
   Thường trực Tỉnh ủy nhiệm kỳ 2025-2030 — cách ghi theo Tờ trình 1357-TTr/ĐU ngày 26/10/2026 và 1410-TTr/ĐU ngày 11/11/2026 của Đảng ủy
-  UBND tỉnh.
+  UBND tỉnh. Bản gốc đã có trong `van-ban-goc/` (02/12/2026); thẩm quyền cho chủ trương thành lập, mở rộng CCN là **Ban Thường vụ Tỉnh ủy**
+  (điểm 7.4 khoản 7 Điều 2), điều chỉnh nội dung CCN là Ban Thường vụ Đảng ủy UBND tỉnh — bảng đầy đủ ở ref 66.
 - **Quy chế số 05-QC/ĐU ngày 12/01/2026** của Ban Chấp hành Đảng bộ UBND tỉnh Lào Cai về Quy chế làm việc của Ban Chấp hành Đảng bộ,
   Ban Thường vụ Đảng ủy, Thường trực Đảng ủy UBND tỉnh, nhiệm kỳ 2025-2030.
 - Lịch sử (không dẫn nữa): mẫu Yên Hợp 2 tháng 8/2026 dẫn Quy chế 02-QC/TU ngày 24/10/2025 của Ban Chấp hành Đảng bộ tỉnh và Quy chế

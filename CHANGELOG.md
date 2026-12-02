@@ -1,3 +1,10 @@
+## 02/12/2026 (lần 6) — kccn-sct-vn 1.79.0, dacn-sct-vn 1.21.1, qlks-sct-vn 2.17.0: bản gốc Quy chế 19-QC/TU
+
+- **kccn-sct-vn 1.79.0**: nạp bản gốc Quy chế số 19-QC/TU ngày 15/10/2026 của Tỉnh ủy (bản quét 52 trang + bản chữ OCR); ref 66 (mới) bảng thẩm quyền cho chủ trương: thành lập, mở rộng CCN, hạ tầng KCN — Ban Thường vụ Tỉnh ủy (điểm 7.4 khoản 7 Điều 2); điều chỉnh nội dung CCN, mọi dự án trong KCN, CCN — Ban Thường vụ Đảng ủy UBND tỉnh; ngưỡng 500 tỷ / 300 tỷ / 05 ha; khoáng sản; thời hạn. Ref 60 dẫn sang ref 66.
+- **dacn-sct-vn 1.21.1**: ref 18 mục E viết lại theo bản gốc (sửa dẫn chiếu, bỏ ghi chú "chưa có bản gốc").
+- **qlks-sct-vn 2.17.0**: SKILL.md thêm thẩm quyền cho chủ trương dự án khoáng sản theo Quy chế 19-QC/TU.
+- **check_facts.py**: rule `quy-che-19-qc-tu-da-co-ban-goc`.
+
 ## 02/12/2026 (lần 5) — dacn-sct-vn 1.20.0, kccn-sct-vn 1.78.0: Đề án 08 tháng 11/2026
 
 - **dacn-sct-vn 1.20.0**: ref 24 (mới) — Đề án 08-ĐA/TU: chế độ báo cáo hằng tháng trước ngày 20 gửi Ủy ban Kiểm tra Tỉnh ủy (CV 815-CV/UBKTTU, 3056-CV/ĐU, 11439/UBND-TH) và đề cương; bảng chỉ tiêu (hiện trạng 2025, mục tiêu 2030, kế hoạch 2026, lũy kế tháng 11/2026); nhu cầu vốn KH 113/KH-UBND; ref 05 thêm chế độ báo cáo thứ ba.

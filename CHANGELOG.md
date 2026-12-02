@@ -1,3 +1,7 @@
+## 02/12/2026 (lần 3) — dacn-sct-vn 1.19.0: Nhà máy xi măng Yên Bái nâng công suất
+
+- **dacn-sct-vn 1.19.0**: ref 23 (mới) — GCN đăng ký đầu tư điều chỉnh lần thứ nhất ngày 30/11/2026 (Sở Tài chính) Dự án cải tạo, nâng công suất Nhà máy xi măng Yên Bái lên 800.000 tấn clinker/năm và 910.000 tấn xi măng/năm (xã Yên Bình; vận hành giai đoạn 2 Quý IV/2028); Kết luận 447-KL/TU ngày 18/11/2026; Văn bản 12294/UBND-XD ngày 27/11/2026; khuôn ý kiến của Sở qua 2079, 3269, 5282/SCT-KH; sổ dự án thêm CBCT-084.
+
 ## 02/12/2026 (lần 2) — kccn-sct-vn 1.77.0: GCN đăng ký đầu tư điều chỉnh KCN Võ Lao
 
 - **kccn-sct-vn 1.77.0**: ref 15 mục V-ter — GCN ĐKĐT KCN Võ Lao (mã 1708417038; lần đầu 09/10/2026, điều chỉnh lần 01 ngày 01/12/2026): tiến độ liền khối 482,6 ha Quý III/2026 – Quý IV/2032, khởi công từ Quý IV/2026, tối thiểu 200 ha đến Quý III/2029; tiến độ 2 giai đoạn của QĐ 2463 thành lịch sử; nhà đầu tư Công ty Cổ phần Tập đoàn Châu Giang; sửa ref 12, 14, 26, 45, 49 (ngày GCN lần đầu 09/10/2026).

@@ -1,3 +1,8 @@
+## 02/12/2026 (lần 6) — kccn-sct-vn 1.79.0, dacn-sct-vn 1.22.0: trang thông tin KCN, CCN (TB 181); Kế hoạch 496/KH-UBND
+
+- **kccn-sct-vn 1.79.0**: ref 66 (mới) — trang thông tin KCN, CCN tích hợp trí tuệ nhân tạo theo TB 181/TB-VPUBND: Báo cáo 8132/BC-SCT ngày 29/11/2026, phương án hai giai đoạn, việc Sở làm ngay (khoản 4 Điều 33 NĐ 32/2024), rà trùng lặp hồ sơ bổ sung danh mục chuyển đổi số theo CV 3724/SKHCN-CĐS; tệp trạng thái hồ sơ mới.
+- **dacn-sct-vn 1.22.0**: nạp bản gốc + .txt Kế hoạch 496/KH-UBND ngày 19/10/2026 (KH,CN&ĐMST 2026–2030); ref 25 (mới) — Sở chủ trì nhiệm vụ 20 Phụ lục II, phối hợp nhiệm vụ 21, 30.
+
 ## 02/12/2026 (lần 5) — dacn-sct-vn 1.20.0, kccn-sct-vn 1.78.0: Đề án 08 tháng 11/2026
 
 - **dacn-sct-vn 1.20.0**: ref 24 (mới) — Đề án 08-ĐA/TU: chế độ báo cáo hằng tháng trước ngày 20 gửi Ủy ban Kiểm tra Tỉnh ủy (CV 815-CV/UBKTTU, 3056-CV/ĐU, 11439/UBND-TH) và đề cương; bảng chỉ tiêu (hiện trạng 2025, mục tiêu 2030, kế hoạch 2026, lũy kế tháng 11/2026); nhu cầu vốn KH 113/KH-UBND; ref 05 thêm chế độ báo cáo thứ ba.

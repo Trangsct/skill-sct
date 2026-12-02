@@ -1,5 +1,8 @@
 # CHANGELOG — dacn-sct-vn
 
+## [1.22.0] - 02/12/2026 — Kế hoạch 496/KH-UBND KH,CN&ĐMST 2026–2030 (ref 25)
+- Chi tiết: `CHANGELOG-v2026.12.02-4.md`.
+
 ## [1.21.0] - 02/12/2026 — Đề xuất chỉ tiêu tăng trưởng 2027 của Sở (CV 7179/SCT-KH)
 - Chi tiết: `CHANGELOG-v2026.12.02-3.md`.
 

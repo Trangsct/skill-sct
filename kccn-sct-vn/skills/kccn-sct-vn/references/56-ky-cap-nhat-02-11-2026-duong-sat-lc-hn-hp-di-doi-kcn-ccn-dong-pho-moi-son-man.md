@@ -118,6 +118,38 @@ Kết quả tổng hợp theo BC 727: TB 279 có 20 nhiệm vụ — 06 xong, 09
   11/9/2026; VB 10726/UBND-XD ngày 20/10/2026 của UBND tỉnh); Thủ tướng không chấp thuận giảm kế hoạch vốn do chậm tiến độ (TB
   583/TB-BXD ngày 16/9/2026).
 
+## H. Kỳ báo cáo trước — 700/BC-TGV ngày 21/10/2026 (số liệu đến 18/10/2026)
+
+Bạn gửi ngày 02/12/2026 (`tai_lieu_nhiem_vu_34.zip`). Số, ngày, người ký đọc bằng `extract_metadata.py` trên bản ký số:
+**700/BC-TGV, ngày 21/10/2026**, Tổ phó Phí Công Hoan (Giám đốc Sở Xây dựng) ký; egov1 vào sổ văn bản đến là **700/BC-SXD**.
+Kèm Phụ lục 01–07. Toàn văn ở kho riêng tư (`tim.py "700/BC-SXD"`), không lưu bản gốc vào kho công khai.
+
+Đây là mốc CŨ hơn BC 727 — văn bản soạn mới dùng số của bản mới nhất (mục A–F); bảng dưới chỉ để đối chiếu diễn biến.
+
+| Nội dung | 700/BC-TGV (đến 18/10/2026) | 727/BC-TGV (đến 30/10/2026) |
+|---|---|---|
+| Diện tích GPMB toàn đoạn | khoảng 828,1 ha | 987,26 ha |
+| Phường Lào Cai | 116,0 ha; 110 hộ, 60 tổ chức; thông báo thu hồi 131 trường hợp (80 hộ, 51 tổ chức); kiểm đếm 80/80 hộ, 38/51 tổ chức; phê duyệt, chi trả 34/80 hộ | 120,3 ha; 120 hộ, 66 tổ chức; kiểm đếm 100 hộ, 41 tổ chức; chi trả 45/100 hộ |
+| Tổ chức trong khu, cụm công nghiệp (chú thích báo cáo) | 42 KCN Đông Phố Mới; 09 CCN Sơn Mãn; 02 CCN Đông Phố Mới; 07 tổ chức khác | BC 727 giữ nguyên 4 nhóm này (cộng lại 60) dù tổng ghi 66 — không tự suy 06 tổ chức tăng thêm thuộc khu, cụm nào |
+| Giải ngân vốn GPMB 2026 | 424 tỷ/2.359,9 tỷ (17,97 %) đến 17/10 | 428,5 tỷ (18,16 %) |
+| Khu Bản Qua / Khu Thống Nhất | ~70 % / ~68 % giá trị hợp đồng | như cũ |
+
+Thông tin chỉ có ở 700:
+
+- **Dự án thành phần 1** (hạ tầng kết nối ga, quảng trường ga; khởi công 19/12/2025): đã GPMB, bàn giao 7,46/7,9 ha (khoảng 94,4 %);
+  còn 0,44 ha là cơ sở sản xuất của **Công ty TNHH Tân Bình Minh** — UBND phường Lào Cai phối hợp sở, ngành thẩm định phương án bồi
+  thường, hỗ trợ; hạn phê duyệt **05/11/2026** (TB 153/TB-VPUBND).
+- Kiểm tra tiến độ nhiệm vụ: TB 01-TB/BCĐ 25/8/2026 (30 nhiệm vụ: 14 xong, 07 trong hạn, 09 thường xuyên); TB 02-TB/BCĐ 21/9/2026
+  (04 nhiệm vụ: 01 xong, 01 chưa xong — xã Gia Phú chưa kiểm đếm, 02 trong hạn); TB 279 (20 nhiệm vụ: 06 xong, 09 trong hạn, 05 thường xuyên).
+
+Điểm lệch cần đối chiếu bản gốc trước khi viện dẫn:
+
+- **QĐ 1889/QĐ-BXD**: 700 ghi ngày **29/10/2025**, 727 ghi **30/10/2025** (mục A đang theo 727). Chưa có bản gốc QĐ — viện dẫn thì ghi
+  số, tránh ghi ngày tới khi đối chiếu được.
+- 700 cũng dẫn cả **153** (mục III.1.3) và **158**/TB-VPUBND ngày 04/9/2026 (mục VII.2.2) — giữ nguyên ghi chú mục B: dùng 153.
+- 700 mục VII.2.1 ghi "279-TB/**BCD**" — viện dẫn theo **279-TB/VPTU** (mục D).
+- Báo cáo ghi "Cụm tiểu thủ công nghiệp" Sơn Mãn, Đông Phố Mới — văn bản của Sở viết "Cụm công nghiệp".
+
 ## G. Câu mẫu dùng ngay (đã đối chiếu nguồn)
 
 - "Khu công nghiệp Đông Phố Mới nằm trong phạm vi giải phóng mặt bằng khu ga Lào Cai của Dự án đầu tư xây dựng tuyến đường sắt Lào

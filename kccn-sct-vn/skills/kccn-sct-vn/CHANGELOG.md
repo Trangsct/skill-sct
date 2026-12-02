@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.80.0 — 02/12/2026 — Ref 56 mục H: Báo cáo 700/BC-TGV ngày 21/10/2026 (GPMB đường sắt đến 18/10/2026)
+
+- Ref 56 mục H: bảng đối chiếu 700 với 727 (diện tích, phường Lào Cai, giải ngân); dự án thành phần 1 còn 0,44 ha Công ty TNHH Tân Bình Minh; điểm lệch QĐ 1889/QĐ-BXD (29/10 hay 30/10/2025), TB 153/158, 279-TB/BCD. Toàn văn ở kho riêng tư. Trạng thái hồ sơ di dời KCN Đông Phố Mới ghi thêm văn bản 700.
+- `plugin.json` 1.79.0 → 1.80.0.
+
 ## 1.66.0 — 12/11/2026 — Đường sắt Lào Cai - Hà Nội - Hải Phòng: di dời KCN, CCN Đông Phố Mới, CCN Sơn Mãn (ref 56)
 
 - Ref 56: Báo cáo 727/BC-TGV ngày 02/11/2026 (GPMB đến 30/10/2026), QĐ 4093/QĐ-UBND ngày 02/11/2026 (Tổ hỗ trợ doanh nghiệp), TB 279-TB/VPTU mục 4; ref 17, ref 12, sổ lỗi L002 cập nhật; 2 rule check_facts. Chi tiết: `CHANGELOG-v2026.11.12.md`.

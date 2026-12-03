@@ -1,3 +1,7 @@
+## 03/12/2026 (lần 3) — tra-cuu-sct-vn 1.0.7: công cụ lay_tep_goc
+
+- **tra-cuu-sct-vn 1.0.7**: máy chủ tra cứu có công cụ thứ 17 `lay_tep_goc` — lấy tệp gốc PDF, Word của văn bản đến, văn bản đi theo số ký hiệu bằng liên kết tải có chữ ký, sống 10 phút; không cần gắn kho vào phiên. SKILL.md thêm quy trình dùng.
+
 ## 03/12/2026 (lần 2) — kccn-sct-vn 1.80.2: bản gốc Nghị quyết 51/NQ-HĐND
 
 - Nạp bản gốc Nghị quyết số 51/NQ-HĐND ngày 09/12/2025 (kế hoạch đầu tư công năm 2026) vào van-ban-goc; kế hoạch vốn 2026 cho 05 dự án hạ tầng cụm công nghiệp, cộng 210.000 triệu đồng.

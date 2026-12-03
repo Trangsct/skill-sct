@@ -1,6 +1,6 @@
 ---
 name: tra-cuu-sct-vn
-description: "MÁY CHỦ TRA CỨU MCP của bộ plugin Sở Công Thương Lào Cai (16 công cụ chỉ đọc, đọc thẳng kho GitHub, luôn mới). Kích hoạt khi cần: tra văn bản gốc, toàn văn, hiệu lực pháp luật; trạng thái hồ sơ một cụm công nghiệp; danh mục khu, cụm công nghiệp; tìm từ khóa trong tài liệu tham khảo; soạn bất kỳ văn bản nào của Sở (gói bối cảnh, người ký, kiểm tra dữ kiện); thẩm định hồ sơ (checklist, đối chiếu); lập báo cáo (số liệu); thống kê; 'việc hôm nay', 'việc chờ xử lý'. Gọi công cụ máy chủ TRƯỚC; máy chủ không kết nối thì dùng script, tài liệu plugin như cũ; không bao giờ coi kết quả rỗng là 'không có văn bản' khi chưa tra bằng cả hai cách."
+description: "MÁY CHỦ TRA CỨU MCP của bộ plugin Sở Công Thương Lào Cai (17 công cụ chỉ đọc, đọc thẳng kho GitHub, luôn mới). Kích hoạt khi cần: tra văn bản gốc, toàn văn, hiệu lực pháp luật; trạng thái hồ sơ một cụm công nghiệp; danh mục khu, cụm công nghiệp; tìm từ khóa trong tài liệu tham khảo; soạn bất kỳ văn bản nào của Sở (gói bối cảnh, người ký, kiểm tra dữ kiện); thẩm định hồ sơ (checklist, đối chiếu); lập báo cáo (số liệu); thống kê; 'việc hôm nay', 'việc chờ xử lý'; lấy BẢN GỐC PDF, Word của văn bản đi, đến (lay_tep_goc trả liên kết tải, không cần gắn kho). Gọi công cụ máy chủ TRƯỚC; máy chủ không kết nối thì dùng script, tài liệu plugin như cũ; không bao giờ coi kết quả rỗng là 'không có văn bản' khi chưa tra bằng cả hai cách."
 ---
 
 # tra-cuu-sct-vn — gắn máy chủ tra cứu MCP vào bộ plugin
@@ -48,6 +48,11 @@ PDF) TRƯỚC khi viết biên bản, phiếu nhận xét hay công văn hoàn t
   một cụm thì máy chủ gợi ý loại văn bản cần soạn theo bậc thủ tục.
 - Tra văn bản đến, đi, doanh nghiệp → `tra_van_ban_den_di`, `tra_doanh_nghiep` (từ 06/11/2026 `tra_doanh_nghiep` trả thêm `so_theo_doi_plugin`: dòng sổ theo dõi cơ sở hoạt động hóa chất của plugin hc-sct-vn — GCN/GP đã cấp, hồ sơ, Kế hoạch/Biện pháp, kiểm tra, báo cáo; sổ văn bản có bản chữ OCR 39 GCN/GP hóa chất 2018–2026; từ 07/11/2026 (máy chủ 1.0.2) trả thêm `so_theo_doi_hoa_chat`, mã số DN, địa chỉ cơ sở đọc từ sổ theo dõi hóa chất do web nội bộ tự xuất — kho riêng, cần quyền). Máy chủ trả "chưa được cấp quyền kho văn bản"
   thì dùng plugin `van-ban-sct-vn` trong phiên, không báo lỗi.
+- Bạn cần bản gốc PDF, Word, bản quét, bản có dấu của một văn bản đến, văn bản đi ("xuất file PDF", "gửi lại công văn", "đối chiếu
+  bản gốc") → `lay_tep_goc(so_ky_hieu, nam)` (từ 03/12/2026): đưa Bạn liên kết tải của từng tệp kèm tên tệp, kích thước, giờ hết hạn
+  (liên kết sống 10 phút, hết hạn thì gọi lại). Không cần gắn kho, không cần máy của Bạn đang bật. Kết quả ghi "trùng số ký hiệu" thì
+  nói rõ có thể là văn bản của cơ quan khác. Chưa có tệp gốc: báo Bạn và đưa liên kết trang văn bản trên cổng mà công cụ trả về; không
+  trả lời "không có" khi chưa gọi công cụ. Không chép liên kết tải vào văn bản, tin nhắn gửi người khác.
 
 ## Danh sách công cụ
 
@@ -56,6 +61,7 @@ PDF) TRƯỚC khi viết biên bản, phiếu nhận xét hay công văn hoàn t
 | Tra cứu | `tra_van_ban`, `doc_van_ban`, `trang_thai_cum`, `danh_muc_kcn_ccn`, `tra_reference` |
 | Soạn thảo | `goi_boi_canh_soan_thao`, `nguoi_ky_va_luong_trinh`, `tra_van_ban_den_di`, `tra_doanh_nghiep`, `kiem_tra_du_kien` |
 | Thẩm định, báo cáo, thống kê, việc | `checklist_tham_dinh`, `doi_chieu_ho_so`, `so_lieu_bao_cao`, `thong_ke`, `viec_cho_xu_ly`, `tra_phap_luat` |
+| Tệp gốc văn bản đi, đến | `lay_tep_goc` |
 
 Cách khai báo `SCT_MCP_URL`, `SCT_MCP_TOKEN` trên máy và kiểm tra bằng `/mcp`: `README.md` của plugin này. Hai tệp dữ liệu máy
 chủ đọc là `kccn-sct-vn/skills/kccn-sct-vn/data/danh-muc-kcn-ccn-qd525.csv` và

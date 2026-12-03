@@ -1,3 +1,7 @@
+## 03/12/2026 (lần 4) — hc-sct-vn 1.16.1: sổ lỗi tự ghi, L001 thẩm định GP nhập khẩu nhóm 1
+
+- **hc-sct-vn 1.16.1**: sổ lỗi `references/so-loi-tu-ghi.md` (mới) với L001 — thẩm định Giấy phép nhập khẩu hóa chất cần kiểm soát đặc biệt nhóm 1 chỉ kiểm thành phần khoản 5 Điều 14 NĐ 26/2026 và việc đã công bố mục đích sử dụng; không đặt thêm yêu cầu định mức, kế hoạch năm sau, phương án kho.
+
 ## 03/12/2026 (lần 3) — tra-cuu-sct-vn 1.0.7: công cụ lay_tep_goc
 
 - **tra-cuu-sct-vn 1.0.7**: máy chủ tra cứu có công cụ thứ 17 `lay_tep_goc` — lấy tệp gốc PDF, Word của văn bản đến, văn bản đi theo số ký hiệu bằng liên kết tải có chữ ký, sống 10 phút; không cần gắn kho vào phiên. SKILL.md thêm quy trình dùng.

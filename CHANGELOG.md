@@ -1,3 +1,7 @@
+## 03/12/2026 (lần 2) — kccn-sct-vn 1.80.2: bản gốc Nghị quyết 51/NQ-HĐND
+
+- Nạp bản gốc Nghị quyết số 51/NQ-HĐND ngày 09/12/2025 (kế hoạch đầu tư công năm 2026) vào van-ban-goc; kế hoạch vốn 2026 cho 05 dự án hạ tầng cụm công nghiệp, cộng 210.000 triệu đồng.
+
 ## 03/12/2026 — kccn-sct-vn 1.80.1
 
 - Nạp toàn văn Quyết định số 105/2009/QĐ-TTg (Quy chế quản lý cụm công nghiệp, lịch sử — đã hết hiệu lực) vào van-ban-goc; cập nhật sổ đăng ký.

@@ -7,7 +7,7 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 408 văn bản gốc (408 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 409 văn bản gốc (409 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
@@ -382,6 +382,7 @@ Thống kê: 408 văn bản gốc (408 có bản .txt) ở 20 plugin; 30 văn b�
 | 1215/QĐ-BNN-TCCB | 02/06/2014 | quy che BCD REDD | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/QD-1215-QD-BNN-TCCB-02-6-2014-quy-che-BCD-REDD.txt` | có |
 | 1775/QĐ-TTg | 21/11/2012 | de an quan ly phat thai tin chi | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/QD-1775-QD-TTg-21-11-2012-de-an-quan-ly-phat-thai-tin-chi.txt` | có |
 | 07/CT-TTg | 02/03/2012 | chan chinh KKT KCN CCN | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/CT-07-2012-TTg-chan-chinh-KKT-KCN-CCN.docx` | có |
+| 105/2009/QĐ-TTg | 19/08/2009 | Quy che quan ly cum cong nghiep | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2009.08.19-105.2009.QD.TTg-Quy-che-quan-ly-cum-cong-nghiep.txt` | có |
 | — | 22/11/1994 | Nghi dinh thu Viet Trung | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/02-nghi-dinh/Nghi-dinh-thu-Viet-Trung.pdf` | có |
 | — | — | DU THAO 2024 Phu luc I QD 13 2024 linh vuc THAM KHAO | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/DU-THAO-2024-Phu-luc-I-QD-13-2024-linh-vuc-THAM-KHAO.txt` | có |
 | — | — | DU THAO 2024 Phu luc II QD 13 2024 nganh cong thuong THAM KHAO | bvmt-sct-vn | `bvmt-sct-vn/skills/bvmt-sct-vn/van-ban-goc/knk-bdkh/DU-THAO-2024-Phu-luc-II-QD-13-2024-nganh-cong-thuong-THAM-KHAO.txt` | có |

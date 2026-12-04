@@ -125,6 +125,7 @@ Hoặc nhắc tới các ký hiệu: `SCT-CN`, `TTr-SCT`, `BC-SCT`, `KH-SCT`, `Q
 | Văn bản cấp UBND tỉnh / VP UBND | `examples/ubnd/*.docx` | — (Chế độ B) | **Nhóm K** trong `reference/phong-tranh-sai-lam.md` |
 | Văn bản thể thức Đảng | — | — | `reference/van-ban-dang-ca-nhan.md` |
 | VBQPPL (QĐ UBND, NQ HĐND) | — | — | `reference/the-thuc-van-phong.md` mục VBQPPL |
+| Bộ biểu thanh toán kinh phí xây dựng VBQPPL (bảng kê, danh sách lĩnh tiền, bảng tổng hợp) | `examples/thanh-toan/vi-du-quyet-dinh-ubnd.json` | — (`scripts/build_thanh_toan_vbqppl.py`) | `reference/thanh-toan-kinh-phi-vbqppl.md` — mức chi Nghị quyết 01/2026/NQ-HĐND, chuyển tiếp, cách chia, người ký |
 | Phụ lục, biểu khổ ngang | `examples/sct/phu-bieu-*.docx` | — | `reference/cong-thuc-thuc-chien.md` |
 | Hợp đồng, phụ lục hợp đồng, văn bản dài | file người dùng gửi (Chế độ B) | — | Quy tắc 28 trong `reference/quy-tac-bat-bien.md`; `scripts/fit_pages.py` |
 | File .docx do xã / doanh nghiệp gửi đến để sửa | file người dùng gửi (Chế độ B) | — | **Nhóm N** trong `reference/phong-tranh-sai-lam.md`; `scripts/normalize_body.py` |
@@ -266,12 +267,14 @@ SKILL.md chỉ giữ phần lõi và bảng định tuyến; chi tiết nằm �
 | `cong-thuc-thuc-chien.md` | Căn bảng/biểu khổ ngang, đồng bộ chéo nhiều file |
 | `the-thuc-code.md` | Phải sinh .docx bằng code khi KHÔNG có mẫu — hàm định dạng đoạn + XML đường Line |
 | `nd-79-2025-tom-tat.md` | Rà soát VBQPPL hết hiệu lực (Nhóm D) |
+| `thanh-toan-kinh-phi-vbqppl.md` | Lập bộ biểu thanh toán kinh phí xây dựng nghị quyết, quyết định quy phạm (bảng kê, danh sách lĩnh tiền, tổng hợp) — mức chi Nghị quyết 01/2026/NQ-HĐND, chuyển tiếp Nghị quyết 03/2023, cách chia, người ký, lỗi đã gặp |
 | `nd30-phu-luc-1-the-thuc.md` | Văn bản gốc Phụ lục I NĐ 30/2020 — căn cứ pháp lý của một quy tắc trình bày; toàn văn NĐ 30/2020 (Word, PDF, .txt) ở `van-ban-goc/2020.03.05-30.2020.ND.CP-Cong-tac-van-thu.*` |
 | `nd30-phu-luc-2-viet-hoa.md` | Gặp trường hợp viết hoa không chắc chắn — KHÔNG đoán |
 | `nd30-phu-luc-3-viet-tat-mau.md` | Cần ký hiệu chuẩn cho loại văn bản chưa có trong `templates/` |
 
 Script: `kiem_tra_truoc_khi_giao.py` (một lệnh trước khi giao) · `ra_soat_doc_lap.py` (số đo GATE cuối) · `qa_all.py` (QA một phát) · `qa_rules.py` (R01–R30) · `cite_check.py` (đối chiếu số hiệu)
 · `build_vb.py` (dựng từ nội dung dạng thẻ) · `build_bao_cao_phong.py` · `fill_template.py`
+· `build_thanh_toan_vbqppl.py` (bộ biểu thanh toán kinh phí xây dựng VBQPPL từ cấu hình JSON)
 · `extract_metadata.py` (đọc PDF) · `normalize_body.py` (định dạng ẩn, Nhóm N) · `fit_pages.py` (căn trang hợp đồng, Quy tắc 28) · `fix_quoc_hieu.py` · `qa_pdf_check.py` · `check_document.py`.
 
 ## Demo có sẵn

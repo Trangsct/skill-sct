@@ -44,6 +44,16 @@ ALLOW_LINE = re.compile(
 
 RULES = [
     {
+        "id": "so-khong-ket-luan-phu-hop-chien-luoc-hoa-chat",
+        # Bạn chốt 04/12/2026 theo ý kiến chuyên viên Loan: sự phù hợp của dự án hóa chất với Chiến lược do cơ quan chấp thuận
+        # chủ trương đầu tư xem xét (khoản 4 Điều 9 NĐ 25/2026; khoản 3 Điều 14 lấy ý kiến Bộ) — hc-sct-vn ref 19 mục 6.1, sổ lỗi L002.
+        "pattern": r"(lấy ý kiến Bộ Công Thương[^\n]{0,120}khoản 3 Điều 2\b|khoản 3 Điều 2[^\n]{0,40}726/QĐ-TTg|Sở Công Thương (?:nhất trí|thống nhất)[^\n]{0,100}phù hợp[^\n]{0,60}Chiến lược)",
+        "why": "Sở không kết luận sự phù hợp của dự án hóa chất với Chiến lược; căn cứ lấy ý kiến Bộ là khoản 3 Điều 14 NĐ 25/2026, không phải khoản 3 Điều 2 QĐ 726 (hc-sct-vn ref 19 mục 6.1).",
+        "since": "2026-12-04",
+        "level": "WARN",
+        "skip_rel": ["CHANGELOG.md", "references/so-loi-tu-ghi.md"],
+    },
+    {
         "id": "vo-lao-nha-dau-tu-tap-doan-chau-giang",
         # GCN ĐKĐT điều chỉnh lần 01 KCN Võ Lao (mã 1708417038) ngày 01/12/2026 của BQL KKT: nhà đầu tư là Công ty Cổ phần
         # Tập đoàn Châu Giang (QĐ 2463 cấp cho Công ty Cổ phần Đầu tư Châu Giang); tiến độ không chia giai đoạn — kccn ref 15 mục V-ter.

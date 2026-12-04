@@ -1,3 +1,7 @@
+## 04/12/2026 (lần 2) — hc-sct-vn 1.17.0: sổ lỗi L002, khuôn ý kiến điều chỉnh dự án hóa chất
+
+- **hc-sct-vn 1.17.0**: Sở không kết luận sự phù hợp của dự án hóa chất với Chiến lược (khoản 4 Điều 9, khoản 3 Điều 14 NĐ 25/2026; sổ lỗi L002, ref 19 mục 6.1); ref 16 mục 5e khuôn ý kiến nâng công suất (Kế hoạch điều chỉnh, thẩm quyền Bộ/tỉnh theo khoản 2 Điều 33, GCN cũ có ghi quy mô); rule check_facts `so-khong-ket-luan-phu-hop-chien-luoc-hoa-chat`.
+
 ## 04/12/2026 — kccn-sct-vn 1.80.3: sổ lỗi L005 (không tiếp thu máy móc ý kiến chỉ có lợi cho địa phương)
 
 - **kccn-sct-vn 1.80.3**: sổ lỗi L005 (Bạn chỉ ra 04/12/2026, Tờ trình phê duyệt Đề án di dời CCN Đầm Hồng) — ý kiến đề nghị chuyển việc sang cơ quan khác phải đối chiếu văn bản giao việc gốc và ý kiến của cơ quan bị đề nghị giao; không khớp thì ghi "Giải trình".

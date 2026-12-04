@@ -1,3 +1,7 @@
+## 04/12/2026 — kccn-sct-vn 1.80.3: sổ lỗi L005 (không tiếp thu máy móc ý kiến chỉ có lợi cho địa phương)
+
+- **kccn-sct-vn 1.80.3**: sổ lỗi L005 (Bạn chỉ ra 04/12/2026, Tờ trình phê duyệt Đề án di dời CCN Đầm Hồng) — ý kiến đề nghị chuyển việc sang cơ quan khác phải đối chiếu văn bản giao việc gốc và ý kiến của cơ quan bị đề nghị giao; không khớp thì ghi "Giải trình".
+
 ## 03/12/2026 (lần 4) — hc-sct-vn 1.16.1: sổ lỗi tự ghi, L001 thẩm định GP nhập khẩu nhóm 1
 
 - **hc-sct-vn 1.16.1**: sổ lỗi `references/so-loi-tu-ghi.md` (mới) với L001 — thẩm định Giấy phép nhập khẩu hóa chất cần kiểm soát đặc biệt nhóm 1 chỉ kiểm thành phần khoản 5 Điều 14 NĐ 26/2026 và việc đã công bố mục đích sử dụng; không đặt thêm yêu cầu định mức, kế hoạch năm sau, phương án kho.

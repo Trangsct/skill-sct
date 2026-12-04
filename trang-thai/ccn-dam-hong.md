@@ -115,7 +115,7 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Ghi mốc Biểu 01 kèm TB 1146-TB/TU: PCT Ngô Hạnh Phúc phê duyệt Đề án sắp xếp, di dời các cơ sở sản xuất, kinh doanh tại Cụm công nghiệp Đầm Hồng trước 15/12/2026
 
 ### 04/12/2026
-- Việc đã làm: Đọc 11877/SNNMT-KHTC (Bạn gửi); sửa Đề án chữ đỏ, dự thảo QĐ, Tờ trình bản 7 theo ý kiến Sở NN&MT, Công an, phường Âu Lâu; Bạn chốt cơ quan chủ trì xác định ranh giới; sửa Tờ trình bản 7 (mục II.4, dòng 6 Phụ lục)
+- Việc đã làm: Đọc 11877/SNNMT-KHTC (Bạn gửi); sửa Đề án chữ đỏ, dự thảo QĐ, Tờ trình bản 7 theo ý kiến Sở NN&MT, Công an, phường Âu Lâu; Bạn chốt cơ quan chủ trì xác định ranh giới; sửa Tờ trình bản 7 (mục II.4, dòng 6 Phụ lục); Bạn nhắc ý kiến phường Văn Phú (2724) chỉ có lợi cho phường: dòng 6 Phụ lục Tờ trình bản 7 đổi từ Tiếp thu sang Giải trình, dẫn khoản 9 mục V KH 134/KH-UBND; ghi sổ lỗi kccn-sct-vn (mục L5)
 - Văn bản đã xuất: 2026.12.04. Tờ trình phê duyệt Đề án … Đầm Hồng (bản 7); 2026.12.04. Dự thảo Đề án (Sở Công Thương chỉnh sửa, bổ sung ý kiến Sở NN&MT); 2026.12.04. Dự thảo Quyết định (kho riêng tư du-thao/2026.12.04-To-trinh-ban-7-De-an-Dam-Hong)
 - Câu hỏi chưa được trả lời: Bạn xác nhận đổi chủ trì xác định ranh giới phần cụm từng phường từ Sở NN&MT sang UBND phường Yên Bái (theo 11877/SNNMT-KHTC)?
 - Quyết định của Bạn: UBND phường Yên Bái chủ trì xác định ranh giới, diện tích, danh sách cơ sở thuộc từng phường; UBND phường Văn Phú, Sở NN&MT phối hợp — vì Cụm công nghiệp nằm trên địa bàn hai phường (04/12/2026)

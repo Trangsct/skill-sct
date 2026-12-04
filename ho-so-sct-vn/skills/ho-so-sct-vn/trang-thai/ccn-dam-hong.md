@@ -25,6 +25,7 @@ Plugin liên quan: kccn-sct-vn
 | 2724/UBND | 16/11/2026 | UBND phường Văn Phú | Ranh giới từng phường, một cơ quan chủ trì, Phú Thịnh 6, số 9514 | — |
 | 8070/CAT | 17/11/2026 | Công an tỉnh | Tham gia ý kiến thẩm định Đề án (chưa có toàn văn) | — |
 | 8070/CAT-ANKT | 17/11/2026 | Công an tỉnh | Giữ ý kiến 6785/CAT-ANKT; cơ sở thực hiện nghiêm PCCC, CNCH trong thời gian chưa di dời và tại địa điểm tiếp nhận trước khi hoạt động | kho riêng tư theo-doi/yeu-cau/2026-11-18_dam-hong-cat-id/8070_CAT.pdf |
+| 11877/SNNMT-KHTC | 03/12/2026 | Sở Nông nghiệp và Môi trường (PGĐ Trịnh Thị Thu Huyền) | Ý kiến thẩm định theo 7485: phân công theo QĐ 40/2026, mục đích sử dụng đất sau di dời, tách khái toán Điều 101, 107, số liệu diện tích, ranh giới do phường Yên Bái, môi trường, nước thải Âu Lâu | kho riêng tư theo-doi/2026/11877_SNNMT-KHTC.md |
 
 ## Bước đã xong
 
@@ -41,11 +42,13 @@ Plugin liên quan: kccn-sct-vn
 11. (18/11/2026) Bản 4: căn cứ khoản 9 mục V KH 134/KH-UBND (phường Yên Bái chủ trì); phương án dự phòng theo nguyện vọng doanh nghiệp (KCN phía Nam, khu cụm gần khu vực hiện nay)
 12. (18/11/2026) Bản 5: Cụm công nghiệp Âu Lâu là địa điểm tiếp nhận chính, phù hợp nguyện vọng doanh nghiệp; soạn tin nhờ anh Trung tìm tài liệu còn thiếu
 13. (18/11/2026) Bộ hồ sơ trình bản 6 đã rà soát pháp lý, PASS kiểm tra thể thức
+14. (04/12/2026) Nhận đủ ý kiến 9 cơ quan theo 7485/SCT-CN (Sở NN&MT 11877 ngày 03/12/2026 là cuối cùng)
+15. (04/12/2026) Tờ trình bản 7, Đề án, dự thảo QĐ đã tiếp thu ý kiến Sở NN&MT (04/12/2026)
 
 ## Bước tiếp theo
 
-- Ký, phát hành công văn đề nghị UBND phường Yên Bái hoàn thiện Đề án, hạn gửi lại 03/12/2026
-- Nhận Đề án hoàn thiện → cập nhật Tờ trình bản 6 (Phụ lục: ý kiến Công an 8070/CAT-ANKT, văn bản 3476/UBND-KTHT, Sở NN&MT) → trình UBND tỉnh trước 15/12/2026; quá hạn 03/12 thì trình theo hồ sơ hiện có
+- Ký, phát hành công văn đề nghị phường Yên Bái hoàn thiện Đề án (bản 04/12), gửi kèm Đề án bản 04/12 và 11877; phường gửi lại trước 08/12/2026
+- Điền số công văn, kết quả phường hoàn thiện vào Tờ trình bản 7; đối chiếu Đề án phường gửi lại; trình UBND tỉnh trước 15/12/2026
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -55,7 +58,7 @@ Plugin liên quan: kccn-sct-vn
 - (17/11/2026) Dự thảo Đề án (mục 16 căn cứ) ghi 9154/UBND-KT, 7485/SCT-CN ghi 9514/UBND-KT, cùng ngày 18/9/2026 — phường Văn Phú đề nghị thống nhất (2724); kho dùng 9514/UBND-KT
 - (17/11/2026) Phường Văn Phú (2724): bảng lộ trình Phần thứ sáu ghi hai phường cùng chủ trì, Bước 1 mục III Phần thứ năm và mục VII, VIII Phần thứ bảy ghi phường Yên Bái chủ trì — phải thống nhất một cơ quan chủ trì
 - (18/11/2026) Bạn có tải được QĐ 2108/QĐ-UBND 2020, NĐ 103/2024/NĐ-CP, QĐ 28/2026/QĐ-UBND, QĐ 1245/QĐ-UBND 2009 để bổ sung căn cứ không
-- (25/11/2026) Văn bản 3476/UBND-KTHT ngày 20/11/2026 tham gia ý kiến thẩm định Đề án: chưa có toàn văn, chưa rõ phường nào
+- (04/12/2026) Bạn xác nhận đổi chủ trì xác định ranh giới phần cụm từng phường từ Sở NN&MT sang UBND phường Yên Bái (theo 11877/SNNMT-KHTC)?
 
 ## Quyết định của Bạn
 
@@ -110,3 +113,8 @@ Plugin liên quan: kccn-sct-vn
 
 ### 02/12/2026
 - Việc đã làm: Ghi mốc Biểu 01 kèm TB 1146-TB/TU: PCT Ngô Hạnh Phúc phê duyệt Đề án sắp xếp, di dời các cơ sở sản xuất, kinh doanh tại Cụm công nghiệp Đầm Hồng trước 15/12/2026
+
+### 04/12/2026
+- Việc đã làm: Đọc 11877/SNNMT-KHTC (Bạn gửi); sửa Đề án chữ đỏ, dự thảo QĐ, Tờ trình bản 7 theo ý kiến Sở NN&MT, Công an, phường Âu Lâu
+- Văn bản đã xuất: 2026.12.04. Tờ trình phê duyệt Đề án … Đầm Hồng (bản 7); 2026.12.04. Dự thảo Đề án (Sở Công Thương chỉnh sửa, bổ sung ý kiến Sở NN&MT); 2026.12.04. Dự thảo Quyết định (kho riêng tư du-thao/2026.12.04-To-trinh-ban-7-De-an-Dam-Hong)
+- Câu hỏi chưa được trả lời: Bạn xác nhận đổi chủ trì xác định ranh giới phần cụm từng phường từ Sở NN&MT sang UBND phường Yên Bái (theo 11877/SNNMT-KHTC)?

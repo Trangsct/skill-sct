@@ -1,5 +1,7 @@
 # MẪU 06 — Tờ trình UBND tỉnh phê duyệt PANM và chấp thuận sử dụng VLNCN tại khu vực có công trình cần bảo vệ
 
+> ⚠ **Từ 03/12/2026 hai mẫu này là khuôn lịch sử:** Giám đốc Sở Công Thương phê duyệt PANM theo ủy quyền Quyết định 4514/QĐ-UBND ngày 03/12/2026 — không lập Tờ trình UBND tỉnh, Quyết định là văn bản của Sở (`/QĐ-SCT`). Khuôn hiện hành: plugin `sd-vlncn-sct-vn` mẫu 10, reference `16`. Phần dưới giữ để lấy kết cấu nội dung thẩm định.
+
 Dựa trên Tờ trình thực tế vụ Ngòi Nhù 1A (5/2026). Ký hiệu `/TTr-SCT`; người trình: Giám đốc/PGĐ theo tính chất; Lưu: VT, CN(Tên).
 
 ---

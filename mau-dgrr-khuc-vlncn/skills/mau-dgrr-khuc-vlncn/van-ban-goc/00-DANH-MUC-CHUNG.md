@@ -7,12 +7,13 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 411 văn bản gốc (411 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 412 văn bản gốc (412 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
 | Số hiệu | Ngày | Tên | Plugin chủ | Đường dẫn | .txt |
 |---|---|---|---|---|---|
+| 4514/QĐ-UBND | 03/12/2026 | Uy quyen GD SCT XNK TMQT TMDT da cap hoa chat VLNCN | hc-sct-vn | `hc-sct-vn/skills/hc-sct-vn/van-ban-goc/2026.12.03-4514.QD.UBND-Uy-quyen-GD-SCT-XNK-TMQT-TMDT-da-cap-hoa-chat-VLNCN.pdf` | có |
 | 77/2026/TT-BCT | 30/11/2026 | Sua doi TT 09 2017 kiem dinh ky thuat an toan lao dong | atvsld-sct-vn | `atvsld-sct-vn/skills/atvsld-sct-vn/van-ban-goc/2026.11.30-77.2026.TT.BCT-Sua-doi-TT-09-2017-kiem-dinh-ky-thuat-an-toan-lao-dong.pdf` | có (OCR) |
 | 4421/GPMT-UBND | 27/11/2026 | GPMT ha tang CCN Phu Thinh 1 | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2026.11.27-4421.GPMT.UBND-GPMT-ha-tang-CCN-Phu-Thinh-1.pdf` | có |
 | 3127/QĐ-BCT | 23/11/2026 | Cong bo TTHC sua doi thanh lap mo rong cum cong nghiep | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/2026.11.23-3127.QD.BCT-Cong-bo-TTHC-sua-doi-thanh-lap-mo-rong-cum-cong-nghiep.docx` | có |

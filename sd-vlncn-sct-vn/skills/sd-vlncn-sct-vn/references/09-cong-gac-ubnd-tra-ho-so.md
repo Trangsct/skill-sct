@@ -9,8 +9,9 @@
 > - Điểm a khoản 2 Điều 3 QĐ 2867: Giám đốc Sở **chịu trách nhiệm toàn diện trước pháp luật, trước UBND
 >   tỉnh và Chủ tịch UBND tỉnh** về kết quả thực hiện nhiệm vụ được ủy quyền. Sai sót không còn được chặn
 >   lại ở khâu trình mà đi thẳng vào giấy phép đã ban hành.
-> - Ba nhóm việc **vẫn trình UBND tỉnh** và vẫn chịu cổng gác nguyên vẹn: **phê duyệt PANM** (điểm d k2 Đ38),
->   **thu hồi giấy phép**, **văn bản đề nghị cấp GP dịch vụ nổ mìn**.
+> - Từ 03/12/2026 (QĐ 4514/QĐ-UBND, ref `16`) ba nhóm việc **phê duyệt PANM** (điểm d k2 Đ38), **thu hồi giấy phép `/GP-SCT`**,
+>   **văn bản đề nghị cấp GP dịch vụ nổ mìn** cũng do Giám đốc Sở ban hành — bảng tự kiểm áp dụng nguyên vẹn trước khi trình Lãnh đạo Sở ký;
+>   chỉ còn thu hồi giấy phép `/GP-UBND` là trình UBND tỉnh.
 > - Chỉ đạo tại CV 2373/UBND-KT ngày 23/9/2025 ("chỉ tham mưu, trình… sau khi hồ sơ đã đảm bảo") giữ nguyên
 >   giá trị và nay áp cho chính khâu **trình Lãnh đạo Sở ký**.
 

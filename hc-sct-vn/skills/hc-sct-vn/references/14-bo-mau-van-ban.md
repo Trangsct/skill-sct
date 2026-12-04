@@ -8,12 +8,12 @@ Cột "Người ký": "KT.GĐ-PGĐ Thuân" = KT. GIÁM ĐỐC / PHÓ GIÁM ĐỐ
 
 | Việc | Loại văn bản | Người ký | Nguồn mẫu / reference |
 |---|---|---|---|
-| Trả lời không cấp GCN/GP (sau thẩm định, kiểm tra thực tế) | Chưa ủy quyền: Báo cáo/Tờ trình của Sở + dự thảo văn bản UBND tỉnh. Đã ủy quyền: Công văn (SCT-CN) | UBND tỉnh; hoặc KT.GĐ-PGĐ Thuân khi đã có Quyết định ủy quyền | khuôn mục 4 ref này; nguyên tắc ref 16 mục 1a. **Không dùng công văn từ chối, phúc đáp năm 2026 cũ làm mẫu** |
+| Trả lời không cấp GCN/GP (sau thẩm định, kiểm tra thực tế) | Công văn của Sở (SCT-CN) theo ủy quyền Quyết định 4514/QĐ-UBND ngày 03/12/2026 (ref 24); thủ tục chưa được ủy quyền: Báo cáo/Tờ trình của Sở + dự thảo văn bản UBND tỉnh | KT.GĐ-PGĐ Thuân; hoặc UBND tỉnh với thủ tục chưa được ủy quyền | khuôn mục 4 ref này; nguyên tắc ref 16 mục 1a. **Không dùng công văn từ chối, phúc đáp năm 2026 cũ làm mẫu** |
 | Thông báo bổ sung, hoàn chỉnh hồ sơ (trong 03 ngày làm việc, chỉ khi thiếu hoặc sai thành phần hồ sơ) | Công văn (SCT-CN) | KT.GĐ-PGĐ Thuân | khuôn mục 4 ref này; `vi-du-thuc-te/gcn-kd-kho-thue-tinh-khac/CV-de-nghi-hoan-thien-ho-so-GCN-KD-kho-thue-tinh-khac.docx` |
 | Yêu cầu hoàn thiện hồ sơ GCN kinh doanh (kho thuê, hợp đồng dịch vụ tồn trữ chưa chặt) — **mẫu chuẩn phong cách phản biện 26/10/2026** | Công văn (SCT-CN), 3 trang | KT.GĐ-PGĐ Thuân | `vi-du-thuc-te/gcn-kd-kho-thue-tinh-khac/CV-de-nghi-hoan-thien-ho-so-GCN-KD-kho-thue-tinh-khac.docx`; mục 4 ref này; ref 16 mục 5c |
 | Cấp GCN đủ điều kiện SX/KD có điều kiện | Giấy chứng nhận (**Mẫu 09 TT 26/2026**, thay Mẫu 10c TT 01) | theo ủy quyền/UBND tỉnh | `mau-ho-so/TT-26-2026/Mau-09-...docx`; ref 03 |
 | Biên bản thẩm định hồ sơ và kiểm tra thực tế (GCN kinh doanh, kho thuê ở tỉnh khác) | Biên bản (theo Mẫu 7 biên bản thẩm định HHNH) | Đại diện Đoàn kiểm tra + Đại diện Công ty | `vi-du-thuc-te/gcn-kd-kho-thue-tinh-khac/Bien-ban-tham-dinh-ho-so-va-kiem-tra-thuc-te-GCN-KD-kho-thue-tinh-khac.docx`; ref 03, 16 mục 5c |
-| Lấy ý kiến UBND cấp tỉnh nơi đặt kho thuê (điểm d khoản 5 Điều 9 NĐ 26) | Tờ trình (TTr-SCT) + dự thảo Công văn UBND tỉnh (UBND-KT) | TTr: GĐ Sở; CV: KT. Chủ tịch - Phó Chủ tịch | `vi-du-thuc-te/gcn-kd-kho-thue-tinh-khac/To-trinh-...docx`, `Du-thao-CV-UBND-tinh-...docx`; ref 03, 16 mục 5c |
+| Lấy ý kiến UBND cấp tỉnh nơi đặt kho thuê (điểm d khoản 5 Điều 9 NĐ 26) | Từ 03/12/2026: Công văn của Sở (SCT-CN) — là một bước của nhiệm vụ thẩm định, cấp GCN đã ủy quyền (Phụ lục I số 23 Quyết định 4514/QĐ-UBND; Điều 3 khoản 1 cho Sở ban hành "các văn bản khác thuộc nhiệm vụ được ủy quyền"). Đến 02/12/2026 (lịch sử): Tờ trình (TTr-SCT) + dự thảo Công văn UBND tỉnh (UBND-KT) | KT.GĐ-PGĐ Thuân (lịch sử: TTr GĐ Sở; CV KT. Chủ tịch - Phó Chủ tịch) | `vi-du-thuc-te/gcn-kd-kho-thue-tinh-khac/To-trinh-...docx`, `Du-thao-CV-UBND-tinh-...docx`; ref 03, 16 mục 5c |
 | Cấp GP hóa chất kiểm soát đặc biệt nhóm 2 | Giấy phép (**Mẫu 06 TT 26/2026**, thay Mẫu 06c PL VI TT 01) | theo ủy quyền/UBND tỉnh | `mau-ho-so/TT-26-2026/Mau-06-...docx`; ref 04 |
 | Cấp GP XNK kiểm soát đặc biệt nhóm 1 và nhóm 2 (từ 29/5/2026) | Giấy phép (PL VII TT 01 — không bị thay) | theo ủy quyền/UBND tỉnh | ref 04, 08, 18 |
 | Cấp GP nhập khẩu hóa chất cấm (từ 29/5/2026) | Giấy phép (PL II TT 01) | UBND tỉnh | ref 18 |
@@ -41,7 +41,7 @@ Cột "Người ký": "KT.GĐ-PGĐ Thuân" = KT. GIÁM ĐỐC / PHÓ GIÁM ĐỐ
 - Thông tư số 01/2026/TT-BCT, 02/2026/TT-BCT ngày 17/01/2026;
 - QCVN 05A:2020/BCT (sửa đổi 1:2024 theo Thông tư 19/2024/TT-BCT);
 - Quyết định số 3628/QĐ-UBND ngày 02/10/2026 (chức năng, nhiệm vụ Sở Công Thương);
-- *(Nếu ký theo ủy quyền)* Quyết định ủy quyền của UBND tỉnh Lào Cai — **[XÁC MINH SỐ/NGÀY, chưa có → hỏi Bạn].**
+- Quyết định số 4514/QĐ-UBND ngày 03/12/2026 của Ủy ban nhân dân tỉnh Lào Cai về việc ủy quyền cho Giám đốc Sở Công Thương (ref 24) — ghi khi văn bản thuộc nhiệm vụ được ủy quyền.
 
 **Kiểm tra chuyên ngành:** bổ sung Luật Thanh tra 84/2025; NĐ 217/2025/NĐ-CP; TT 56/2025/TT-BCT; NĐ 189/2025 (thẩm quyền xử phạt); NĐ 71/2019 sửa NĐ 17/2022; QĐ kế hoạch kiểm tra năm của Sở.
 

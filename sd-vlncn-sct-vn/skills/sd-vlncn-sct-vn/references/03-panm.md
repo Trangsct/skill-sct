@@ -1,4 +1,6 @@
-# 03 — PHƯƠNG ÁN NỔ MÌN (PANM): THẨM ĐỊNH & TRÌNH UBND TỈNH PHÊ DUYỆT
+# 03 — PHƯƠNG ÁN NỔ MÌN (PANM): THẨM ĐỊNH & PHÊ DUYỆT (từ 03/12/2026 Giám đốc Sở phê duyệt theo ủy quyền)
+
+> ✅ **TỪ 03/12/2026 — QĐ 4514/QĐ-UBND (Phụ lục I số 32; ref 16):** Giám đốc Sở Công Thương phê duyệt PANM và có văn bản đồng ý, xác nhận theo ủy quyền của UBND tỉnh. Mọi chỗ dưới đây ghi "trình UBND tỉnh", "Tờ trình UBND tỉnh", "QĐ của Chủ tịch UBND tỉnh" là quy trình đến 02/12/2026 (lịch sử); nay Bước 6 chỉ còn **Phiếu trình Lãnh đạo Sở + dự thảo Quyết định của Sở** (`/QĐ-SCT`, mẫu 10 đổi chủ thể), Bước 7 là **Quyết định của Giám đốc Sở**. Nội dung thẩm định, kiểm tra hiện trường, lấy ý kiến Sở Xây dựng giữ nguyên. Hồ sơ nhận trước 03/12/2026 chưa có kết quả: Sở giải quyết tiếp, không yêu cầu nộp lại.
 
 ## A. HAI CHẾ ĐỘ PHÁP LÝ CỦA PANM — CÂY QUYẾT ĐỊNH
 
@@ -29,7 +31,8 @@ an ninh, công trình quan trọng khác của quốc gia, khu vực bảo vệ 
     Mỏ Đá Xuân Hòa):
     → PANM phải được CƠ QUAN CẤP GP SỬ DỤNG VLNCN PHÊ DUYỆT + ĐỒNG Ý BẰNG VĂN BẢN
       CỦA UBND CẤP TỈNH (điểm d k2 Đ38)
-    → Tại Lào Cai: gộp trong MỘT Quyết định của Chủ tịch UBND tỉnh
+    → Tại Lào Cai: gộp trong MỘT Quyết định — từ 03/12/2026 của Giám đốc Sở Công Thương
+      (ủy quyền QĐ 4514/QĐ-UBND); đến 02/12/2026 của Chủ tịch UBND tỉnh
       ("phê duyệt PANM" hoặc "phê duyệt PANM và chấp thuận việc sử dụng VLNCN
       tại khu vực có công trình cần bảo vệ")
 ```
@@ -76,9 +79,9 @@ Ba giá trị PHẢI kiểm tra; giá trị lớn nhất so với khoảng cách
 
 **Bước 5 — Phiếu trình nội bộ** (mẫu 06): Kính gửi Lãnh đạo Sở; nội dung trình "Kết quả thẩm định PANM…"; chuyên viên trình: Vũ Việt Linh; liệt kê hồ sơ kèm; I. Tóm tắt nội dung (trích điểm d k2 Đ38); II. Đánh giá của chuyên viên (nội dung thẩm định từng mục); III. Đề xuất.
 
-**Bước 6 — Tờ trình UBND tỉnh** (mẫu 07) + **dự thảo QĐ** (mẫu 10 hoặc 11). Cấu trúc Tờ trình chuẩn (theo bản thật): căn cứ pháp lý → nguồn việc (Phiếu chuyển/đề nghị DN) → **I. Tình hình khu vực đề nghị sử dụng VLNCN** (kết quả khảo sát, trích điểm d k2 Đ38) → kết quả thẩm định theo QCVN: 1. Địa điểm; 2. Phương pháp nổ; 3. Quy mô nổ (thông số Dk, Lk, Lt, Lb, q, Qmax, tổng VLNCN); 4. Tính toán khoảng cách an toàn (a/b/c với số liệu); 5. Biện pháp che chắn; 6. Canh gác, bảo đảm an toàn; [7. Thời gian nổ mìn] → đề xuất UBND tỉnh phê duyệt (dự thảo QĐ kèm theo).
+**Bước 6 — từ 03/12/2026: Phiếu trình Lãnh đạo Sở (mẫu 06) + dự thảo QĐ của Sở (mẫu 10)**; đến 02/12/2026 (lịch sử): Tờ trình UBND tỉnh (mẫu 07) + dự thảo QĐ (mẫu 10 hoặc 11). Cấu trúc Tờ trình chuẩn (theo bản thật): căn cứ pháp lý → nguồn việc (Phiếu chuyển/đề nghị DN) → **I. Tình hình khu vực đề nghị sử dụng VLNCN** (kết quả khảo sát, trích điểm d k2 Đ38) → kết quả thẩm định theo QCVN: 1. Địa điểm; 2. Phương pháp nổ; 3. Quy mô nổ (thông số Dk, Lk, Lt, Lb, q, Qmax, tổng VLNCN); 4. Tính toán khoảng cách an toàn (a/b/c với số liệu); 5. Biện pháp che chắn; 6. Canh gác, bảo đảm an toàn; [7. Thời gian nổ mìn] → đề xuất UBND tỉnh phê duyệt (dự thảo QĐ kèm theo).
 
-**Bước 7 — QĐ của Chủ tịch UBND tỉnh** (mẫu 10/11): Điều 1 phê duyệt PANM với 7–8 nội dung chủ yếu (vị trí phạm vi; khoảng cách đến công trình; phương pháp nổ; quy mô; tính toán khoảng cách an toàn; che chắn; **thời gian nổ mìn**; canh gác - an toàn); Điều 2 tổ chức thực hiện (trách nhiệm DN — kể cả chi phí tổ chức giao thông nếu ven đường bộ, dẫn Luật Đường bộ 27/6/2024 + NĐ 165/2024 + TT 41/2024/TT-BGTVT sđ TT 72/2025/TT-BXD; nghĩa vụ giám sát ảnh hưởng nổ mìn theo điểm d k2 Đ38; **giao SCT + PC06 Công an tỉnh + UBND xã giám sát**); Điều 3 hiệu lực + trách nhiệm thi hành.
+**Bước 7 — QĐ của Giám đốc Sở Công Thương từ 03/12/2026 (đến 02/12/2026: của Chủ tịch UBND tỉnh)** (mẫu 10/11): Điều 1 phê duyệt PANM với 7–8 nội dung chủ yếu (vị trí phạm vi; khoảng cách đến công trình; phương pháp nổ; quy mô; tính toán khoảng cách an toàn; che chắn; **thời gian nổ mìn**; canh gác - an toàn); Điều 2 tổ chức thực hiện (trách nhiệm DN — kể cả chi phí tổ chức giao thông nếu ven đường bộ, dẫn Luật Đường bộ 27/6/2024 + NĐ 165/2024 + TT 41/2024/TT-BGTVT sđ TT 72/2025/TT-BXD; nghĩa vụ giám sát ảnh hưởng nổ mìn theo điểm d k2 Đ38; **giao SCT + PC06 Công an tỉnh + UBND xã giám sát**); Điều 3 hiệu lực + trách nhiệm thi hành.
 
 ## E. HỘ CHIẾU NỔ MÌN (Phụ lục VIII TT 23/2024) — để hướng dẫn DN & kiểm tra
 

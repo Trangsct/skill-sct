@@ -2,7 +2,7 @@
 
 > ⭐ **MỐC 20/8/2026 — QĐ 2867/QĐ-UBND ngày 17/8/2026** (hiệu lực 20/8/2026 → hết 28/02/2027): cấp, cấp lại,
 > cấp điều chỉnh Giấy phép sử dụng VLNCN do **Giám đốc Sở Công Thương** ký, dùng văn bản/con dấu Sở.
-> Phê duyệt PANM (điểm d k2 Đ38) KHÔNG được ủy quyền — vẫn Chủ tịch UBND tỉnh. Chi tiết ref `10` A-bis.
+> Phê duyệt PANM (điểm d k2 Đ38): từ 03/12/2026 Giám đốc Sở phê duyệt theo ủy quyền QĐ 4514/QĐ-UBND (đến 02/12/2026 Chủ tịch UBND tỉnh). Chi tiết ref `16`.
 
 > Cùng khung mẫu 01 (dùng **Bản A** từ 20/8/2026 — chủ thể "GIÁM ĐỐC SỞ CÔNG THƯƠNG TỈNH LÀO CAI", Số: /GP-SCT, có căn cứ QĐ 2867/QĐ-UBND ngày 17/8/2026); khác các điểm sau. Khung docx thật: `vi-du-thuc-te/GP-goi-thau-so-13.docx`, `GP-thuy-dien-Hom-Duoi.docx`, `GP-thuy-dien-Ngoi-Nhu-1A.docx`.
 
@@ -13,10 +13,10 @@
 2b-ter. **Tên doanh nghiệp viết "Công ty TNHH" / "Công ty TNHH MTV"**, không viết "Công ty trách nhiệm hữu hạn" (anti-error 33), kể cả khi hồ sơ doanh nghiệp viết đủ chữ.
 2c. **Điều 3 chỉ đậm "Điều 3."** — phần "Giấy phép này có giá trị kể từ ngày ký ban hành đến hết ngày 【…】./." chữ thường; khối ký **KT. GIÁM ĐỐC — PHÓ GIÁM ĐỐC Hoàng Văn Thuân** (từ 17/11/2026, QĐ 7750/QĐ-SCT; 05/10–16/11/2026 PGĐ Nguyễn Đình Chiến — lịch sử); Lưu: VT, CN.
 (Nội dung gốc mục 2 cũ — cách dẫn quyết định dự án/trúng thầu/hợp đồng — chuyển sang phần "Hồ sơ, văn bản có liên quan" của Phiếu trình, không ghi vào khoản 1 Giấy phép.)
-3. **Căn cứ bổ sung khi thuộc diện PANM đặc biệt:** "Căn cứ Quyết định số 【…/QĐ-UBND】 ngày 【…】 của Chủ tịch UBND tỉnh Lào Cai phê duyệt phương án nổ mìn 【và chấp thuận sử dụng VLNCN】 tại khu vực có công trình cần bảo vệ…"; Điều 2 thêm điều kiện "thực hiện nghiêm các biện pháp an toàn theo phương án nổ mìn đã được phê duyệt".
+3. **Căn cứ bổ sung khi thuộc diện PANM đặc biệt:** "Căn cứ Quyết định số 【…/QĐ-SCT】 ngày 【…】 của Giám đốc Sở Công Thương tỉnh Lào Cai (QĐ ban hành đến 02/12/2026: 【…/QĐ-UBND】 của Chủ tịch UBND tỉnh Lào Cai) phê duyệt phương án nổ mìn 【và chấp thuận sử dụng VLNCN】 tại khu vực có công trình cần bảo vệ…"; Điều 2 thêm điều kiện "thực hiện nghiêm các biện pháp an toàn theo phương án nổ mìn đã được phê duyệt".
 4. **Điều 3 — thời hạn:** theo tiến độ thi công nhưng **không quá 02 năm** (khoản 7 Điều 39 Luật 42/2024): "Giấy phép này có giá trị đến hết ngày 【…】".
 5. Nơi nhận thêm 【chủ đầu tư dự án】 khi cần phối hợp giám sát.
-6. **Quan hệ với Quyết định phê duyệt PANM:** giấy phép do Giám đốc Sở ký, còn QĐ phê duyệt PANM vẫn do Chủ tịch UBND tỉnh ký — khi viện dẫn tại phần căn cứ phải ghi đúng hai chủ thể khác nhau, không gộp.
+6. **Quan hệ với Quyết định phê duyệt PANM:** từ 03/12/2026 cả giấy phép và QĐ phê duyệt PANM đều do Giám đốc Sở ban hành (QĐ 2867, QĐ 4514) nhưng vẫn là hai văn bản riêng, không gộp; QĐ phê duyệt PANM ban hành đến 02/12/2026 là của Chủ tịch UBND tỉnh — viện dẫn đúng chủ thể, đúng ký hiệu của từng văn bản.
 > ⚠ **Cụm nhận dạng tại Điều 1 (tên, loại hình, mã số doanh nghiệp, cơ quan cấp, ngày đăng ký lần đầu và lần thay đổi, trụ sở, điện thoại): đọc một lượt từ bản Giấy chứng nhận đăng ký doanh nghiệp trong hồ sơ và viết lại CẢ CỤM — cấm chép từ giấy phép đã cấp, Giấy đề nghị, Báo cáo sử dụng VLNCN hay PANM (cùng sai một nguồn), cấm sửa một phần của câu. Bản cấp từ 2025 do Phòng Doanh nghiệp và Đăng ký kinh doanh - Sở Tài chính cấp (không còn Sở Kế hoạch và Đầu tư). Kiểm đầu mã theo tỉnh (Tuyên Quang 5000…, Yên Bái cũ 5200…, Lào Cai 5300…, Hà Nội 01…). Anti-error 38 — vụ GP 5890/GP-SCT cấp sai mã số doanh nghiệp.**
 
 

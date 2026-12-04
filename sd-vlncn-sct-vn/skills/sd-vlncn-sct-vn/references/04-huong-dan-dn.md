@@ -19,7 +19,7 @@ GĐ4  KỸ THUẬT       Thiết kế khai thác mỏ / thiết kế BVTC đư�
                     LẬP PANM theo Phụ lục VII TT 23/2024, chỉ huy nổ mìn ký, lãnh đạo
                     DN ký duyệt; đánh giá nguy cơ rủi ro (PL VI); KH ứng cứu khẩn cấp (PL IX)
 GĐ5  PANM ĐẶC BIỆT  Nổ mìn trong/gần khu dân cư, công trình cần bảo vệ → nộp hồ sơ để
-                    Sở Công Thương thẩm định, trình Chủ tịch UBND tỉnh phê duyệt PANM
+                    Sở Công Thương thẩm định, phê duyệt PANM (từ 03/12/2026, ủy quyền QĐ 4514)
                     TRƯỚC khi xin GP (ref 03)
 GĐ6  NỘP HỒ SƠ GP   7 đầu mục k1 Đ39 (mục C) → nộp trực tuyến https://motcua-tthc.moit.gov.vn/
                     → 05 ngày làm việc (đủ hồ sơ) có kết quả
@@ -39,7 +39,7 @@ GĐ9  BIẾN ĐỘNG      Đổi phạm vi/quy mô → xin ĐIỀU CHỈNH; hế
 1. **Quy mô tối thiểu:** sử dụng thuốc nổ từ **500 kg/quý trở lên** mới thuộc diện cấp GP sử dụng (điểm e k1 Đ38), trừ thử nghiệm, thăm dò, đánh giá địa chất, khai thác đá ốp lát. Dưới ngưỡng → thuê dịch vụ nổ mìn.
 2. **Nhân sự "cứng":** chỉ huy nổ mìn trung cấp kỹ thuật trở lên + thâm niên 1–3 năm tùy ngành/bằng (bảng ref 01); thợ mìn sơ cấp trở lên + ≥ 6 tháng phục vụ nổ mìn; TẤT CẢ đối tượng Đ5 NĐ 181 phải có GCN huấn luyện KTAT VLNCN (Sở tổ chức kiểm tra, đạt ≥ 6/10).
 3. **Kho không bắt buộc sở hữu:** được thuê kho/phương tiện của đơn vị đủ điều kiện; giai đoạn nộp hồ sơ chấp nhận "văn bản thể hiện ý định giao kết hợp đồng".
-4. **PANM 2 tầng:** luôn phải có PANM do lãnh đạo DN ký duyệt; chỉ khi nổ trong/gần khu dân cư - công trình cần bảo vệ mới thêm tầng phê duyệt của Chủ tịch UBND tỉnh (cây quyết định ref 03).
+4. **PANM 2 tầng:** luôn phải có PANM do lãnh đạo DN ký duyệt; chỉ khi nổ trong/gần khu dân cư - công trình cần bảo vệ mới thêm tầng phê duyệt của Giám đốc Sở Công Thương (ủy quyền QĐ 4514/QĐ-UBND ngày 03/12/2026; đến 02/12/2026 Chủ tịch UBND tỉnh) (cây quyết định ref 03).
 5. **Thông báo trước khi hoạt động:** tổ chức được **Bộ Công Thương/Bộ Quốc phòng** cấp GP → thông báo UBND cấp tỉnh ≥ 10 ngày (mẫu PL IV TT 23). DN dịch vụ nổ mìn → thông báo UBND tỉnh ≥ 10 ngày + UBND xã nơi nổ ≥ 24 giờ.
 6. **Hộ chiếu nổ mìn từng lần nổ** — không có ngoại lệ; nội dung khớp GP + PANM.
 7. **VLNCN thừa:** bán lại cho DN kinh doanh VLNCN hoặc tiêu hủy theo quy định (không tự tiêu hủy tùy tiện — phải thông báo cơ quan có thẩm quyền, lập biên bản).
@@ -51,7 +51,7 @@ GĐ9  BIẾN ĐỘNG      Đổi phạm vi/quy mô → xin ĐIỀU CHỈNH; hế
 1. Văn bản đề nghị (mẫu PL III TT 23/2024) — ghi đủ lý do; số lượng, chủng loại VLNCN; người ĐDPL + số định danh; số GCN ĐKDN; số GCN ANTT.
 2. Bản sao GP thăm dò/khai thác khoáng sản (mỏ) HOẶC QĐ trúng thầu + hợp đồng nhận thầu/văn bản giao nhiệm vụ (công trình).
 3. Thiết kế khai thác mỏ / thiết kế - bản vẽ thi công (quy mô công nghiệp) hoặc phương án thi công, khai thác (thủ công) — chủ đầu tư phê duyệt.
-4. PANM lãnh đạo DN ký duyệt (+ QĐ phê duyệt PANM của Chủ tịch UBND tỉnh nếu thuộc diện).
+4. PANM lãnh đạo DN ký duyệt (+ QĐ phê duyệt PANM của Giám đốc Sở Công Thương — trước 03/12/2026 của Chủ tịch UBND tỉnh — nếu thuộc diện).
 5. Bản sao văn bản nghiệm thu PCCC / văn bản chấp thuận kết quả nghiệm thu PCCC đối với kho cố định (từ 15/9/2026: biên bản nghiệm thu PCCC do chủ đầu tư tổ chức — NĐ 347/2026; không đòi văn bản chấp thuận của Công an).
 6. (Nếu không có kho/phương tiện) văn bản thể hiện ý định giao kết hợp đồng thuê kho, phương tiện.
 7. QĐ bổ nhiệm chỉ huy nổ mìn + danh sách thợ mìn, người liên quan + bản sao chứng chỉ chuyên môn, GCN huấn luyện KTAT (+ GP lao động người nước ngoài nếu có).

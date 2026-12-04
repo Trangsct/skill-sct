@@ -17,7 +17,7 @@
 
 > ⭐ **MỐC 20/8/2026 — QĐ 2867/QĐ-UBND ngày 17/8/2026** (hiệu lực 20/8/2026 → hết 28/02/2027): cấp, cấp lại,
 > cấp điều chỉnh Giấy phép sử dụng VLNCN do **Giám đốc Sở Công Thương** ký, dùng văn bản/con dấu Sở.
-> Phê duyệt PANM (điểm d k2 Đ38) KHÔNG được ủy quyền — vẫn Chủ tịch UBND tỉnh. Chi tiết ref `10` A-bis.
+> Phê duyệt PANM (điểm d k2 Đ38): từ 03/12/2026 Giám đốc Sở phê duyệt theo ủy quyền QĐ 4514/QĐ-UBND (đến 02/12/2026 Chủ tịch UBND tỉnh). Chi tiết ref `16`.
 
 > **Từ 20/8/2026:** chủ thể là **GIÁM ĐỐC SỞ CÔNG THƯƠNG TỈNH LÀO CAI**; ký hiệu **`/GP-SCT`**; bỏ dòng "Theo đề nghị của Sở Công Thương tại Tờ trình số …/TTr-SCT", thay bằng "Theo đề nghị của Trưởng phòng Quản lý công nghiệp"; căn cứ bổ sung QĐ 3628/QĐ-UBND và **QĐ 2867/QĐ-UBND ngày 17/8/2026**. Điều chỉnh một giấy phép **do Chủ tịch UBND tỉnh cấp trước 20/8/2026** ⚠ là điểm chưa có tiền lệ — xem ghi chú cuối file.
 

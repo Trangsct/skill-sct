@@ -39,7 +39,7 @@ Báo cáo **Công an xã và UBND cấp tỉnh trong 24 giờ** kể từ khi ph
 Khoản 3 Điều 15 NĐ 181/2024: đầu tư, mở rộng, cải tạo kho phải theo pháp luật đầu tư xây dựng, quản lý chất lượng công trình, QCKT — nghĩa là lặp lại chu trình: điều chỉnh thiết kế (kể cả PCCC), thi công, nghiệm thu, kiểm tra của Sở; điều chỉnh Giấy phép sử dụng nếu thay đổi nội dung giấy phép. Không tự ý thay đổi trước khi được chấp thuận.
 
 **13. Nổ mìn gần nhà dân cần gì thêm?**
-Khảo sát bán kính 300 m; nếu có hộ dân/công trình cần bảo vệ trong vùng ảnh hưởng → phương án nổ mìn phải được phê duyệt và có văn bản đồng ý của UBND tỉnh (điểm d khoản 2 Điều 38 Luật 42/2024). Hồ sơ gửi Sở Công Thương thẩm định, trình UBND tỉnh (ref 07). Khi nổ phải giám sát chấn động, sóng xung kích theo Điều 40–44 QCVN.
+Khảo sát bán kính 300 m; nếu có hộ dân/công trình cần bảo vệ trong vùng ảnh hưởng → phương án nổ mìn phải được phê duyệt và có văn bản đồng ý của UBND tỉnh (điểm d khoản 2 Điều 38 Luật 42/2024). Hồ sơ gửi Sở Công Thương thẩm định; từ 03/12/2026 Giám đốc Sở phê duyệt và có văn bản đồng ý theo ủy quyền của UBND tỉnh tại Quyết định 4514/QĐ-UBND (ref 07). Khi nổ phải giám sát chấn động, sóng xung kích theo Điều 40–44 QCVN.
 
 **14. Ai cấp Giấy phép sử dụng VLNCN cho công ty?**
 Theo TT 38/2025/TT-BCT: UBND cấp tỉnh cấp cho tổ chức sử dụng trên địa bàn; trừ tổ chức nghiên cứu, thử nghiệm VLNCN hoặc có giấy phép hoạt động khoáng sản do Bộ Nông nghiệp và Môi trường cấp (→ Cục Kỹ thuật an toàn và Môi trường công nghiệp) và tổ chức thuộc Bộ Quốc phòng. Hồ sơ nộp qua dịch vụ công/một cửa của tỉnh.

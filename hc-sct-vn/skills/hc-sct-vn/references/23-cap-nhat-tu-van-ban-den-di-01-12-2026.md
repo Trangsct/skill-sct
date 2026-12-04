@@ -21,8 +21,8 @@ Văn phòng UBND tỉnh chuyển CV 1126/2026/CV-ĐTBL ngày 16/11/2026 của **
    thì **cấp điều chỉnh** (như cấp mới). Đây là quy định của Nghị định — UBND tỉnh, Sở **không có thẩm quyền** cấp "theo nhu cầu định kỳ" khác Nghị định.
 2. Trong khung hiện hành, hướng dẫn doanh nghiệp: gộp nhu cầu vào hóa đơn có khối lượng lớn hơn (một hóa đơn, nhiều lần giao trong thời hạn GP nếu hợp
    đồng mua bán cho phép), dùng quyền gia hạn; nộp qua dịch vụ công trực tuyến; thời hạn giải quyết theo NQ 19 là **05 ngày làm việc** (cấp mới) — nếu
-   thực tế kéo dài do chưa có quyết định ủy quyền ký thay (ref 01, ref 16: đến 10/2026 UBND tỉnh chưa ủy quyền cho Giám đốc Sở) thì nêu rõ nguyên nhân
-   và kiến nghị UBND tỉnh ban hành ủy quyền.
+   từ 03/12/2026 Giám đốc Sở cấp theo ủy quyền tại Quyết định 4514/QĐ-UBND (Phụ lục II số 11 — ref 24) nên không còn khâu trình UBND tỉnh ký;
+   trước mốc này thời gian kéo dài do phải trình ký (lịch sử).
 3. Phần vượt thẩm quyền (đổi phương thức cấp theo kỳ): Sở tổng hợp, **báo cáo UBND tỉnh kiến nghị Bộ Công Thương** (Cục Hóa chất) xem xét khi sửa NĐ 26/2026.
 4. Phân loại đã đối chiếu bản gốc (`van-ban-goc/02-nghi-dinh/ND-24-2026-danh-muc-hoa-chat.txt`): **Vinyl benzene (styrene), CAS 100-42-5 có tên
    trong mục 1.1 Nhóm 1, Phụ lục III NĐ 24/2026/NĐ-CP** (Danh mục hóa chất cần kiểm soát đặc biệt); mục II Phụ lục III: hỗn hợp chứa thành phần nhóm 1

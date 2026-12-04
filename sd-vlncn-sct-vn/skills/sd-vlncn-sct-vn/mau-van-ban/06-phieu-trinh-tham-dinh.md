@@ -55,7 +55,7 @@ Kính gửi: 【Lãnh đạo Sở (PGĐ Hoàng Văn Thuân)】
 
 **III. Đề xuất:**
 - **Hồ sơ cấp/cấp lại/cấp điều chỉnh GP sử dụng VLNCN, từ 20/8/2026** (ủy quyền QĐ 2867/QĐ-UBND ngày 17/8/2026): 【(1) đề nghị Lãnh đạo Sở **xem xét, ký ban hành Giấy phép sử dụng VLNCN** theo dự thảo kèm theo (mẫu 01 Bản A / mẫu 02) — KHÔNG còn trình Chủ tịch UBND tỉnh; (2) CV đề nghị hoàn thiện hồ sơ; (3) văn bản trả lại hồ sơ nêu rõ lý do】.
-- **Hồ sơ phê duyệt PANM** (điểm d k2 Đ38 — không thuộc phạm vi ủy quyền): 【trình dự thảo Tờ trình `/TTr-SCT` + dự thảo QĐ trình Chủ tịch UBND tỉnh (mẫu 07, 10)】.
+- **Hồ sơ phê duyệt PANM** (điểm d k2 Đ38 — từ 03/12/2026 thuộc ủy quyền QĐ 4514/QĐ-UBND): 【trình dự thảo Quyết định của Sở phê duyệt PANM (mẫu 10); nội dung thẩm định theo kết cấu mẫu 07 đưa vào Phiếu trình này】.
 - **Hồ sơ thu hồi GP**: xem cảnh báo thẩm quyền tại mẫu 05.
 
 > ⭐ Từ 20/8/2026 Phiếu trình này là văn bản trình **cuối cùng** của hồ sơ cấp phép — trước đây nó chỉ là bước trung gian trước Tờ trình UBND tỉnh. Vì vậy mục II phải đủ sức thay thế toàn bộ nội dung thẩm định của Tờ trình cũ (mẫu 03 mục 2 a–đ): thành phần hồ sơ theo k1 Đ39; điều kiện Đ38 từng điểm; nhân sự Đ4–Đ5 NĐ 181/2024; kỹ thuật + PANM theo QCVN 01:2019/BCT; kiểm tra thực tế; đất đai, mặt bằng; và **một câu khẳng định "hồ sơ bảo đảm đủ điều kiện theo Điều 38, Điều 39 Luật số 42/2024/QH15"** — viết không nổi câu này thì chưa được trình ký.

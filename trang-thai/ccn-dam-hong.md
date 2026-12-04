@@ -58,7 +58,6 @@ Plugin liên quan: kccn-sct-vn
 - (17/11/2026) Dự thảo Đề án (mục 16 căn cứ) ghi 9154/UBND-KT, 7485/SCT-CN ghi 9514/UBND-KT, cùng ngày 18/9/2026 — phường Văn Phú đề nghị thống nhất (2724); kho dùng 9514/UBND-KT
 - (17/11/2026) Phường Văn Phú (2724): bảng lộ trình Phần thứ sáu ghi hai phường cùng chủ trì, Bước 1 mục III Phần thứ năm và mục VII, VIII Phần thứ bảy ghi phường Yên Bái chủ trì — phải thống nhất một cơ quan chủ trì
 - (18/11/2026) Bạn có tải được QĐ 2108/QĐ-UBND 2020, NĐ 103/2024/NĐ-CP, QĐ 28/2026/QĐ-UBND, QĐ 1245/QĐ-UBND 2009 để bổ sung căn cứ không
-- (04/12/2026) Bạn xác nhận đổi chủ trì xác định ranh giới phần cụm từng phường từ Sở NN&MT sang UBND phường Yên Bái (theo 11877/SNNMT-KHTC)?
 
 ## Quyết định của Bạn
 
@@ -68,6 +67,7 @@ Plugin liên quan: kccn-sct-vn
 - (18/11/2026) 18/11/2026: chốt nguyện vọng mới của doanh nghiệp là di dời sang Cụm công nghiệp Âu Lâu (thay nguyện vọng ở đơn 10/5/2026)
 - (18/11/2026) Bạn yêu cầu chặt chẽ về pháp lý (18/11/2026)
 - (19/11/2026) Bạn yêu cầu văn bản đề nghị phường hoàn thiện Đề án trước khi Sở trình (19/11/2026)
+- (04/12/2026) UBND phường Yên Bái chủ trì xác định ranh giới, diện tích, danh sách cơ sở thuộc từng phường; UBND phường Văn Phú, Sở NN&MT phối hợp — vì Cụm công nghiệp nằm trên địa bàn hai phường (04/12/2026)
 
 ## Yêu cầu riêng một lần
 
@@ -115,6 +115,7 @@ Plugin liên quan: kccn-sct-vn
 - Việc đã làm: Ghi mốc Biểu 01 kèm TB 1146-TB/TU: PCT Ngô Hạnh Phúc phê duyệt Đề án sắp xếp, di dời các cơ sở sản xuất, kinh doanh tại Cụm công nghiệp Đầm Hồng trước 15/12/2026
 
 ### 04/12/2026
-- Việc đã làm: Đọc 11877/SNNMT-KHTC (Bạn gửi); sửa Đề án chữ đỏ, dự thảo QĐ, Tờ trình bản 7 theo ý kiến Sở NN&MT, Công an, phường Âu Lâu
+- Việc đã làm: Đọc 11877/SNNMT-KHTC (Bạn gửi); sửa Đề án chữ đỏ, dự thảo QĐ, Tờ trình bản 7 theo ý kiến Sở NN&MT, Công an, phường Âu Lâu; Bạn chốt cơ quan chủ trì xác định ranh giới; sửa Tờ trình bản 7 (mục II.4, dòng 6 Phụ lục)
 - Văn bản đã xuất: 2026.12.04. Tờ trình phê duyệt Đề án … Đầm Hồng (bản 7); 2026.12.04. Dự thảo Đề án (Sở Công Thương chỉnh sửa, bổ sung ý kiến Sở NN&MT); 2026.12.04. Dự thảo Quyết định (kho riêng tư du-thao/2026.12.04-To-trinh-ban-7-De-an-Dam-Hong)
 - Câu hỏi chưa được trả lời: Bạn xác nhận đổi chủ trì xác định ranh giới phần cụm từng phường từ Sở NN&MT sang UBND phường Yên Bái (theo 11877/SNNMT-KHTC)?
+- Quyết định của Bạn: UBND phường Yên Bái chủ trì xác định ranh giới, diện tích, danh sách cơ sở thuộc từng phường; UBND phường Văn Phú, Sở NN&MT phối hợp — vì Cụm công nghiệp nằm trên địa bàn hai phường (04/12/2026)

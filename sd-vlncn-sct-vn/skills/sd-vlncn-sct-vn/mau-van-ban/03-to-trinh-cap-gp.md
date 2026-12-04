@@ -8,7 +8,7 @@
 >
 > **Vẫn giữ file này** để: (a) tra cứu, đối chiếu các tờ trình đã ban hành đến 19/8/2026; (b) lấy khung
 > nội dung thẩm định (mục 2 a–đ) đưa vào Phiếu trình; (c) dùng lại nếu ủy quyền hết hạn 28/02/2027 mà
-> chưa được gia hạn. **Tờ trình phê duyệt PANM (mẫu 07) KHÔNG bị ảnh hưởng — vẫn trình Chủ tịch UBND tỉnh.**
+> chưa được gia hạn. **Tờ trình phê duyệt PANM (mẫu 07) ngừng dùng từ 03/12/2026 — Giám đốc Sở phê duyệt PANM theo ủy quyền QĐ 4514/QĐ-UBND.**
 
 
 > Thể thức Sở: Số:      /TTr-SCT; ký **GIÁM ĐỐC Hoàng Chí Hiền ký trực tiếp** (tiền lệ Miền Tây + Thành Hương — văn bản trình UBND tỉnh); nơi nhận "- Như trên;" (không gửi Ban GĐ Sở — Bạn chốt 13/10/2026, văn bản thủ tục hành chính); **Lưu: VT, BP1C, CN** (chốt PTP Trang 30/7/2026). Kính gửi: Ủy ban nhân dân tỉnh Lào Cai.

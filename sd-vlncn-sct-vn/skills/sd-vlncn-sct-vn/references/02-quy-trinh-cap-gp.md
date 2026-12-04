@@ -7,8 +7,8 @@
 >    (mẫu 06) → Giấy phép của Giám đốc Sở, KT. GĐ – PGĐ Hoàng Văn Thuân ký từ 17/11/2026 (QĐ 7750/QĐ-SCT; 05/10–16/11/2026 PGĐ Nguyễn Đình Chiến — lịch sử; đến 04/10/2026 PGĐ Thuân)** (mẫu 01 Bản A / mẫu 02, ký hiệu `/GP-SCT` — đã chốt 8/2026).
 > 2. **Thu hồi GP KHÔNG được ủy quyền** (Phụ lục QĐ 2867 chỉ có 01 nhiệm vụ cấp/cấp lại/cấp điều chỉnh)
 >    → mục F dưới đây giữ nguyên khuôn trình UBND tỉnh; xem cảnh báo tại mẫu 05.
-> 3. **Phê duyệt PANM KHÔNG được ủy quyền** → khi hồ sơ thuộc điểm d k2 Đ38, vẫn phải chạy quy trình
->    PANM trình Chủ tịch UBND tỉnh (ref `03`) trước hoặc song song, rồi Giám đốc Sở mới ký Giấy phép.
+> 3. **Phê duyệt PANM: từ 03/12/2026 đã ủy quyền Giám đốc Sở** (QĐ 4514/QĐ-UBND, ref `16`) → khi hồ sơ thuộc điểm d k2 Đ38,
+>    chạy quy trình PANM (ref `03`) trước hoặc song song; Quyết định phê duyệt PANM và Giấy phép đều do Sở ban hành.
 >
 > **Chuyển tiếp:** QĐ 2867 không có điều khoản chuyển tiếp cho hồ sơ đang giải quyết. Hai cách hiểu:
 > (a) theo **thời điểm ban hành kết quả** — hồ sơ nhận trước 20/8/2026 nhưng ký sau mốc thì Giám đốc Sở ký;
@@ -43,7 +43,7 @@ Tên TTHC công bố (sau TT 38/2025): "Cấp/Cấp lại/Cấp điều chỉnh 
                kiểm tra điều kiện thực tế/hiện trường khi cần (kho, vị trí — biên bản mẫu 09)
 4. LIÊN THÔNG  Vướng thiết kế mỏ/xây dựng → CV hỏi Sở Xây dựng (câu hỏi ĐÓNG, có thời hạn);
                PANM thuộc diện phê duyệt → chạy quy trình PANM (ref 03) TRƯỚC hoặc SONG SONG
-               (PANM KHÔNG được ủy quyền — vẫn Chủ tịch UBND tỉnh ký QĐ phê duyệt)
+               (từ 03/12/2026 Giám đốc Sở ký QĐ phê duyệt PANM theo ủy quyền QĐ 4514/QĐ-UBND)
 5. TRÌNH       TỰ KIỂM CỔNG GÁC 12 điểm (mẫu 20, ref 09) — 1 ô "Không" là KHÔNG TRÌNH
                → Phiếu trình lãnh đạo Sở (mẫu 06) + dự thảo Giấy phép (mẫu 01 Bản A / 02)
                ⛔ TỪ 20/8/2026: KHÔNG còn Tờ trình /TTr-SCT trình UBND tỉnh (mẫu 03 ngừng dùng)
@@ -74,7 +74,7 @@ Tên TTHC công bố (sau TT 38/2025): "Cấp/Cấp lại/Cấp điều chỉnh 
 **C3. Kỹ thuật (điểm c, d)**
 - [ ] Thiết kế khai thác mỏ / thiết kế - bản vẽ thi công **do chủ đầu tư phê duyệt**, đủ các bước theo pháp luật xây dựng **tại thời điểm lập** (hồ sơ cũ: đối chiếu NĐ hiệu lực khi đó). **Sở tự kết luận đủ/chưa đủ — không hỏi sở khác về hồ sơ của DN** (ref 09 mục F); thiếu bước → trả lại hồ sơ, chỉ địa chỉ cơ quan thẩm định thiết kế theo nhóm khoáng sản để DN tự liên hệ (nhóm I → SCT; nhóm II, III gồm mỏ đá VLXDTT → SXD; từ 01/7/2026 thiết kế sau BCNCKT do chủ đầu tư phê duyệt — xem `tkm-sct-vn`)
 - [ ] PANM: đủ nội dung 5 phần PL VII TT 23; **người lập (chỉ huy nổ mìn) ký ghi rõ họ tên; lãnh đạo DN ký duyệt** (dấu tròn); số liệu khớp thiết kế
-- [ ] Nổ mìn trong khu vực dân cư/công trình cần bảo vệ? → phải có **QĐ phê duyệt PANM của Chủ tịch UBND tỉnh** trước/kèm hồ sơ (ref 03)
+- [ ] Nổ mìn trong khu vực dân cư/công trình cần bảo vệ? → phải có **QĐ phê duyệt PANM** của Giám đốc Sở Công Thương (ủy quyền QĐ 4514/QĐ-UBND ngày 03/12/2026; đến 02/12/2026 Chủ tịch UBND tỉnh) trước/kèm hồ sơ (ref 03)
 
 **C4. Kho, vận chuyển, PCCC (điểm đ, e)**
 - [ ] Có kho: văn bản nghiệm thu PCCC **hoặc** văn bản chấp thuận kết quả nghiệm thu PCCC (kho cố định — Luật 118/2025) (từ 15/9/2026: biên bản nghiệm thu PCCC do chủ đầu tư tổ chức — NĐ 347/2026; không đòi văn bản chấp thuận của Công an); kho đạt QCVN 01:2019/BCT (4 trụ — plugin kho-vlncn)
@@ -117,7 +117,7 @@ Tên TTHC công bố (sau TT 38/2025): "Cấp/Cấp lại/Cấp điều chỉnh 
 ## F. THU HỒI — QUY TRÌNH SỞ THAM MƯU
 
 1. Xác định căn cứ: đối chiếu k5 Đ9 Luật 42/2024 (nêu rõ điểm nào).
-2. DN đề nghị → thẩm tra hồ sơ (văn bản đề nghị + bản chính GP + báo cáo tình hình sử dụng, xử lý VLNCN tồn) → Phiếu trình → Tờ trình UBND tỉnh + dự thảo QĐ thu hồi (Mẫu 05 PL NĐ 181 — mẫu 05 của plugin) trong 03 ngày làm việc.
+2. DN đề nghị → thẩm tra hồ sơ (văn bản đề nghị + bản chính GP + báo cáo tình hình sử dụng, xử lý VLNCN tồn) → Phiếu trình + dự thảo QĐ thu hồi của Sở đối với giấy phép `/GP-SCT` (từ 03/12/2026, ủy quyền QĐ 4514/QĐ-UBND); giấy phép `/GP-UBND`: Phiếu trình → Tờ trình UBND tỉnh + dự thảo QĐ thu hồi (Mẫu 05 PL NĐ 181 — mẫu 05 của plugin) trong 03 ngày làm việc.
 3. DN không đề nghị sau 30 ngày → SCT tham mưu kiểm tra, lập biên bản, trình thu hồi; phối hợp Công an giám sát xử lý VLNCN còn tồn (bán lại cho DN kinh doanh hoặc tiêu hủy có giám sát).
 4. Sau thu hồi: cập nhật CSDL; thông báo Công an tỉnh, UBND xã; đưa ra khỏi danh sách theo dõi.
 

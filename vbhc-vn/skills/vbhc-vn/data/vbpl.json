@@ -72,6 +72,12 @@
       "ngay_hieu_luc": "2025-07-01",
       "ghi_chu": "Sửa Luật XLVPHC; bản gốc xp-sct-vn/van-ban-goc/chung; đối chiếu ref 10"
     },
+    "NQ 13/2017/NQ-HĐND": {
+      "ngay_ban_hanh": "2017-07-17",
+      "bi_sua_doi_boi": "NQ 16/2019/NQ-HĐND",
+      "bi_thay_the_boi": "NQ 40/2026/NQ-HĐND (bãi bỏ từ 01/11/2026)",
+      "ghi_chu": "HĐND tỉnh Lào Cai — mức chi quản lý nhà nước về thi hành pháp luật XLVPHC; hết hiệu lực 01/11/2026 theo k2 Đ4 NQ 40/2026/NQ-HĐND"
+    },
     "NQ 15/2026/NQ-CP": {
       "ngay_ban_hanh": "2026-04-06",
       "ngay_hieu_luc": "2026-04-06",
@@ -90,6 +96,11 @@
       "ngay_ban_hanh": "2026-04-29",
       "ngay_hieu_luc": "2026-04-29",
       "ghi_chu": "NQ-CP cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc Bộ Công an; hiệu lực 29/4/2026 đến hết 01/3/2027; đối chiếu bản gốc 22/11/2026 (vbhc-vn/van-ban-goc/chua-phan-loai)"
+    },
+    "NQ 40/2026/NQ-HĐND": {
+      "ngay_ban_hanh": "2026-10-15",
+      "ngay_hieu_luc": "2026-11-01",
+      "ghi_chu": "HĐND tỉnh Lào Cai — nội dung, mức chi quản lý nhà nước về thi hành pháp luật XLVPHC; bãi bỏ NQ 13/2017/NQ-HĐND, NQ 16/2019/NQ-HĐND; bản gốc xp-sct-vn/van-ban-goc/chung; đối chiếu bản quét 02/12/2026"
     },
     "NQ 66.11/2026/NQ-CP": {
       "ngay_ban_hanh": "2026-01-06",
@@ -331,6 +342,7 @@
       "ngay_ban_hanh": "2020-03-24",
       "ngay_hieu_luc": "2020-05-10",
       "bi_sua_doi_boi": "NĐ 04/2022 (06/01/2022); NĐ 290/2025 (phần tài nguyên nước)",
+      "bi_thay_the_boi": "NĐ 419/2026 (phần khoáng sản, từ 15/01/2027)",
       "ghi_chu": "Xử phạt tài nguyên nước, khoáng sản; Đ65 (bản 04/2022): thanh tra CT xử Đ36, 38, 39, 48, 55–62; lập BB theo QĐ 5116/QĐ-SCT"
     },
     "NĐ 37/2026": {
@@ -385,7 +397,7 @@
     "NĐ 419/2026": {
       "ngay_ban_hanh": "2026-11-23",
       "ngay_hieu_luc": "2027-01-15",
-      "ghi_chu": "Xử phạt vi phạm hành chính lĩnh vực khoáng sản; phạt tối đa 1 tỷ đồng (cá nhân), 2 tỷ đồng (tổ chức); chưa xác nhận điều khoản thay NĐ 36/2020/NĐ-CP và chức danh xử phạt của ngành Công Thương; rà mạng 01/12/2026, nguồn baochinhphu.vn, luatvietnam.vn; chưa đối chiếu bản gốc"
+      "ghi_chu": "Xử phạt vi phạm hành chính lĩnh vực khoáng sản; hiệu lực 15/01/2027 (Điều 73); bãi bỏ nội dung khoáng sản tại NĐ 36/2020/NĐ-CP; đã đối chiếu bản gốc (bản sao y 1265/SY-VPUBND ngày 01/12/2026) — qlks-sct-vn/van-ban-goc/2026.11.23-419.2026.ND.CP-Xu-phat-VPHC-linh-vuc-khoang-san.pdf + .txt (OCR)"
     },
     "NĐ 45/2022": {
       "ngay_ban_hanh": "2022-07-07",
@@ -1171,6 +1183,11 @@
       "ngay_ban_hanh": "2026-07-21",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16865349&t=0&hxl=; chưa kiểm ngày hiệu lực; Về việc ban hành Quy định về tiêu chí và nguyên tắc lựa chọn chủ đầu tư xây dựng hạ tầng k"
     },
+    "QĐ 2508/QĐ-UBND": {
+      "ngay_ban_hanh": "2025-12-24",
+      "bi_sua_doi_boi": "QĐ 4514/QĐ-UBND (03/12/2026: bãi bỏ Mục I Lĩnh vực hóa chất của Phụ lục)",
+      "ghi_chu": "Uỷ quyền GĐ Sở lĩnh vực hóa chất, điện lực, phát triển công nghiệp hỗ trợ; số, ngày theo QĐ 4514 và sổ văn bản đến; chưa có bản gốc trong kho"
+    },
     "QĐ 2518/QĐ-UBND": {
       "ngay_ban_hanh": "2026-07-22",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16880150&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Phê duyệt kết quả thẩm định Báo cáo đánh giá tác động môi trường của dự án Đầu"
@@ -1308,7 +1325,7 @@
     "QĐ 2867/QĐ-UBND": {
       "ngay_ban_hanh": "2026-08-17",
       "ngay_hieu_luc": "2026-08-20",
-      "ghi_chu": "Uỷ quyền Sở CT cấp GP sử dụng VLNCN (/GP-SCT; PGĐ Thuân ký đến 04/10/2026; 05/10–16/11/2026 PGĐ Chiến theo QĐ 6320/QĐ-SCT; từ 17/11/2026 PGĐ Thuân theo QĐ 7750/QĐ-SCT); không gồm thu hồi GP, phê duyệt PANM"
+      "ghi_chu": "Uỷ quyền Sở CT cấp GP sử dụng VLNCN (/GP-SCT; PGĐ Thuân ký đến 04/10/2026; 05/10–16/11/2026 PGĐ Chiến theo QĐ 6320/QĐ-SCT; từ 17/11/2026 PGĐ Thuân theo QĐ 7750/QĐ-SCT); không gồm thu hồi GP, phê duyệt PANM — hai việc này từ 03/12/2026 ủy quyền tại QĐ 4514/QĐ-UBND"
     },
     "QĐ 2897/QĐ-BCT": {
       "ngay_ban_hanh": "2026-11-02",
@@ -2517,6 +2534,11 @@
       "ngay_ban_hanh": "2026-01-30",
       "ghi_chu": "nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11495452&t=0&hxl=; chưa kiểm ngày hiệu lực; V.v Quyết định cho Công ty Cổ phần phát triển công nghiệp TKC thuê đất (lần 2)"
     },
+    "QĐ 4514/QĐ-UBND": {
+      "ngay_ban_hanh": "2026-12-03",
+      "ngay_hieu_luc": "2026-12-03",
+      "ghi_chu": "Uỷ quyền GĐ Sở Công Thương lĩnh vực xuất nhập khẩu, thương mại quốc tế, thương mại điện tử, đa cấp, hóa chất, VLNCN và tiền chất thuốc nổ (Phụ lục I 32 nhiệm vụ, Phụ lục II 18 nhiệm vụ); Chủ tịch Nguyễn Tuấn Anh ký; bãi bỏ Mục I hóa chất QĐ 2508/QĐ-UBND và một phần QĐ 68/QĐ-UBND; không bãi bỏ QĐ 1883, QĐ 2867; bản gốc hc-sct-vn/van-ban-goc; đã đối chiếu bản gốc 04/12/2026"
+    },
     "QĐ 453/QĐ-TTg": {
       "ngay_ban_hanh": "2026-03-18",
       "ngay_hieu_luc": "2026-03-18",
@@ -2706,7 +2728,9 @@
     },
     "QĐ 68/QĐ-UBND": {
       "ngay_ban_hanh": "2026-01-09",
-      "ghi_chu": "Uỷ quyền cấp GCN ATTP"
+      "ngay_hieu_luc": "2026-01-09",
+      "bi_sua_doi_boi": "QĐ 4514/QĐ-UBND (03/12/2026: bãi bỏ số 1–9 Mục VI; số 3–6 Mục XI; số 1–3 Mục XII Phụ lục)",
+      "ghi_chu": "Uỷ quyền GĐ Sở lĩnh vực thương mại và ATTP; phần ATTP (Mục IX) không bị bãi bỏ"
     },
     "QĐ 687/QĐ-UBND": {
       "ngay_ban_hanh": "2026-03-15",
@@ -3087,6 +3111,11 @@
     "TT 73/2026": {
       "ngay_hieu_luc": "2027-05-15",
       "ghi_chu": "TT-BCT ban hành QCVN 34:2026/BCT đối với bánh snack; ngày ban hành chưa xác nhận; rà mạng 01/12/2026, một nguồn vtv.vn; chưa đối chiếu bản gốc"
+    },
+    "TT 77/2026": {
+      "ngay_ban_hanh": "2026-11-30",
+      "ngay_hieu_luc": "2027-02-15",
+      "ghi_chu": "Sửa đổi, bổ sung TT 09/2017/TT-BCT (kiểm định kỹ thuật an toàn lao động thuộc Bộ Công Thương): Điều 9, khoản 6 Điều 13, Điều 15, Phụ lục 3; bãi bỏ khoản 3 Điều 9, khoản 4 Điều 15; đã đối chiếu bản gốc (bản quét, số và ngày đọc từ ảnh) — atvsld-sct-vn/van-ban-goc/2026.11.30-77.2026.TT.BCT-Sua-doi-TT-09-2017-kiem-dinh-ky-thuat-an-toan-lao-dong.pdf + .txt (OCR)"
     },
     "VBHN 137/2026": {
       "ngay_ban_hanh": "2026-11-10",

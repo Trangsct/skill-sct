@@ -10,7 +10,7 @@ Kho VLNCN là điều kiện thành phần của GP sử dụng VLNCN; PANM là 
 
 Trường hợp thông thường (không có đối tượng bảo vệ): PANM chỉ cần **lãnh đạo doanh nghiệp ký duyệt** (điểm d khoản 1 Điều 39).
 
-Thực tiễn Lào Cai: UBND tỉnh là cơ quan cấp GP sử dụng (TT 38/2025) → gộp 2 yêu cầu trong **một QĐ của Chủ tịch UBND tỉnh** "phê duyệt PANM và chấp thuận sử dụng VLNCN tại khu vực có công trình cần bảo vệ" theo Tờ trình của SCT.
+Thực tiễn Lào Cai: UBND tỉnh là cơ quan cấp GP sử dụng (TT 38/2025) → đến 02/12/2026 gộp 2 yêu cầu trong **một QĐ của Chủ tịch UBND tỉnh** theo Tờ trình của SCT (lịch sử). **Từ 03/12/2026: Giám đốc Sở Công Thương phê duyệt PANM và có văn bản đồng ý, xác nhận theo ủy quyền** — Quyết định 4514/QĐ-UBND ngày 03/12/2026, Phụ lục I số 32 (đến hết 31/12/2030); văn bản của Sở, không lập Tờ trình UBND tỉnh; hồ sơ nhận trước 03/12/2026 chưa có kết quả do Sở giải quyết tiếp (plugin `hc-sct-vn` reference `24`; `sd-vlncn-sct-vn` reference `16`).
 
 ## II. NGƯỠNG NHẬN DIỆN "KHU VỰC CÓ CÔNG TRÌNH CẦN BẢO VỆ"
 Khảo sát trong **bán kính 300 m** quanh khu vực nổ (chuẩn khảo sát đã dùng): hộ dân (ghi rõ tên chủ hộ, hướng, khoảng cách, loại nhà, cao độ tương đối), công trình công cộng, đường giao thông, lưới điện, di tích... Có hộ dân/công trình trong vùng ảnh hưởng → thuộc diện phê duyệt. Lập **biên bản khảo sát** có xác nhận (kèm hồ sơ).

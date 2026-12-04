@@ -1,4 +1,6 @@
-# Mẫu 07 — TỜ TRÌNH phê duyệt Phương án nổ mìn (khu vực có công trình cần bảo vệ)
+# Mẫu 07 — TỜ TRÌNH phê duyệt Phương án nổ mìn (khu vực có công trình cần bảo vệ) — **NGỪNG DÙNG từ 03/12/2026**
+
+> ⛔ **Từ 03/12/2026 Giám đốc Sở phê duyệt PANM theo ủy quyền QĐ 4514/QĐ-UBND (Phụ lục I số 32 — ref 16): không còn Tờ trình Chủ tịch UBND tỉnh.** Nội dung thẩm định (tình hình khu vực, kết quả thẩm định theo QCVN, ý kiến Sở Xây dựng, đề xuất) chuyển vào **Phiếu trình Lãnh đạo Sở** (mẫu 06), kèm dự thảo Quyết định của Sở (mẫu 10). Mẫu dưới đây giữ làm lịch sử và để lấy kết cấu nội dung thẩm định.
 
 > Khung docx thật: **ưu tiên `vi-du-thuc-te/TTr-PANM-Mien-Tay-ban-chot-3.8.2026.docx` (mỏ lộ thiên, BẢN CHỐT PTP Trang 03/8/2026 — thay bản 27.7)**; bản nổ hầm: `TTr-PANM-va-chap-thuan.docx` (Si Ma Cai, chỉ tham khảo kết cấu nổ hầm). Số:      /TTr-SCT; **ký GIÁM ĐỐC Hoàng Chí Hiền (trình UBND tỉnh — GĐ ký trực tiếp, KHÔNG KT.GĐ)**; Nơi nhận: Như trên; (không gửi Ban GĐ Sở — Bạn chốt 13/10/2026, văn bản thủ tục hành chính); **Lưu: VT, CN — bản ký 03/8 KHÔNG có BP1C**. Nhãn mục "1. Địa điểm nổ mìn:"… đậm, nội dung sau chữ thường. **CHỐT 03/8/2026: tiêu đề và kiến nghị CHỈ "phê duyệt Phương án nổ mìn" — KHÔNG kèm vế/kiến nghị "chấp thuận sử dụng VLNCN"** (nội dung chấp thuận thuộc Quyết định cấp GP sử dụng VLNCN); kiến nghị 2 khoản: (1) phê duyệt PANM, (2) yêu cầu DN thực hiện quy định; KHÔNG mô tả chi tiết các sai khác Sở đã tự xử lý khi thẩm định.
 

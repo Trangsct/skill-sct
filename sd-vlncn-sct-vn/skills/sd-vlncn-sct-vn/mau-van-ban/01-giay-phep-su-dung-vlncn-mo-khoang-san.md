@@ -3,8 +3,8 @@
 > ⭐ **MỐC 20/8/2026 — ỦY QUYỀN QĐ 2867/QĐ-UBND ngày 17/8/2026** (hiệu lực 20/8/2026 → hết 28/02/2027):
 > **cấp, cấp lại, cấp điều chỉnh Giấy phép sử dụng VLNCN** do **GIÁM ĐỐC SỞ CÔNG THƯƠNG** thực hiện,
 > dùng **hình thức văn bản, con dấu của Sở Công Thương** (điểm c khoản 2 Điều 3 QĐ 2867) — không còn
-> trình Chủ tịch UBND tỉnh ký `/GP-UBND`. Phạm vi ủy quyền CHỈ có nhiệm vụ này (Phụ lục QĐ 2867);
-> **phê duyệt PANM + văn bản đồng ý theo điểm d khoản 2 Điều 38 vẫn thuộc Chủ tịch UBND tỉnh.**
+> trình Chủ tịch UBND tỉnh ký `/GP-UBND`. Phụ lục QĐ 2867 chỉ có nhiệm vụ này;
+> **phê duyệt PANM + văn bản đồng ý theo điểm d khoản 2 Điều 38: từ 03/12/2026 Giám đốc Sở thực hiện theo ủy quyền QĐ 4514/QĐ-UBND (ref `16`).**
 > Chi tiết: reference `10` mục A-bis.
 
 **Bản A dưới đây là bản MẶC ĐỊNH dùng từ 20/8/2026 (Giám đốc Sở ký). Bản B ở cuối file là khuôn cũ (Chủ tịch UBND tỉnh ký) — chỉ để tra cứu, đối chiếu giấy phép đã ban hành trước 20/8/2026 và soạn văn bản sửa đổi các giấy phép đó.**

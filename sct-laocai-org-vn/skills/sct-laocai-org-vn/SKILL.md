@@ -46,6 +46,21 @@ Mã vị trí việc làm (SCT.LĐQL.01–12, SCT.CMNV…), quỹ giờ 1.904, m
 
 **QĐ 7750/QĐ-SCT ngày 17/11/2026** thay QĐ 6320/QĐ-SCT ngày 06/10/2026. Ba thay đổi làm đổi người ký: (1) **hóa chất, vật liệu nổ công nghiệp** chuyển từ PGĐ Chiến sang **PGĐ Hoàng Văn Thuân**; (2) **xây dựng chuyên ngành Công Thương** (thẩm định thiết kế, kiểm tra nghiệm thu công trình công nghiệp, trừ dự án năng lượng) ghi đích danh cho **PGĐ Thuân**; (3) **Phòng Quản lý Khoáng sản** chuyển từ PGĐ Thuân sang **PGĐ Phạm Năng Chung** phụ trách. PGĐ Chiến vẫn phụ trách Phòng QLCN (cụm công nghiệp, an toàn thực phẩm, khuyến công, cơ khí, PCTT). **Bạn chốt 25/11/2026: vận chuyển hàng hóa nguy hiểm, PCCC cũng chuyển sang PGĐ Thuân.** Reference 07: tóm tắt từng khoản, bảng đối chiếu QĐ 6320 ↔ QĐ 7750, các lĩnh vực QĐ không ghi đích danh (KCN, dầu khí, than; HHNH, PCCC Bạn đã chốt), xã, phường theo dõi (99/99), văn bản đã ký kiểm chứng.
 
+## Các quyết định ủy quyền của UBND tỉnh cho Giám đốc Sở (tại 03/12/2026)
+
+Văn bản thuộc nhiệm vụ được ủy quyền là **văn bản của Sở** (chủ thể Giám đốc Sở, con dấu Sở, không lập Tờ trình UBND tỉnh); người ký thực tế theo phân công Ban Giám đốc (QĐ 7750/QĐ-SCT).
+
+| Quyết định | Lĩnh vực | Thời hạn | Tra chi tiết |
+|---|---|---|---|
+| **4514/QĐ-UBND ngày 03/12/2026** (Chủ tịch Nguyễn Tuấn Anh ký; hiệu lực từ ngày ký) | Xuất nhập khẩu; thương mại quốc tế; thương mại điện tử; kinh doanh đa cấp; hóa chất; VLNCN và tiền chất thuốc nổ — Phụ lục I 32 nhiệm vụ, Phụ lục II 18 nhiệm vụ; gồm cả thủ tục hành chính và nhiệm vụ quản lý nhà nước liên quan | theo từng nhiệm vụ: đa số đến hết 31/12/2030; một số đến hết 28/02/2027; 06 nhiệm vụ quá cảnh Lào, Campuchia từ 01/01/2027 | `hc-sct-vn` ref 24 (bản gốc, toàn văn, danh mục đủ); `sd-vlncn-sct-vn` ref 16 |
+| 2867/QĐ-UBND ngày 17/8/2026 | Cấp, cấp lại, cấp điều chỉnh giấy phép sử dụng VLNCN | 20/8/2026 đến hết 28/02/2027 | `sd-vlncn-sct-vn` ref 10 |
+| 1696/QĐ-UBND ngày 15/5/2026, sửa tại 2848/QĐ-UBND ngày 14/8/2026 | An toàn, vệ sinh lao động; vận chuyển hàng hóa nguy hiểm | đến hết 28/02/2027 | `hnh-sct-vn`, `atvsld-sct-vn` |
+| 68/QĐ-UBND ngày 09/01/2026 | Thương mại và an toàn thực phẩm (QĐ 4514 bãi bỏ số 1–9 Mục VI, số 3–6 Mục XI, số 1–3 Mục XII; phần còn lại giữ nguyên) | đến hết 28/02/2027 | `attp-sct-vn` ref 11 |
+| 2508/QĐ-UBND ngày 24/12/2025 | Hóa chất, điện lực, phát triển công nghiệp hỗ trợ (QĐ 4514 bãi bỏ Mục I hóa chất; phần còn lại giữ nguyên) | chưa có bản gốc trong kho | — |
+| 1883/QĐ-UBND ngày 06/11/2025 | Huấn luyện, kiểm tra, cấp GCN huấn luyện kỹ thuật an toàn VLNCN | đến hết 28/02/2027 | `hl-vlncn-sct-vn` ref 01 |
+
+Hỏi "ai ký", "có phải trình UBND tỉnh không" với một thủ tục thuộc các lĩnh vực trên: đối chiếu tên nhiệm vụ với Phụ lục quyết định tương ứng trước; nhiệm vụ không có tên trong Phụ lục thì vẫn trình UBND tỉnh.
+
 ## Căn cứ pháp lý gốc
 
 - **NĐ số 351/2026/NĐ-CP ngày 11/9/2026** của Chính phủ quy định CNNV, quyền hạn và cơ cấu tổ chức của **Bộ Công Thương** (Phó Thủ tướng Phạm Gia Túc ký; thay **NĐ 40/2025/NĐ-CP — lịch sử**). Điều 1 bổ sung lĩnh vực **than, địa chất, khoáng sản, dầu khí, khu công nghiệp** vào Bộ; khoản 11 Điều 2 nhiệm vụ địa chất và khoáng sản; khoản 12 khuyến công, khu công nghiệp, cụm công nghiệp. Dùng để đối chiếu một lĩnh vực thuộc nhóm nào ở cấp Bộ. Bản gốc: `van-ban-goc/2026.09.11-ND-351-2026-ND-CP.pdf` (+ `.txt`).

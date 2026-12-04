@@ -21,7 +21,7 @@ Căn cứ: Luật Hóa chất 69/2025 (Điều 9, 10, 11, 12, 17); Nghị địn
 | GP sản xuất / kinh doanh / SX&KD hóa chất kiểm soát đặc biệt | **UBND cấp tỉnh** | Cục Hóa chất (điểm b k2 Đ3 TT 01 sửa bởi k7 Đ24 TT 26) |
 | GP xuất khẩu, nhập khẩu hóa chất kiểm soát đặc biệt (cấp, cấp lại, điều chỉnh, gia hạn) | **UBND cấp tỉnh** | **UBND cấp tỉnh** — từ 29/5/2026 (PL I A.1 NQ 19; điểm b k1 Đ3 TT 01 sửa bởi k4 Đ24 TT 26: "nhóm 1, nhóm 2"; điểm c k2 Đ3 bãi bỏ). Trước đó: Cục Hóa chất |
 
-Tổ chức nhóm 2 nay muốn hoạt động nhóm 1 → hồ sơ cấp mới GP SX/KD **về Cục Hóa chất** (Điều 4.2 TT 01). GP XNK nhóm 1 về tỉnh là việc **mới** của Sở — chưa có trong hồ sơ ủy quyền (ref 16) → trình Chủ tịch UBND tỉnh ký.
+Tổ chức nhóm 2 nay muốn hoạt động nhóm 1 → hồ sơ cấp mới GP SX/KD **về Cục Hóa chất** (Điều 4.2 TT 01). GP XNK nhóm 1 về tỉnh là việc **mới** — từ 03/12/2026 đã ủy quyền cho Giám đốc Sở cấp, cấp lại, cấp điều chỉnh, gia hạn (Quyết định 4514/QĐ-UBND, Phụ lục II số 11 — ref 24); các giấy phép cấp đến 02/12/2026 do UBND tỉnh ký, ký hiệu GP-UBND (lịch sử, ref 20).
 
 ## 3. Điều kiện SX/KD hóa chất cần kiểm soát đặc biệt (Điều 11, 12 NĐ 26)
 

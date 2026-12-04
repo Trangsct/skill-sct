@@ -664,7 +664,7 @@ RULES = [
         "id": "gp-ubnd-sau-2867",
         # "dự thảo Giấy phép (GP-UBND)", "ký GP-UBND", "trình Chủ tịch UBND tỉnh ký GP" — sau 20/8/2026 GP sử dụng VLNCN là /GP-SCT
         "pattern": r"(dự thảo giấy phép \(GP-UBND\)|Chủ tịch UBND tỉnh ký GP-UBND|GP sử dụng vẫn do Chủ tịch|ký hiệu dự kiến `/GP-SCT`)",
-        "why": "Từ 20/8/2026 GP sử dụng VLNCN do Sở cấp theo QĐ 2867/QĐ-UBND, ký hiệu /GP-SCT, KT. GĐ – PGĐ phụ trách VLNCN ký (từ 05/10/2026 PGĐ Nguyễn Đình Chiến; thu hồi GP, phê duyệt PANM vẫn UBND tỉnh).",
+        "why": "Từ 20/8/2026 GP sử dụng VLNCN do Sở cấp theo QĐ 2867/QĐ-UBND, ký hiệu /GP-SCT, KT. GĐ – PGĐ phụ trách VLNCN ký (người ký tra sct-laocai-org-vn; thu hồi GP-SCT, phê duyệt PANM từ 03/12/2026 cũng do Sở thực hiện theo QĐ 4514/QĐ-UBND).",
         "since": "2026-08-20",
         "level": "FAIL",
     },
@@ -901,6 +901,22 @@ RULES = [
         "why": "NĐ 96/2016/NĐ-CP (điều kiện ANTT) được sửa bởi NĐ 392/2026/NĐ-CP ngày 20/10/2026, hiệu lực 15/11/2026: ngành nghề có sử dụng VLNCN và TCTN (k10 Đ3), GCN hết hạn thì cấp đổi (Đ21), thẩm quyền Đ24 — dẫn kèm NĐ 392/2026 (sd-vlncn-sct-vn ref 13).",
         "since": "2026-10-20",
         "level": "WARN",
+    },
+    {
+        "id": "hoa-chat-chua-uy-quyen-sau-4514",
+        "pattern": r"(đến 10/2026[^\n]{0,60}chưa (ban hành|ủy quyền|có Quyết định ủy quyền)|CHƯA ban hành Quyết định ủy quyền|chưa có trong hồ sơ ủy quyền)",
+        "why": "Từ 03/12/2026 UBND tỉnh đã ủy quyền Giám đốc Sở lĩnh vực hóa chất tại QĐ 4514/QĐ-UBND ngày 03/12/2026 (đến hết 31/12/2030; hc-sct-vn ref 24) — nhiệm vụ có tên trong Phụ lục do Sở ban hành, không trình Chủ tịch UBND tỉnh ký.",
+        "since": "2026-12-03",
+        "level": "FAIL",
+        "only": ["hc-sct-vn"],
+    },
+    {
+        "id": "panm-thu-hoi-sau-4514",
+        "pattern": r"(PANM KHÔNG được ủy quyền|Phê duyệt PANM[^\n]{0,30}KHÔNG được ủy quyền|Thu hồi GP — ĐIỂM HỞ|QĐ phê duyệt PANM vẫn do Chủ tịch UBND tỉnh ký|vẫn trình Chủ tịch UBND tỉnh\.\*\*$)",
+        "why": "Từ 03/12/2026 Giám đốc Sở phê duyệt PANM, có văn bản đồng ý, xác nhận và thu hồi giấy phép GP-SCT theo ủy quyền QĐ 4514/QĐ-UBND (Phụ lục I số 32, 29; sd-vlncn-sct-vn ref 16); chỉ thu hồi giấy phép GP-UBND còn trình Chủ tịch UBND tỉnh.",
+        "since": "2026-12-03",
+        "level": "FAIL",
+        "only": ["sd-vlncn-sct-vn", "kho-vlncn-sct-vn"],
     },
 ]
 

@@ -121,7 +121,7 @@ chồng lấn với khu vực bảo vệ I di tích; BQL các KCN: **ĐSK Trư�
 Số liệu hiện trạng dùng được (theo Báo cáo 44, thời điểm giám sát):
 - Văn bản khung: KH 10/KH-UBND 09/01/2025 thi hành Luật Điện lực; KH 06-KH/TU 21/10/2025 (an ninh năng lượng); KH 147/KH-UBND 31/10/2025;
   QĐ 1899/QĐ-UBND 07/11/2025 Tổ công tác gỡ khó dự án lưới điện; **QĐ 2018/QĐ-UBND 10/6/2026 Ban Chỉ đạo** dự án nguồn, lưới điện; **QĐ
-  2508/QĐ-UBND ngày 23/12/2025 ủy quyền Sở Công Thương cấp giấy phép hoạt động điện lực**; CV 548/SCT-NL 30/01/2026 hướng dẫn nạo vét lòng
+  2508/QĐ-UBND ngày 24/12/2025 ủy quyền Sở Công Thương cấp giấy phép hoạt động điện lực**; CV 548/SCT-NL 30/01/2026 hướng dẫn nạo vét lòng
   hồ thủy điện (kết hợp thu hồi khoáng sản).
 - Chuỗi kế hoạch thực hiện quy hoạch: QĐ 262/QĐ-TTg 01/4/2024 và QĐ 1682/QĐ-TTg 28/12/2024 (KH thực hiện QH điện VIII); **QĐ 1509/QĐ-BCT
   30/5/2025** (KH thực hiện QH điện VIII điều chỉnh); QĐ 718/QĐ-TTg 27/7/2024 (KH thực hiện QHT Lào Cai cũ); QĐ 619/QĐ-TTg 10/7/2024 (KH thực

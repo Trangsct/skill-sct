@@ -18,7 +18,7 @@ Căn cứ: Luật Hóa chất 69/2025 (Điều 14 khoản 5-7); Nghị định 2
 
 - **Trước 29/5/2026** (Điều 20.2, 20.3 NĐ 26 nguyên bản): Bộ Công Thương (Cục Hóa chất) cấp cho cơ sở thuộc đối tượng **KH do Bộ thẩm định** (điểm a khoản 2 Điều 33 NĐ 25); UBND cấp tỉnh cấp cho cơ sở thuộc đối tượng Biện pháp hoặc KH do tỉnh thẩm định (điểm b).
 - **Từ 29/5/2026:** mục A.3.1 Phụ lục I NQ 19 và khoản 1a Điều 3 TT 01 (bổ sung bởi k3 Đ24 TT 26) giao **UBND cấp tỉnh nơi tổ chức đặt trụ sở chính hoặc nơi đặt kho** tiếp nhận, thẩm định, cấp, cấp lại, cấp điều chỉnh GCN cho cả cơ sở thuộc đối tượng **KH do Bộ thẩm định**; điểm d khoản 2 Điều 3 TT 01 (thẩm quyền Cục) bị bãi bỏ. → **Mọi hồ sơ GCN dịch vụ tồn trữ hóa chất nộp về UBND cấp tỉnh (Sở Công Thương thụ lý)**; KH phòng ngừa của cơ sở lớn vẫn do Bộ thẩm định, phê duyệt (ref 06, 17) — tách bạch hai việc.
-- Việc cấp GCN cho cơ sở lớn là nhiệm vụ **mới** của Sở, chưa có trong hồ sơ ủy quyền → trình Chủ tịch UBND tỉnh ký (ref 16, 18).
+- Việc cấp GCN cho cơ sở lớn là nhiệm vụ **mới** về tỉnh; từ 03/12/2026 đã ủy quyền cho Giám đốc Sở (Quyết định 4514/QĐ-UBND, Phụ lục II số 14 — ref 24), cùng với cơ sở thuộc Biện pháp, Kế hoạch do tỉnh thẩm định (Phụ lục I số 26).
 
 ## 4. Hồ sơ cấp GCN (khoản 1 Điều 20 NĐ 26, cắt giảm bởi mục A.3.2.1 Phụ lục I NQ 19) — 5 đầu mục
 

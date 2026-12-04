@@ -2,7 +2,7 @@
 
 > Dùng cho mọi hồ sơ VLNCN trước khi trình ký: cấp/cấp lại/điều chỉnh GP sử dụng VLNCN (từ 20/8/2026
 > **trình Giám đốc Sở ký** theo ủy quyền QĐ 2867/QĐ-UBND ngày 17/8/2026), thu hồi GP, phê duyệt PANM,
-> văn bản đề nghị cấp GP dịch vụ nổ mìn (ba nhóm sau **vẫn trình UBND tỉnh**). Căn cứ: 3 tiền lệ trả hồ sơ
+> văn bản đề nghị cấp GP dịch vụ nổ mìn (ba nhóm sau từ 03/12/2026 **cũng trình Giám đốc Sở ký** theo ủy quyền QĐ 4514/QĐ-UBND ngày 03/12/2026 — ref 16; riêng thu hồi giấy phép `/GP-UBND` vẫn trình UBND tỉnh). Căn cứ: 3 tiền lệ trả hồ sơ
 > quý III–IV/2025 (reference `09`). Nguyên tắc: có **một** ô "Không" → không trình ký.
 >
 > ⚠ **Bảng này KHÔNG được nới lỏng sau khi có ủy quyền.** Từ 20/8/2026 không còn vòng rà của Văn phòng
@@ -17,7 +17,7 @@
 
 | # | Nội dung tự kiểm | Đạt | Không | Ghi chú (số trang tài liệu, số văn bản đối chiếu) |
 |---|---|:--:|:--:|---|
-| 1 | Đúng kênh và đúng thẩm quyền: hồ sơ đã đủ điều kiện; xác định đúng người ký (GP sử dụng → Giám đốc Sở theo QĐ 2867; PANM, thu hồi, đề nghị dịch vụ nổ mìn → Chủ tịch UBND tỉnh); KHÔNG phải văn bản xin ý kiến UBND tỉnh về hồ sơ của DN | | | |
+| 1 | Đúng kênh và đúng thẩm quyền: hồ sơ đã đủ điều kiện; xác định đúng người ký (GP sử dụng → Giám đốc Sở theo QĐ 2867; PANM, thu hồi giấy phép `/GP-SCT`, đề nghị dịch vụ nổ mìn → Giám đốc Sở theo QĐ 4514 từ 03/12/2026; thu hồi giấy phép `/GP-UBND` → Chủ tịch UBND tỉnh); KHÔNG phải văn bản xin ý kiến UBND tỉnh về hồ sơ của DN | | | |
 | 2 | Phiếu trình (hoặc Tờ trình, nếu trình UBND tỉnh) có đoạn khẳng định hồ sơ đủ điều kiện theo Điều 38, Điều 39 Luật 42/2024 | | | |
 | 3 | Văn bản trình KHÔNG nêu tồn tại nào để người ký "xem xét, quyết định" thay | | | |
 | 4 | Đất, mặt bằng: 【QĐ giao đất/cho thuê đất số… + HĐ thuê đất số…】 hoặc 【hồ sơ thu hồi đất + biên bản bàn giao đất, mặt bằng số…】 đủ, đúng phạm vi nổ mìn | | | |
@@ -28,9 +28,9 @@
 | 9 | Kho + nghiệm thu PCCC (hoặc chấp thuận kết quả nghiệm thu, kho cố định) / HĐ thuê kho; GCN ANTT; nhân sự có GCN huấn luyện KTAT còn hiệu lực | | | |
 | 10 | Số liệu 3 khớp: dự thảo GP = PANM = thiết kế (chủng loại, tổng khối lượng, Qmax một đợt) | | | |
 | 11 | Thẩm quyền: không thuộc 2 ngoại lệ Cục KTAT&MTCN; thời hạn GP không vượt thời hạn GP khai thác / tiến độ công trình (k7 Đ39) | | | |
-| 12 | Thể thức đúng chủ thể: **GP sử dụng từ 20/8/2026** → "GIÁM ĐỐC SỞ CÔNG THƯƠNG TỈNH LÀO CAI", Số /GP-SCT, con dấu Sở, căn cứ có QĐ 3628/QĐ-UBND + QĐ 2867/QĐ-UBND, Lưu: VT, CN. **PANM/thu hồi** → "Chủ tịch UBND tỉnh Lào Cai", ký KT. CHỦ TỊCH — PHÓ CHỦ TỊCH, nơi nhận có CVP, PCVP UBND tỉnh (Bích). Địa danh xã + tỉnh Lào Cai | | | |
+| 12 | Thể thức đúng chủ thể: **GP sử dụng từ 20/8/2026** → "GIÁM ĐỐC SỞ CÔNG THƯƠNG TỈNH LÀO CAI", Số /GP-SCT, con dấu Sở, căn cứ có QĐ 3628/QĐ-UBND + QĐ 2867/QĐ-UBND, Lưu: VT, CN. **PANM, thu hồi giấy phép `/GP-SCT` từ 03/12/2026** → "GIÁM ĐỐC SỞ CÔNG THƯƠNG TỈNH LÀO CAI", Số /QĐ-SCT, con dấu Sở, căn cứ có QĐ 3628/QĐ-UBND + QĐ 4514/QĐ-UBND. **Thu hồi giấy phép `/GP-UBND`** → "Chủ tịch UBND tỉnh Lào Cai", ký KT. CHỦ TỊCH — PHÓ CHỦ TỊCH, nơi nhận có CVP, PCVP UBND tỉnh. Địa danh xã + tỉnh Lào Cai | | | |
 
-**Kết luận của chuyên viên:** 【đủ điều kiện, đề nghị trình Giám đốc Sở ký Giấy phép】/【đủ điều kiện, đề nghị trình UBND tỉnh (PANM/thu hồi)】/【chưa đủ điều kiện, đề nghị ban hành văn bản trả lại hồ sơ】/【đề nghị ban hành văn bản liên ngành gửi 【Sở…】】
+**Kết luận của chuyên viên:** 【đủ điều kiện, đề nghị trình Giám đốc Sở ký Giấy phép / Quyết định phê duyệt PANM / Quyết định thu hồi】/【đủ điều kiện, đề nghị trình UBND tỉnh (thu hồi giấy phép GP-UBND)】/【chưa đủ điều kiện, đề nghị ban hành văn bản trả lại hồ sơ】/【đề nghị ban hành văn bản liên ngành gửi 【Sở…】】
 
 **Nội dung còn treo và hướng xử lý (nếu có):** 【…】
 

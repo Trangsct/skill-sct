@@ -11,17 +11,17 @@
 | # | Nội dung | Căn cứ | Ghi chú tại Lào Cai |
 |---|---|---|---|
 | 1 | **Cấp, cấp lại, cấp điều chỉnh Giấy phép sử dụng VLNCN** cho tổ chức, DN trên địa bàn | điểm a khoản 3 Điều 4 TT 23/2024 (bản thay bởi k1 Đ1 **TT 26/2026**) | Đến 19/8/2026: Chủ tịch UBND tỉnh ký **GP-UBND**; SCT thẩm định, trình. ⭐ **Từ 20/8/2026: đã ỦY QUYỀN GĐ SCT** (QĐ 2867/QĐ-UBND ngày 17/8/2026, đến hết 28/02/2027 — mục A-bis) — GĐ SCT ký, dùng văn bản/con dấu SCT. TRỪ: đối tượng của Cục KTAT&MTCN và khối BQP |
-| 2 | **Cấp, cấp điều chỉnh GCN đủ điều kiện sản xuất tiền chất thuốc nổ** | điểm b khoản 3 Điều 4 TT 23/2024 (TT 26/2026); k2 Đ23 NĐ 146/2025 | ⭐ **Sở Công Thương là cơ quan tiếp nhận hồ sơ** — **QĐ 2272/QĐ-UBND ngày 29/6/2026** (hiệu lực 01/7/2026); SCT chủ trì, phối hợp **Công an tỉnh** thẩm định ANTT + PCCC (Đ2). Chưa phát sinh hồ sơ |
-| 3 | **Cấp, cấp lại Giấy phép kinh doanh VLNCN** | điểm c khoản 3 Điều 4 TT 23/2024 (TT 26/2026) | ⚠ MỚI so với bản 2024–2025. Điều kiện: DN nhà nước hoặc DN do DNNN nắm 100% vốn, **được Bộ trưởng BCT, BQP hoặc BCA giao nhiệm vụ** (điểm a k3 Đ34 — sửa bởi Luật 118/2025) |
-| 4 | **Cấp Giấy phép xuất khẩu, nhập khẩu VLNCN** | điểm d khoản 3 Điều 4 TT 23/2024 (TT 26/2026) | Hiệu lực thẩm quyền này **từ 01/7/2026** (k2 Đ27 TT 26/2026) |
-| 5 | **Tiếp nhận, phê duyệt nhiệm vụ nghiên cứu, phát triển, thử nghiệm sản phẩm VLN** không sử dụng NSNN | k2 Đ1 TT 26/2026 (thay Đ6 TT 23/2024) | Bổ sung hồ sơ 05 ngày làm việc; phê duyệt trong **30 ngày làm việc**; Mẫu 01–04 Phụ lục V mới |
+| 2 | **Cấp, cấp điều chỉnh GCN đủ điều kiện sản xuất tiền chất thuốc nổ** | điểm b khoản 3 Điều 4 TT 23/2024 (TT 26/2026); k2 Đ23 NĐ 146/2025 | ⭐ **Sở Công Thương là cơ quan tiếp nhận hồ sơ** — **QĐ 2272/QĐ-UBND ngày 29/6/2026** (hiệu lực 01/7/2026); SCT chủ trì, phối hợp **Công an tỉnh** thẩm định ANTT + PCCC (Đ2). Chưa phát sinh hồ sơ. ✅ **Từ 03/12/2026 đã ủy quyền GĐ SCT — QĐ 4514/QĐ-UBND, Phụ lục II số 17, đến hết 31/12/2030** |
+| 3 | **Cấp, cấp lại Giấy phép kinh doanh VLNCN** | điểm c khoản 3 Điều 4 TT 23/2024 (TT 26/2026) | ⚠ MỚI so với bản 2024–2025. Điều kiện: DN nhà nước hoặc DN do DNNN nắm 100% vốn, **được Bộ trưởng BCT, BQP hoặc BCA giao nhiệm vụ** (điểm a k3 Đ34 — sửa bởi Luật 118/2025). ✅ **Từ 03/12/2026 đã ủy quyền GĐ SCT — QĐ 4514/QĐ-UBND, Phụ lục II số 16, đến hết 31/12/2030** |
+| 4 | **Cấp Giấy phép xuất khẩu, nhập khẩu VLNCN** | điểm d khoản 3 Điều 4 TT 23/2024 (TT 26/2026) | Hiệu lực thẩm quyền này **từ 01/7/2026** (k2 Đ27 TT 26/2026). ✅ **Từ 03/12/2026 đã ủy quyền GĐ SCT — QĐ 4514/QĐ-UBND, Phụ lục II số 15, đến hết 28/02/2027** |
+| 5 | **Tiếp nhận, phê duyệt nhiệm vụ nghiên cứu, phát triển, thử nghiệm sản phẩm VLN** không sử dụng NSNN | k2 Đ1 TT 26/2026 (thay Đ6 TT 23/2024) | Bổ sung hồ sơ 05 ngày làm việc; phê duyệt trong **30 ngày làm việc**; Mẫu 01–04 Phụ lục V mới. ✅ **Từ 03/12/2026 đã ủy quyền GĐ SCT — QĐ 4514/QĐ-UBND, Phụ lục II số 18, đến hết 31/12/2030** |
 | 6 | **Huấn luyện, kiểm tra, cấp, cấp lại GCN huấn luyện KTAT VLNCN** | k1 Đ24 NĐ 146/2025 (thay cho k1 Đ6, Đ9, điểm b k1 Đ18 NĐ 181/2024) | Đã **ủy quyền Giám đốc SCT** — QĐ 1883/QĐ-UBND ngày 06/11/2025, đến hết 28/02/2027. TTHC 2.000229, 2.000210. Từ **20/8/2026** xem thêm **QĐ 2867/QĐ-UBND ngày 17/8/2026** (mục A-bis dưới) |
 | 7 | **Cấp GCN huấn luyện KTAT tiền chất thuốc nổ** | Điều 11 NĐ 181/2024 (cơ quan chuyên môn thuộc UBND cấp tỉnh) | = Sở Công Thương, trừ khối BQP |
-| 8 | **Ban hành văn bản đề nghị cấp Giấy phép dịch vụ nổ mìn** | (i) thềm lục địa / toàn quốc: k1 Đ23 NĐ 146/2025; (ii) **tại địa phương trong 01 tỉnh: điểm b k4 Đ40** (sửa bởi điểm b k7 Đ9 Luật 118/2025) | ⚠ Trường hợp (ii) là **quy định mới có hiệu lực 01/7/2026**. Cục KTAT&MTCN vẫn là cơ quan CẤP phép cả 3 hình thức; UBND tỉnh chỉ ra **văn bản đề nghị** |
+| 8 | **Ban hành văn bản đề nghị cấp Giấy phép dịch vụ nổ mìn** | (i) thềm lục địa / toàn quốc: k1 Đ23 NĐ 146/2025; (ii) **tại địa phương trong 01 tỉnh: điểm b k4 Đ40** (sửa bởi điểm b k7 Đ9 Luật 118/2025) | ⚠ Trường hợp (ii) là **quy định mới có hiệu lực 01/7/2026**. Cục KTAT&MTCN vẫn là cơ quan CẤP phép cả 3 hình thức; UBND tỉnh chỉ ra **văn bản đề nghị**. ✅ **Từ 03/12/2026 đã ủy quyền GĐ SCT — QĐ 4514/QĐ-UBND, Phụ lục I số 30 (trường hợp (ii) tại địa phương), đến hết 31/12/2030** — Sở ban hành văn bản đề nghị |
 | 9 | **Quy định cơ quan có thẩm quyền tiếp nhận hồ sơ** GCN đủ điều kiện sản xuất TCTN và **Hệ thống thông tin giải quyết TTHC của tỉnh** là nơi nộp | k2 Đ23 NĐ 146/2025 + **k5 Đ44** (sửa bởi k8 Đ9 Luật 118/2025) | ✅ **ĐÃ THỰC HIỆN — QĐ 2272/QĐ-UBND ngày 29/6/2026** (hiệu lực 01/7/2026, PCT Nguyễn Thành Sinh ký): Điều 1 quy định **Sở Công Thương tỉnh Lào Cai là cơ quan tiếp nhận hồ sơ** cấp, cấp lại, cấp điều chỉnh; Điều 2 phân trách nhiệm SCT (chủ trì thẩm định, trình) – Công an tỉnh (phối hợp ANTT, PCCC) – các sở ngành – UBND cấp xã nơi có cơ sở. Toàn văn: `van-ban-goc/2026.06.29-2272.QD.UBND-...pdf` |
-| 10 | **Phê duyệt Phương án nổ mìn + văn bản đồng ý** khi nổ mìn tại khu vực có công trình, đối tượng cần bảo vệ | điểm d k2 Đ38; điểm d k1 Đ39 | UBND tỉnh vừa là *cơ quan cấp GP sử dụng* (phê duyệt PANM) vừa là *cơ quan đồng ý bằng văn bản* → thực tiễn Lào Cai gộp 01 Quyết định (mẫu 11) |
+| 10 | **Phê duyệt Phương án nổ mìn + văn bản đồng ý** khi nổ mìn tại khu vực có công trình, đối tượng cần bảo vệ | điểm d k2 Đ38; điểm d k1 Đ39 | UBND tỉnh vừa là *cơ quan cấp GP sử dụng* (phê duyệt PANM) vừa là *cơ quan đồng ý bằng văn bản* → đến 02/12/2026 Chủ tịch UBND tỉnh ký 01 Quyết định (lịch sử). ✅ **Từ 03/12/2026 đã ủy quyền GĐ SCT — QĐ 4514/QĐ-UBND, Phụ lục I số 32, đến hết 31/12/2030** — GĐ Sở phê duyệt PANM và có văn bản đồng ý, xác nhận (mẫu 10 đổi chủ thể; mục A-quater) |
 
-**Thu hồi:** cơ quan cấp = cơ quan thu hồi (Đ17 NĐ 181/2024, Mẫu 05). Các trường hợp thu hồi: khoản 5 Điều 9 + Điều 10 VBHN 78.
+**Thu hồi:** cơ quan cấp = cơ quan thu hồi (Đ17 NĐ 181/2024, Mẫu 05). ✅ Từ 03/12/2026 GĐ Sở thu hồi giấy phép do GĐ Sở cấp theo ủy quyền (QĐ 4514/QĐ-UBND, Phụ lục I số 29); giấy phép `/GP-UBND` vẫn trình Chủ tịch UBND tỉnh thu hồi. Các trường hợp thu hồi: khoản 5 Điều 9 + Điều 10 VBHN 78.
 
 ---
 
@@ -42,14 +42,14 @@ Bản ký thật: `van-ban-goc/2026.08.17-2867.QD.UBND-Uy-quyen-GD-SCT-linh-vuc-
 
 **Hệ quả nghiệp vụ từ 20/8/2026:**
 - **GP sử dụng VLNCN (cấp/cấp lại/cấp điều chỉnh) do GĐ SCT ký**, dùng hình thức văn bản, con dấu của SCT — không còn trình Chủ tịch UBND tỉnh ký `/GP-UBND` (hồ sơ đã tiếp nhận đang xử lý dở: rà điều khoản chuyển tiếp/xin ý kiến lãnh đạo Sở; ký hiệu GP theo mẫu mới của Sở — **chưa có tiền lệ, cập nhật khi có GP đầu tiên**).
-- ⚠ **Thu hồi GP — ĐIỂM HỞ.** Phụ lục chỉ có "cấp, cấp lại, cấp điều chỉnh"; **không có "thu hồi"**. Khoản 1 Điều 17 NĐ 181/2024 quy định cơ quan cấp là cơ quan thu hồi, nhưng đây là nhiệm vụ của UBND tỉnh chưa được liệt kê trong danh mục ủy quyền. **Xử lý an toàn:** GP `/GP-UBND` cấp đến 19/8/2026 → thu hồi trình Chủ tịch UBND tỉnh (khuôn cũ); GP do GĐ SCT ký từ 20/8/2026 → xin ý kiến Lãnh đạo Sở, mặc định vẫn trình UBND tỉnh cho đến khi có ủy quyền bổ sung. Chi tiết + cách viết: mẫu 05.
-- ⚠ **Ba nhiệm vụ nên kiến nghị bổ sung vào QĐ ủy quyền giai đoạn sau:** (1) **thu hồi** GP sử dụng VLNCN (Đ17 NĐ 181/2024); (2) **tiếp nhận thông báo gửi kho bảo quản VLNCN** của tổ chức, DN dịch vụ nổ mìn (điểm b k2 Đ40, mới từ 01/7/2026 — A7); (3) **văn bản đề nghị cấp GP dịch vụ nổ mìn tại địa phương** (điểm b k4 Đ40 — A8). Gộp vào tờ trình xin ủy quyền giai đoạn sau 28/02/2027, trình trước quý IV/2026.
+- ✅ **Thu hồi GP — đã xử lý tại QĐ 4514/QĐ-UBND ngày 03/12/2026** (Phụ lục I số 29): GĐ Sở thu hồi giấy phép `/GP-SCT` do GĐ Sở cấp theo ủy quyền, bằng Quyết định của Sở. Giấy phép `/GP-UBND` cấp đến 19/8/2026: thu hồi vẫn trình Chủ tịch UBND tỉnh (QĐ 4514 chỉ ghi giấy phép "do Giám đốc Sở Công Thương cấp theo ủy quyền"). Lịch sử 20/8–02/12/2026: Phụ lục QĐ 2867 không có "thu hồi", mọi hồ sơ thu hồi trình UBND tỉnh. Cách viết: mẫu 05.
+- ✅ **Ba nhiệm vụ đã kiến nghị bổ sung — đều đã có trong QĐ 4514/QĐ-UBND ngày 03/12/2026:** (1) thu hồi GP sử dụng VLNCN (Phụ lục I số 29); (2) tiếp nhận thông báo gửi kho bảo quản VLNCN của tổ chức, DN dịch vụ nổ mìn (số 31); (3) văn bản đề nghị cấp GP dịch vụ nổ mìn tại địa phương (số 30). Việc còn lại trước 28/02/2027: trình gia hạn hoặc thay thế QĐ 2867 (cấp GP sử dụng), QĐ 1883 (huấn luyện) và dòng GP XNK VLNCN của QĐ 4514.
 - ⚠ **Phụ lục thiếu dòng TTHC "cấp điều chỉnh"** dù cột nội dung nhiệm vụ có; **cột mã TTHC để trống**. Theo điểm b khoản 2 Điều 3, GĐ SCT có trách nhiệm tổ chức triển khai và công bố/sửa đổi TTHC thuộc nhiệm vụ được ủy quyền → rà, tham mưu công bố đủ 03 TTHC kèm mã.
 - ✅ **Người ký giấy phép: KT. GIÁM ĐỐC – PHÓ GIÁM ĐỐC phụ trách VLNCN, ký hiệu `/GP-SCT`** — từ **17/11/2026 PGĐ Hoàng Văn Thuân** (QĐ 7750/QĐ-SCT ngày 17/11/2026, thay QĐ 6320/QĐ-SCT ngày 06/10/2026; tiền lệ sau mốc này: 7937/GP-SCT ngày 23/11/2026); 05/10–16/11/2026 PGĐ Nguyễn Đình Chiến (lịch sử); 20/8–04/10/2026 PGĐ Hoàng Văn Thuân (tiền lệ GP Kim Thành + dự thảo Đồng Tiến 26/8/2026; khung docx trong `vi-du-thuc-te/`). Thuân vắng → PGĐ Phạm Năng Chung. Lập luận gốc giữ lại để đối chiếu:**  QĐ 2867 điểm a k2 Đ3 chỉ cấm "ủy quyền tiếp". Hai tiền lệ nội bộ khác nhau: QĐ 1883 (huấn luyện) → **GĐ Hoàng Chí Hiền ký trực tiếp**, PGĐ ký phải kèm Giấy ủy quyền công tác đích danh (GUQ 2180/GUQ-SCT ngày 21/4/2026); QĐ 1696 + QĐ 2848 (HHNH) → thực tế ký **KT. GIÁM ĐỐC — PGĐ Hoàng Văn Thuân** như phân công nội bộ. **CV 5085/SCT-VP ngày 19/8/2026 (mục A-ter dưới) giao PGĐ Thuân trực tiếp chỉ đạo, tổ chức thực hiện cả hai nhiệm vụ ủy quyền — nhưng là phân công CHỈ ĐẠO, không phải giao ký thay** → điểm treo người ký vẫn chưa chốt. Chốt với Lãnh đạo Sở trước GP đầu tiên rồi ghi lại vào mẫu 01.
 - ⚠ **Chuyển tiếp hồ sơ vắt qua mốc 20/8/2026** — QĐ 2867 không có điều khoản chuyển tiếp. Tiền lệ gần nhất: QĐ 2848/QĐ-UBND (HHNH, hiệu lực 14/8/2026) được Sở áp theo **thời điểm tiếp nhận hồ sơ** (hồ sơ nhận 29/5–13/8/2026 vẫn trình UBND tỉnh ký). Chốt một cách và ghi vào ref `02` phần đầu.
-- **Phạm vi KHÔNG ủy quyền tại QĐ 2867** (vẫn UBND tỉnh/Chủ tịch UBND tỉnh): GCN đủ điều kiện sản xuất TCTN (A2), GP kinh doanh VLNCN (A3), GP XNK VLNCN (A4), phê duyệt nhiệm vụ nghiên cứu (A5), văn bản đề nghị GP dịch vụ nổ mìn (A8), phê duyệt PANM + văn bản đồng ý điểm d k2 Đ38 (A10 — QĐ phê duyệt PANM vẫn Chủ tịch UBND tỉnh ký).
+- **Phạm vi KHÔNG có trong QĐ 2867** — từ 03/12/2026 đã ủy quyền tại **QĐ 4514/QĐ-UBND** (mục A-quater): GCN đủ điều kiện sản xuất TCTN (A2), GP kinh doanh VLNCN (A3), GP XNK VLNCN (A4), phê duyệt nhiệm vụ nghiên cứu (A5), văn bản đề nghị GP dịch vụ nổ mìn tại địa phương (A8), phê duyệt PANM + văn bản đồng ý điểm d k2 Đ38 (A10). Giai đoạn 20/8–02/12/2026 các việc này do UBND tỉnh, Chủ tịch UBND tỉnh ký (lịch sử).
 - **GCN huấn luyện KTAT VLNCN**: không nằm trong Phụ lục QĐ 2867 — tiếp tục theo **QĐ 1883/QĐ-UBND** (A6), căn cứ viện dẫn cho huấn luyện giữ nguyên.
-- Hai QĐ ủy quyền song song cùng hết hạn **28/02/2027** — theo dõi việc ban hành QĐ ủy quyền giai đoạn tiếp theo trước mốc này.
+- QĐ 1883 và QĐ 2867 cùng hết hạn **28/02/2027**; QĐ 4514 (03/12/2026) không bãi bỏ, không gia hạn hai QĐ này — theo dõi việc trình QĐ gia hạn hoặc thay thế trước mốc này.
 
 ---
 
@@ -69,6 +69,25 @@ Bản ký: `van-ban-goc/2026.08.19-5085.SCT.VP-Trien-khai-nhiem-vu-uy-quyen-VLNC
 
 ---
 
+## A-quater. QĐ 4514/QĐ-UBND ngày 03/12/2026 — ỦY QUYỀN CÁC NHIỆM VỤ VLNCN, TCTN CÒN LẠI (hiệu lực từ ngày ký)
+
+Chi tiết: reference `16`. Tóm tắt: TM. UBND tỉnh — Chủ tịch Nguyễn Tuấn Anh ký; GĐ Sở thực hiện nhân danh Sở, dùng văn bản và con dấu của Sở; hồ sơ nhận trước 03/12/2026 chưa có kết quả do Sở giải quyết tiếp, không yêu cầu nộp lại.
+
+| Phụ lục – STT | Nhiệm vụ | Thời hạn (đến hết) | Dòng mục A |
+|---|---|---|---|
+| I – 29 | Thu hồi GP sử dụng VLNCN do GĐ Sở cấp theo ủy quyền | 31/12/2030 | Thu hồi |
+| I – 30 | Văn bản đề nghị cấp GP dịch vụ nổ mìn tại địa phương | 31/12/2030 | A8 |
+| I – 31 | Tiếp nhận thông báo gửi kho bảo quản VLNCN của tổ chức, DN dịch vụ nổ mìn | 31/12/2030 | B4 |
+| I – 32 | Phê duyệt PANM; văn bản đồng ý, xác nhận nổ mìn tại khu dân cư, khu vực có công trình, đối tượng cần bảo vệ | 31/12/2030 | A10 |
+| II – 15 | Cấp GP xuất khẩu, nhập khẩu VLNCN | 28/02/2027 | A4 |
+| II – 16 | Cấp, cấp lại GP kinh doanh VLNCN | 31/12/2030 | A3 |
+| II – 17 | Cấp, cấp điều chỉnh GCN đủ điều kiện sản xuất TCTN | 31/12/2030 | A2 |
+| II – 18 | Phê duyệt nhiệm vụ nghiên cứu, phát triển, thử nghiệm sản phẩm VLNCN không dùng ngân sách | 31/12/2030 | A5 |
+
+Không có trong QĐ 4514: cấp, cấp lại, cấp điều chỉnh GP sử dụng VLNCN (vẫn QĐ 2867, đến hết 28/02/2027); GCN huấn luyện kỹ thuật an toàn VLNCN (vẫn QĐ 1883, đến hết 28/02/2027).
+
+---
+
 ## B. 6 ĐẦU MỐI TIẾP NHẬN THÔNG BÁO — SCT PHẢI MỞ SỔ THEO DÕI
 
 | # | Loại thông báo | Thời hạn | Căn cứ |
@@ -76,7 +95,7 @@ Bản ký: `van-ban-goc/2026.08.19-5085.SCT.VP-Trien-khai-nhiem-vu-uy-quyen-VLNC
 | 1 | **Thông báo sử dụng VLNCN** của tổ chức được **Bộ Công Thương, Bộ Quốc phòng** cấp GP | ≥ **10 ngày** trước khi hoạt động | điểm đ k2 Đ38; mẫu tại Phụ lục IV TT 23/2024 |
 | 2 | **Thông báo hoạt động dịch vụ nổ mìn** gửi UBND cấp tỉnh | ≥ **10 ngày** | k9 Đ40 |
 | 3 | Thông báo dịch vụ nổ mìn gửi **UBND cấp xã nơi nổ mìn** | ≥ **24 giờ** | k9 Đ40 |
-| 4 | ⚠ **MỚI — Thông báo việc GỬI KHO bảo quản VLNCN** của tổ chức, DN hoạt động dịch vụ nổ mìn: phải có **thỏa thuận bằng văn bản** và **thông báo đến UBND cấp tỉnh để theo dõi, quản lý** | trước khi gửi kho | **điểm b k2 Đ40** (sửa bởi điểm a k7 Đ9 Luật 118/2025, hiệu lực 01/7/2026) |
+| 4 | ⚠ **MỚI — Thông báo việc GỬI KHO bảo quản VLNCN** của tổ chức, DN hoạt động dịch vụ nổ mìn: phải có **thỏa thuận bằng văn bản** và **thông báo đến UBND cấp tỉnh để theo dõi, quản lý** | trước khi gửi kho | **điểm b k2 Đ40** (sửa bởi điểm a k7 Đ9 Luật 118/2025, hiệu lực 01/7/2026); **từ 03/12/2026 Sở tiếp nhận theo ủy quyền QĐ 4514/QĐ-UBND, Phụ lục I số 31** |
 | 5 | **Báo cáo đột xuất** khi xâm nhập trái phép khu vực tồn trữ, mất cắp, thất thoát, tai nạn, sự cố → gửi **Công an cấp xã và UBND cấp tỉnh** | trong **24 giờ** | k4 Đ17 TT 23/2024 (bản sửa TT 38/2025) |
 | 6 | **Văn bản phân định phạm vi** khi bên thuê thuê **tối đa 02** DN dịch vụ nổ mìn cùng một loại dịch vụ ở một khu vực — phải có **đại diện cơ quan quản lý VLNCN tại địa phương** (= SCT) tham gia | trước khi thực hiện | điểm b k3 Đ40 |
 
@@ -175,7 +194,7 @@ TT 09/2026/TT-BQP ngày 22/01/2026, **hiệu lực 22/01/2026**; hồ sơ tiếp
 
 1. **Đối tượng thuộc BQP?** → Bộ Tham mưu/TCCNQP cấp phép; Sở chỉ theo dõi + nhận thông báo 10 ngày.
 2. **Có GP hoạt động khoáng sản nhóm I do Bộ NN&MT (hoặc Bộ TN&MT cũ) cấp? Dầu khí? Nghiên cứu, thử nghiệm VLNCN?** → Cục KTAT&MTCN cấp GP sử dụng; Sở không trình UBND tỉnh.
-3. **Còn lại** → UBND tỉnh cấp, SCT thẩm định trình. Chạy **bảng tự kiểm mẫu 20** trước khi trình.
+3. **Còn lại** → thẩm quyền UBND tỉnh, đã ủy quyền GĐ SCT (QĐ 2867, QĐ 4514): SCT thẩm định, Phiếu trình Lãnh đạo Sở ký. Chạy **bảng tự kiểm mẫu 20** trước khi trình.
 4. **Nổ mìn ở khu vực có công trình, đối tượng cần bảo vệ?** → thêm quy trình PANM (ref 03) + kiểm tra hiện trường + lấy ý kiến Sở Xây dựng.
 5. **Kho cố định?** → yêu cầu văn bản nghiệm thu PCCC **hoặc** văn bản chấp thuận kết quả nghiệm thu PCCC (điểm đ k1 Đ39 bản mới) (từ 15/9/2026: biên bản nghiệm thu PCCC do chủ đầu tư tổ chức — NĐ 347/2026; không đòi văn bản chấp thuận của Công an). **Gửi kho?** → yêu cầu thỏa thuận bằng văn bản + kiểm tra đã thông báo UBND tỉnh chưa.
 6. **Vận chuyển?** → hướng dẫn DN sang **PC06 Công an tỉnh**, không phải SCT.

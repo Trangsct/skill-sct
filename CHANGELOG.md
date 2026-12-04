@@ -1,3 +1,7 @@
+## 04/12/2026 (lần 3) — vbhc-vn 2.47.0: bộ biểu thanh toán kinh phí xây dựng VBQPPL; nạp Nghị quyết 01/2026/NQ-HĐND
+
+- **vbhc-vn 2.47.0**: reference `thanh-toan-kinh-phi-vbqppl.md` (mức khoán chi Nghị quyết 01/2026/NQ-HĐND, chuyển tiếp Nghị quyết 03/2023, cấu trúc bộ biểu, cách chia, người ký, lỗi đã gặp); script `build_thanh_toan_vbqppl.py` + cấu hình mẫu; bản gốc Nghị quyết 01/2026/NQ-HĐND ngày 09/02/2026 vào `van-ban-goc/` (Word, PDF, .txt).
+
 ## 04/12/2026 — Quyết định 4514/QĐ-UBND ngày 03/12/2026 ủy quyền Giám đốc Sở Công Thương: hc-sct-vn 1.18.0, sd-vlncn-sct-vn 2026.12.04, kho-vlncn-sct-vn 1.17.1, hl-vlncn-sct-vn 1.8.4, attp-sct-vn 1.13.1, sct-laocai-org-vn 2.19.0, quy-hoach-ct-vn 1.12.1
 
 - **hc-sct-vn 1.18.0**: nạp bản ký **Quyết định 4514/QĐ-UBND ngày 03/12/2026** (ủy quyền Giám đốc Sở lĩnh vực xuất nhập khẩu, thương mại quốc tế, thương mại điện tử, đa cấp, hóa chất, VLNCN và tiền chất thuốc nổ) vào `van-ban-goc/` kèm bản chữ toàn văn; **ref 24 (mới)** chính văn 5 điều, bảng 13 nhiệm vụ hóa chất được ủy quyền, danh mục đủ Phụ lục I (32), Phụ lục II (18), quan hệ với QĐ 1883, 2867, 1696, 68, 2508. Bỏ toàn bộ nội dung "đến 10/2026 chưa ủy quyền, trình Chủ tịch UBND tỉnh ký" ở SKILL.md, ref 01 mục 4, ref 04, 05, 14, 16, 18, 23, `mau-ho-so/00`: từ 03/12/2026 Giám đốc Sở là chủ thể ban hành GCN, giấy phép, văn bản trả lời không cấp, công văn lấy ý kiến tỉnh khác; hồ sơ nhận trước 03/12/2026 do Sở giải quyết tiếp.

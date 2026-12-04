@@ -1,0 +1,233 @@
+{
+ "van_ban": "Quyết định số …/2026/QĐ‑UBND ngày …/…/2026 của Ủy ban nhân dân tỉnh Lào Cai ban hành … (ghi đúng số, ngày, trích yếu từ bản gốc)",
+ "ngay": "Lào Cai, ngày      tháng 12 năm 2026",
+ "loai_xay_dung": "moi",
+ "nguoi": [
+  {
+   "ten": "Nguyễn Văn A",
+   "chuc": "Phó Giám đốc Sở",
+   "nhom": "ld"
+  },
+  {
+   "ten": "Trần Văn B",
+   "chuc": "Phó Giám đốc Sở",
+   "nhom": "ld"
+  },
+  {
+   "ten": "Lê Thị C",
+   "chuc": "Trưởng phòng Quản lý công nghiệp",
+   "nhom": "cv"
+  },
+  {
+   "ten": "Phạm Văn D",
+   "chuc": "Phó Trưởng phòng Quản lý công nghiệp",
+   "nhom": "cv"
+  },
+  {
+   "ten": "Hoàng Văn E",
+   "chuc": "Chuyên viên Phòng Quản lý công nghiệp",
+   "nhom": "cv"
+  },
+  {
+   "ten": "Vũ Văn G",
+   "chuc": "Chuyên viên Phòng Quản lý công nghiệp",
+   "nhom": "cv"
+  },
+  {
+   "ten": "Đỗ Văn H",
+   "chuc": "Chuyên viên Văn phòng Sở",
+   "nhom": "cv"
+  }
+ ],
+ "ky_ds": [
+  [
+   "Người lập",
+   "Hoàng Văn E"
+  ],
+  [
+   "Trưởng phòng",
+   "Trưởng phòng (người ký hiện nay)"
+  ],
+  [
+   "Kế toán trưởng",
+   "Kế toán trưởng (họ tên)"
+  ],
+  [
+   "Thủ trưởng đơn vị",
+   "Giám đốc Sở (họ tên)"
+  ]
+ ],
+ "ky_bang_ke": [
+  [
+   "Người lập",
+   "Hoàng Văn E"
+  ],
+  [
+   "Lãnh đạo phòng duyệt",
+   "Trưởng phòng (người ký hiện nay)"
+  ],
+  [
+   "Lãnh đạo Sở duyệt",
+   "Phó Giám đốc phụ trách Phòng (họ tên)"
+  ]
+ ],
+ "muc": [
+  {
+   "ma": "SS",
+   "tong": 4000000,
+   "ld": 0,
+   "ten_bk": "Chi xây dựng bản so sánh, thuyết minh nội dung dự thảo Quy chế",
+   "ten_ds": "Bản so sánh, thuyết minh nội dung dự thảo Quy chế"
+  },
+  {
+   "ma": "VB",
+   "tong": 8000000,
+   "ld": 2200000,
+   "ten_bk": "Chi lấy ý kiến tham gia bằng văn bản của các cơ quan, tổ chức ngoài cơ quan chủ trì soạn thảo, trong đó lấy ý kiến của 04 cơ quan bắt buộc gồm Sở Tài chính, Sở Nội vụ, Sở Tư pháp, Sở Khoa học và Công nghệ (Văn bản số …/SCT-CN ngày …)",
+   "ten_ds": "Lấy ý kiến bằng văn bản"
+  },
+  {
+   "ma": "GY",
+   "tong": 2400000,
+   "ld": 0,
+   "ten_bk": "Chi xây dựng bản tổng hợp, tiếp thu, giải trình ý kiến góp ý",
+   "ten_ds": "Bản tổng hợp, tiếp thu, giải trình ý kiến tham gia của các sở, ban, ngành, đơn vị có liên quan"
+  },
+  {
+   "ma": "TD",
+   "tong": 1600000,
+   "ld": 0,
+   "ten_bk": "Chi xây dựng bản tổng hợp, tiếp thu, giải trình ý kiến thẩm định (Báo cáo số …/BC-SCT ngày …)",
+   "ten_ds": "Báo cáo tiếp thu, giải trình ý kiến thẩm định của Sở Tư pháp"
+  },
+  {
+   "ma": "TT",
+   "tong": 9600000,
+   "ld": 3400000,
+   "ten_bk": "Chi xây dựng Tờ trình (Tờ trình số …/TTr-SCT ngày …)",
+   "ten_ds": "Tờ trình"
+  },
+  {
+   "ma": "DT",
+   "tong": 10000000,
+   "ld": 3400000,
+   "ten_bk": "Chi xây dựng dự thảo văn bản quy phạm pháp luật",
+   "ten_ds": "Dự thảo"
+  },
+  {
+   "ma": "CL_DC",
+   "tong": 4600000,
+   "ld": 2000000,
+   "ten_bk": "Chỉnh lý dự thảo đề cương 04 lần",
+   "ten_ds": "Chỉnh lý dự thảo đề cương 04 lần"
+  },
+  {
+   "ma": "CL_TT",
+   "tong": 6700000,
+   "ld": 2600000,
+   "ten_bk": "Chỉnh lý Tờ trình 04 lần",
+   "ten_ds": "Chỉnh lý Tờ trình 04 lần"
+  },
+  {
+   "ma": "CL_VB",
+   "tong": 6700000,
+   "ld": 2600000,
+   "ten_bk": "Chỉnh lý dự thảo Quy chế 04 lần",
+   "ten_ds": "Chỉnh lý dự thảo Quy chế 04 lần"
+  }
+ ],
+ "tep_bang_ke": "1-BẢNG KÊ CHI TIẾT QĐ XX.docx",
+ "bang_ke": [
+  {
+   "muc": "SS"
+  },
+  {
+   "muc": "VB"
+  },
+  {
+   "muc": "GY"
+  },
+  {
+   "muc": "TD"
+  },
+  {
+   "muc": "TT"
+  },
+  {
+   "muc": "DT"
+  },
+  {
+   "ten": "Chi chỉnh lý hoàn thiện đề cương, Tờ trình, dự thảo Quy chế (04 lần)",
+   "nhom": [
+    "CL_DC",
+    "CL_TT",
+    "CL_VB"
+   ]
+  }
+ ],
+ "danh_sach": [
+  {
+   "tep": "2-DS LĨNH TIỀN ĐỀ CƯƠNG DỰ THẢO QĐ XX.docx",
+   "tieu_de": "Lĩnh tiền xây dựng đề cương chi tiết, dự thảo Quy chế phục vụ xây dựng <tên văn bản>",
+   "muc": [
+    "DT"
+   ]
+  },
+  {
+   "tep": "3-DS LĨNH TIỀN DỰ THẢO TỜ TRÌNH QĐ XX.docx",
+   "tieu_de": "Lĩnh tiền xây dựng Tờ trình đề nghị ban hành <tên văn bản>",
+   "muc": [
+    "TT"
+   ]
+  },
+  {
+   "tep": "4-DS LĨNH TIỀN TIẾP THU Ý KIẾN THAM GIA VÀ THẨM ĐỊNH QĐ XX.docx",
+   "tieu_de": "Lĩnh tiền xây dựng bản so sánh, thuyết minh, bản tổng hợp, tiếp thu, giải trình ý kiến tham gia và ý kiến thẩm định phục vụ xây dựng <tên văn bản>",
+   "muc": [
+    "SS",
+    "GY",
+    "TD"
+   ]
+  },
+  {
+   "tep": "5-DS LĨNH TIỀN THAM GIA Ý KIẾN QĐ XX.docx",
+   "tieu_de": "Lĩnh tiền lấy ý kiến tham gia bằng văn bản của các cơ quan, tổ chức phục vụ xây dựng <tên văn bản>",
+   "muc": [
+    "VB"
+   ]
+  },
+  {
+   "tep": "6-DS LĨNH TIỀN CHỈNH LÝ ĐỀ CƯƠNG TỜ TRÌNH VÀ QUY CHẾ QĐ XX.docx",
+   "tieu_de": "Lĩnh tiền chỉnh lý đề cương, Tờ trình, dự thảo Quy chế phục vụ xây dựng <tên văn bản>",
+   "muc": [
+    "CL_DC",
+    "CL_TT",
+    "CL_VB"
+   ]
+  }
+ ],
+ "tep_tong_hop": "Tổng hợp kinh phí xây dựng VBQPPL năm 2026 (QĐ XX).xlsx",
+ "san_pham": {
+  "TT": "Tờ trình (Tờ trình số …/TTr-SCT ngày …)",
+  "DT": "Dự thảo văn bản quy phạm pháp luật",
+  "SS": "Bản so sánh, thuyết minh nội dung dự thảo văn bản",
+  "VB": "Văn bản tham gia ý kiến (…)",
+  "GY": "Bản tổng hợp, tiếp thu, giải trình ý kiến góp ý",
+  "TD": "Bản tổng hợp, tiếp thu giải trình ý kiến thẩm định (Báo cáo số …)"
+ },
+ "tong_hop_gop": {
+  "DT": [
+   "DT",
+   "CL_DC",
+   "CL_TT",
+   "CL_VB"
+  ]
+ },
+ "_huong_dan": [
+  "Tên người là giả định; thay bằng tổ soạn thảo theo quyết định thành lập Tổ (đọc từ bản gốc).",
+  "nhom: ld = lãnh đạo Sở trong Tổ; cv = các thành viên còn lại. muc[].ld = phần lãnh đạo Sở của mục đó (0 nếu không có).",
+  "Muốn tự chia một mục: thêm \"chia\": {\"<tên>\": số tiền, …} vào mục đó (phải cộng đúng tổng).",
+  "loai_xay_dung: moi | sua_doi | bai_bo (cột đặt số tiền trong bảng tổng hợp).",
+  "Mức chi: reference/thanh-toan-kinh-phi-vbqppl.md mục 2 (Nghị quyết 01/2026/NQ-HĐND, cột Quyết định UBND tỉnh)."
+ ]
+}

@@ -324,7 +324,7 @@ NĐ 83/2009,NĐ,2,2,sd-vlncn-sct-vn;tkm-sct-vn,,,,,,,
 NĐ 112/2006,NĐ,1,2,tkm-sct-vn,,,,,,,
 NĐ 16/2005,NĐ,1,3,tkm-sct-vn,,,,,,,
 NĐ 2/2003,NĐ,1,1,pccc-sct-vn,,,,,,,
-TT 1/2026,TT,1,35,hc-sct-vn,kccn-sct-vn,,,,,,
+TT 1/2026,TT,1,35,hc-sct-vn,kccn-sct-vn;vbhc-vn,,,,,,
 TT 10/2026,TT,2,4,attp-sct-vn;qlks-sct-vn,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn,,,,,,
 TT 11/2026,TT,3,29,attp-sct-vn;bvmt-sct-vn;qlks-sct-vn,bvmt-sct-vn;qlks-sct-vn;xd-sct-vn,,,,,,
 TT 13/2026,TT,1,1,kccn-sct-vn,bvmt-sct-vn;hc-sct-vn;qlks-sct-vn,30/9/2026,,,,,chưa đối chiếu bản gốc; dẫn tại 4368/QĐ-UBND (văn bản ghi nhầm cơ quan ban hành)
@@ -639,9 +639,9 @@ QĐ 2054/QĐ-BCT,QĐ,1,1,hc-sct-vn,,,,,,,
 QĐ 2031/QĐ-UBND,QĐ,1,4,kccn-sct-vn,,10/06/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16432182&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định của UBND tỉnh về việc Phân công trách nhiệm giữa cơ quan quản lý khu chức năng 
 QĐ 2030/QĐ-UBND,QĐ,1,1,kccn-sct-vn,dacn-sct-vn;hc-sct-vn;kccn-sct-vn;quy-hoach-ct-vn,10/06/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16427324&t=0&hxl=; chưa kiểm ngày hiệu lực; QĐ thành lập Ban Chỉ đạo phát triển các Khu công nghiệp Phú Xuân, Phú Xuân 1, Thống Nhất v"
 QĐ 2029/QĐ-UBND,QĐ,1,6,kccn-sct-vn,kccn-sct-vn,10/06/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=16427377&t=0&hxl=; chưa kiểm ngày hiệu lực; Quyết định thành lập Ban Chỉ đạo phát triển các Khu công nghiệp Võ Lao, Bản Qua, tỉnh Lào "
-QĐ 1/2026/QĐ-UBND,QĐ,1,2,sct-laocai-org-vn,kccn-sct-vn,01/01/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=10807671&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy định một số nội dung về quản lý tổ chức và cán bộ, công chức, viên"
+QĐ 1/2026/QĐ-UBND,QĐ,1,2,sct-laocai-org-vn,kccn-sct-vn;vbhc-vn,01/01/2026,,,,,"nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=10807671&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Ban hành Quy định một số nội dung về quản lý tổ chức và cán bộ, công chức, viên"
 QĐ 11/2026/QĐ-UBND,QĐ,7,34,dacn-sct-vn;kccn-sct-vn;kho-vlncn-sct-vn;pccc-sct-vn;tkm-sct-vn;xd-sct-vn;xp-sct-vn,bvmt-sct-vn;qlks-sct-vn;xd-sct-vn,29/01/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11280721&t=0&hxl=; chưa kiểm ngày hiệu lực; Ban hành Quy định một số nội dung về quản lý đầu tư và xây dựng trên địa bàn tỉnh Lào Cai
-QĐ 16/2026/QĐ-UBND,QĐ,6,46,bvmt-sct-vn;cong-ty-tay-bac-vn;dacn-sct-vn;ho-so-sct-vn;kccn-sct-vn;pccc-sct-vn,kccn-sct-vn,25/02/2026,,,,,Quy chế quản lý CCN Lào Cai; ngày ban hành theo Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11914405&t=0&hxl=
+QĐ 16/2026/QĐ-UBND,QĐ,7,47,bvmt-sct-vn;cong-ty-tay-bac-vn;dacn-sct-vn;ho-so-sct-vn;kccn-sct-vn;pccc-sct-vn;vbhc-vn,kccn-sct-vn,25/02/2026,,,,,Quy chế quản lý CCN Lào Cai; ngày ban hành theo Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=11914405&t=0&hxl=
 QĐ 20/2026/QĐ-UBND,QĐ,1,6,bvmt-sct-vn,,08/04/2026,,,,,nguồn Data360X https://egov1.laocai.gov.vn/document/xem-den-xem?documentId=13486044&t=0&hxl=; chưa kiểm ngày hiệu lực; QUYẾT ĐỊNH Quy định một số nội dung về bảo vệ môi trường trên địa bàn tỉnh Lào Cai
 QĐ 21/2026/QĐ-TTG,QĐ,4,14,dacn-sct-vn;kccn-sct-vn;qlks-sct-vn;quy-hoach-ct-vn,bvmt-sct-vn;pccc-sct-vn;qlks-sct-vn,30/4/2026,01/7/2026,,,,"Danh mục 10 nhóm công nghệ + 30 sản phẩm công nghệ chiến lược (SP 25 chế biến sâu khoáng sản, đất hiếm) — dacn-sct-vn ref 11"
 QĐ 23/2026/QĐ-TTG,QĐ,1,1,kccn-sct-vn,bvmt-sct-vn;kccn-sct-vn;qlks-sct-vn,,,,,,
@@ -992,7 +992,9 @@ QĐ 960/QĐ-UBND,QĐ,1,1,sd-vlncn-sct-vn,,,,,,,
 QĐ 978/QĐ-UBND,QĐ,1,1,dacn-sct-vn,,,,,,,
 QĐ 994/QĐ-BCT,QĐ,1,1,ho-so-sct-vn,,,,,,,
 QĐ 995/QĐ-TTG,QĐ,1,8,quy-hoach-ct-vn,,,,,,,
+NQ 1/2026/NQ-HĐND,NQ,1,3,vbhc-vn,kccn-sct-vn;vbhc-vn,,,,,,
 NQ 12/2026/NQ-HĐND,NQ,1,9,bvmt-sct-vn,bvmt-sct-vn;kccn-sct-vn,,,,,,
+NQ 14/2026/NQ-HĐND,NQ,1,1,vbhc-vn,bvmt-sct-vn;hnh-sct-vn;kccn-sct-vn;xd-sct-vn,,,,,,
 NQ 15/2026/NQ-CP,NQ,1,8,attp-sct-vn,attp-sct-vn;bvmt-sct-vn;hnh-sct-vn;kccn-sct-vn,06/04/2026,06/04/2026,,,,Tạm ngưng NĐ 46/2026 (ATTP); hiệu lực máy trích từ 2026.04.06 15.2026.NQ.CP Nghị quyết tạm ngưng NĐ 46.2026 và NQ 66.13.2026.txt
 NQ 17/2026/NQ-CP,NQ,1,1,qlks-sct-vn,bvmt-sct-vn;qlks-sct-vn,,,,,,
 NQ 18/2026/NQ-CP,NQ,1,2,xd-sct-vn,hnh-sct-vn;xd-sct-vn,,,,,,
@@ -1018,10 +1020,11 @@ NQ 66.10/2025/NQ-CP,NQ,1,1,kccn-sct-vn,,,,,,,
 NQ 66.3/2025/NQ-CP,NQ,1,7,dat-dai-sct-vn,dat-dai-sct-vn,15/9/2025,15/9/2025 → 28/02/2027,,,,Tháo gỡ vướng mắc khi quy hoạch sử dụng đất quốc gia chưa điều chỉnh; k2 Đ2 căn cứ thu hồi đất
 NQ 66.4/2025/NQ-CP,NQ,1,5,qlks-sct-vn,,,,,,,
 NQ 2/2024/NQ-HĐTP,NQ,1,1,pccc-sct-vn,,,,,,,
+NQ 3/2023/NQ-HĐND,NQ,1,1,vbhc-vn,,,,,,,
 NQ 16/2019/NQ-HĐND,NQ,1,1,xp-sct-vn,,,,,,,
 NQ 19/2019/NQ-HĐND,NQ,1,1,dat-dai-sct-vn,,,,,,,
 NQ 13/2017/NQ-HĐND,NQ,1,1,xp-sct-vn,,17/7/2017,,NQ 16/2019/NQ-HĐND,NQ 40/2026/NQ-HĐND (bãi bỏ từ 01/11/2026),,HĐND tỉnh Lào Cai — mức chi quản lý nhà nước về thi hành pháp luật XLVPHC; hết hiệu lực 01/11/2026 theo k2 Đ4 NQ 40/2026/NQ-HĐND
-NQ 1/NQ-CP,NQ,2,9,bpb-sct-vn;dacn-sct-vn,,,,,,,
+NQ 1/NQ-CP,NQ,2,9,bpb-sct-vn;dacn-sct-vn,vbhc-vn,,,,,,
 NQ 109/NQ-CP,NQ,1,2,dacn-sct-vn,,,,,,,
 NQ 110/NQ-CP,NQ,2,2,qlks-sct-vn;quy-hoach-ct-vn,,,,,,,
 NQ 111/NQ-CP,NQ,1,5,ho-so-sct-vn,,,,,,,

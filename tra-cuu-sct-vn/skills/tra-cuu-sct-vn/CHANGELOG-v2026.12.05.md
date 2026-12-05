@@ -1,3 +1,7 @@
+# CHANGELOG — tra-cuu-sct-vn v1.1.1 (05/12/2026)
+
+- Quy trình soạn văn bản bước 4: `kiem_tra_du_kien` có thêm `ngay_ky` (máy chủ 1.4.0), soát hiệu lực văn bản quy phạm tại ngày ký; cách xử lý từng loại cảnh báo.
+
 # CHANGELOG — tra-cuu-sct-vn v1.1.0 (05/12/2026)
 
 - Máy chủ tra cứu lên 20 công cụ (bản 1.3.0): thêm `so_nhiem_vu` (việc quá hạn, đến hạn trong Sổ nhiệm vụ của Phòng, theo người,

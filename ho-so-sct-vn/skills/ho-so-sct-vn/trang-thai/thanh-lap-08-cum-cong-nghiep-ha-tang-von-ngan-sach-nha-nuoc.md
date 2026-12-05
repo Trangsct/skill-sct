@@ -24,6 +24,7 @@ Plugin liên quan: kccn-sct-vn
 | 695/BC-UBND | 26/11/2026 | UBND xã Văn Chấn | Báo cáo đầu tư thành lập CCN Sơn Thịnh lần 2, thay 542/BC-UBND ngày 10/10/2026 (sổ egov1 ghi 695/BC-BC-UBND) | kho riêng tư theo-doi/2026/695_BC-BC-UBND.md |
 | 1998/UBND-KTHT | 27/11/2026 | UBND xã Trấn Yên | Bổ sung, giải trình hồ sơ CCN Báo Đáp theo 7914/BC-SCT: 40 ha cập nhật quy hoạch tại QĐ 1515/QĐ-UBND ngày 29/9/2026; tổng mức 461.963 triệu đồng; khoảng 24 hộ chưa bồi thường | kho riêng tư theo-doi/yeu-cau/2026-11-30_1845/1998_UBND-KTHT.md |
 | 533/TTr-UBND | 27/11/2026 | UBND xã Yên Bình | Đề nghị thẩm định, trình thành lập CCN Thịnh Hưng khoảng 75 ha; 01 doanh nghiệp đăng ký CĐT (Công ty TNHH Hoàng Gia Yên Bái) | kho riêng tư theo-doi/yeu-cau/2026-11-30_1845/533_TTR-UBND.md |
+| 1978/VPUBND-KT | 04/12/2026 | Văn phòng UBND tỉnh | Bổ sung, làm rõ nội dung thành lập các cụm công nghiệp; trình UBND tỉnh trước 06/12/2026 | kho-van-ban-sct theo-doi/2026/1978_VPUBND-KT.pdf |
 
 ## Bước đã xong
 
@@ -41,7 +42,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Trình Giám đốc ký Báo cáo gộp; bổ sung ý kiến sở, ngành theo 1978/VPUBND-KT; trình UBND tỉnh
+- Tổng hợp ý kiến đồng ý/không đồng ý của 7 sở, ngành (hạn 05/12) vào Báo cáo gộp, trình UBND tỉnh trước 06/12/2026
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -60,6 +61,7 @@ Plugin liên quan: kccn-sct-vn
 - (01/12/2026) Thịnh Hưng: đất công nghiệp đề xuất 73,28% vượt ≤ 70% QCVN 01:2021/BXD; tiến độ 24 tháng và 20 tháng lệch nhau; quỹ đất chưa cho thuê của xã khoảng 46,5 ha do xã tự rà soát
 - (05/12/2026) Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An)
 - (05/12/2026) Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư
+- (05/12/2026) Bắc Văn Yên: QĐ 1637 giao tiểu dự án GPMB cho UBND xã Mậu A, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần chốt
 
 ## Quyết định của Bạn
 
@@ -74,6 +76,8 @@ Plugin liên quan: kccn-sct-vn
 - (03/12/2026) Gộp Tờ trình vào Báo cáo, Giám đốc Hoàng Chí Hiền ký một văn bản; Báo cáo thay thế Tờ trình số 7936/TTr-SCT (Bạn chốt 03/12/2026)
 - (03/12/2026) Báo cáo viết theo hướng phục vụ cuộc họp do Phó Chủ tịch UBND tỉnh chủ trì, có lợi cho Sở và các xã, dễ được thông qua; mục Đề nghị nêu nội dung đề nghị kết luận tại cuộc họp (Bạn chốt 03/12/2026)
 - (03/12/2026) Mở đầu Báo cáo chỉ dẫn Thông báo kết luận 181/TB-VPUBND, không dẫn 8854/UBND-KT (Bạn chốt 03/12/2026)
+- (05/12/2026) Giữ thời hạn hoạt động dự án hạ tầng 50 năm kể từ ngày Quyết định có hiệu lực (PGĐ Chiến đồng ý 05/12/2026, chuẩn bị giải trình: điểm h k1 Đ12 NĐ 32; đất CCN là đất SXKD phi nông nghiệp, điểm c k1 Đ172 Luật Đất đai; báo cáo đầu tư các xã dự kiến 50 năm)
+- (05/12/2026) Căn cứ dự phòng nếu Sở Tư pháp không đồng ý xã làm chủ đầu tư: QĐ 1637/QĐ-UBND ngày 12/5/2026 (NQ 395-NQ/ĐU ngày 11/5/2026) đã chuyển chủ đầu tư dự án hạ tầng CCN Yên Thế, Âu Lâu, GPMB Bắc Văn Yên về xã, phường
 
 ## Yêu cầu riêng một lần
 
@@ -119,6 +123,8 @@ Plugin liên quan: kccn-sct-vn
 - Quyết định của Bạn: Gộp Tờ trình vào Báo cáo, Giám đốc Hoàng Chí Hiền ký một văn bản; Báo cáo thay thế Tờ trình số 7936/TTr-SCT (Bạn chốt 03/12/2026); Báo cáo viết theo hướng phục vụ cuộc họp do Phó Chủ tịch UBND tỉnh chủ trì, có lợi cho Sở và các xã, dễ được thông qua; mục Đề nghị nêu nội dung đề nghị kết luận tại cuộc họp (Bạn chốt 03/12/2026); Mở đầu Báo cáo chỉ dẫn Thông báo kết luận 181/TB-VPUBND, không dẫn 8854/UBND-KT (Bạn chốt 03/12/2026)
 
 ### 05/12/2026
-- Việc đã làm: Đẩy toàn bộ tệp của chat Rà soát hồ sơ lên kho: vlncn-laocai du-thao/08-CCN-von-ngan-sach (Báo cáo gộp, Tờ trình chung, 7 Báo cáo thẩm định, 7 Tờ trình, 7 dự thảo Quyết định có bản đồ và tọa độ, bảng tọa độ 144 điểm, script; PR #405 đã gộp); hồ sơ gốc xã, phường, văn bản chỉ đạo, ý kiến sở ngành (79 tệp) vào kho tệp gốc riêng tư (PR #1 đã gộp) kèm 15 dòng sổ mới, 12 dòng bổ sung
+- Việc đã làm: Đẩy toàn bộ tệp của chat Rà soát hồ sơ lên kho: vlncn-laocai du-thao/08-CCN-von-ngan-sach (Báo cáo gộp, Tờ trình chung, 7 Báo cáo thẩm định, 7 Tờ trình, 7 dự thảo Quyết định có bản đồ và tọa độ, bảng tọa độ 144 điểm, script; PR #405 đã gộp); hồ sơ gốc xã, phường, văn bản chỉ đạo, ý kiến sở ngành (79 tệp) vào kho tệp gốc riêng tư (PR #1 đã gộp) kèm 15 dòng sổ mới, 12 dòng bổ sung; Chat 8 cụm: CV đề nghị 7 sở, ngành bổ sung ý kiến đồng ý/không đồng ý theo 1978/VPUBND-KT (04/12); trả lời PGĐ Chiến về thời hạn 50 năm và lý do xã làm chủ đầu tư (05/12); đẩy bản gốc lên kho
 - Việc còn dở: Đối chiếu 7 dự thảo Quyết định (mốc 23/11) với Báo cáo gộp 03/12 trước khi trình; Theo 1978/VPUBND-KT ngày 04/12/2026: tổng hợp ý kiến đồng ý/không đồng ý của sở, ngành; rà soát hiện trạng, sự cần thiết, tính khả thi theo điểm a khoản 4 Điều 35 NĐ 32/2024 — chưa đưa vào Báo cáo gộp
 - Câu hỏi chưa được trả lời: Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An); Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư
+- Văn bản đã xuất: 2026.12.04. CV đề nghị các sở, ngành tham gia ý kiến thành lập 07 cụm công nghiệp.docx (bản cuối)
+- Quyết định của Bạn: Giữ thời hạn hoạt động dự án hạ tầng 50 năm kể từ ngày Quyết định có hiệu lực (PGĐ Chiến đồng ý 05/12/2026, chuẩn bị giải trình: điểm h k1 Đ12 NĐ 32; đất CCN là đất SXKD phi nông nghiệp, điểm c k1 Đ172 Luật Đất đai; báo cáo đầu tư các xã dự kiến 50 năm); Căn cứ dự phòng nếu Sở Tư pháp không đồng ý xã làm chủ đầu tư: QĐ 1637/QĐ-UBND ngày 12/5/2026 (NQ 395-NQ/ĐU ngày 11/5/2026) đã chuyển chủ đầu tư dự án hạ tầng CCN Yên Thế, Âu Lâu, GPMB Bắc Văn Yên về xã, phường

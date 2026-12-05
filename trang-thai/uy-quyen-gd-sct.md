@@ -61,3 +61,6 @@ Plugin liên quan: hc-sct-vn, sd-vlncn-sct-vn, hl-vlncn-sct-vn, hnh-sct-vn, attp
 
 ### 04/12/2026
 - Việc đã làm: Nạp bản ký Quyết định 4514/QĐ-UBND ngày 03/12/2026 vào hc-sct-vn (van-ban-goc + ref 24) và cập nhật thẩm quyền, người ký, mẫu ở hc-sct-vn, sd-vlncn-sct-vn (ref 16), kho-vlncn-sct-vn, hl-vlncn-sct-vn, attp-sct-vn, sct-laocai-org-vn; thêm 2 rule check_facts
+
+### 05/12/2026
+- Việc đã làm: Lượt thử thật công cụ ghi nhật ký hồ sơ qua hàng chờ (máy chủ tra cứu 1.6.0); không đổi nội dung hồ sơ

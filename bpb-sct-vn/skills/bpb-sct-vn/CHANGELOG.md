@@ -1,3 +1,10 @@
+## 1.8.7 — 05/12/2026 — R23: số liệu cấp cho bài phát biểu chỉ gồm số trực tiếp; mẫu tài liệu số liệu apatit
+
+- SKILL.md: R23 (mục 5A) — khi được hỏi số liệu đưa vào bài phát biểu, trả mỗi ý một dòng: thuế, nộp ngân sách của lĩnh vực; đóng góp vào tăng trưởng của ngành; tỷ trọng (%) và giá trị (nghìn tỷ đồng) trong GTSXCN toàn tỉnh; không kèm diễn giải, nguồn, cách tính dài trong câu trả lời; thiếu số chính thức thì tra nguồn chính thống và ước, ghi chú cách ước trong file. Mục 7 thêm trường hợp "Sở cung cấp số liệu cho Văn phòng UBND tỉnh tổng hợp vào bài phát biểu của lãnh đạo tỉnh tại lễ khánh thành".
+- reference mới `so-lieu-cung-cap-bpb-lanh-dao-tinh-apatit-12-2026.md`: câu trả lời mẫu Bạn chấp nhận, nguồn chính thống dùng được (trang Thống kê tỉnh, niên giám, QĐ 39/2025/QĐ-UBND bảng giá tính thuế tài nguyên 2026, thuế suất apatit 8%), bảng số liệu ghi rõ ƯỚC / CÓ NGUỒN kèm cách tính, dữ kiện Nhà máy tuyển quặng apatit nghèo đọc từ bản gốc (76/ANLC, 1261/QĐ-UBND, 1332/TB-UBND, 795/BC-UBND).
+- kho-bai-mau thêm `so-lieu-apatit-2026-khanh-thanh-nha-may-anh-nhan.docx` (bản giao 05/12/2026); 00-MUC-LUC mục D.
+- `plugin.json` → 1.8.7.
+
 ## 1.8.2 — 29/10/2026 — Khẩu hiệu hành động kết bài (R22); bản in cuối sáng 29/10
 
 - kho-bai-mau `…-gd-duyet.docx` = bản in 14h 29/10: kết bài bằng khẩu hiệu hai vế có vần, riêng đoạn, đậm nghiêng, căn giữa, ngắt dòng tay — "Mặt bằng sạch đến đâu, dự án về đến đó; / công nghiệp vươn xa, Lào Cai bứt phá!"; câu cảm ơn mở "Với khẩu hiệu hành động đó…". Reference R22 ghi cách làm việc về khẩu hiệu (câu Bạn nêu làm ví dụ nhịp điệu không dùng nguyên văn; kèm 2–3 phương án). SKILL.md, mục lục cập nhật.

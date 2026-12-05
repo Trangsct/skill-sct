@@ -42,6 +42,12 @@ là chuẩn cao nhất để đối chiếu.
 | `bai-luan-cuoi-khoa-nghien-cuu-trung-quoc.docx` | Bài luận cuối khóa học nghiên cứu Trung Quốc - GĐ Sở | Bài luận cuối khóa tại Bắc Kinh — cấu trúc "Thiên thời/Địa lợi/Nhân hòa", "Một là/Hai là/Ba là" |
 | `bai-luan-gd-so-sua-2025-11-02.docx` | Bài luận GĐ Sở sửa 02.11.2025 | Bản sửa của bài luận trên |
 
+## D. TÀI LIỆU SỐ LIỆU CUNG CẤP CHO BÀI PHÁT BIỂU CỦA LÃNH ĐẠO TỈNH
+
+| File | Tên gốc | Dịp |
+|---|---|---|
+| `so-lieu-apatit-2026-khanh-thanh-nha-may-anh-nhan.docx` | 2026.12.05. Số liệu apatit 2026 phục vụ khánh thành Nhà máy Anh Nhẫn | Sở cung cấp cho Văn phòng UBND tỉnh tổng hợp vào bài phát biểu của Phó Chủ tịch UBND tỉnh tại Lễ khánh thành Nhà máy tuyển quặng apatit nghèo (07/12/2026) — R23 |
+
 ---
 
 **Lưu ý khi dùng lại mẫu:**

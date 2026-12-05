@@ -167,6 +167,14 @@ Hội nghị!" (hoặc "…các đồng chí!"). Xưng danh chức vụ đúng, 
   cũ) đều ghi thuộc **tỉnh Lào Cai**; không còn cấp huyện, dùng xã/phường.
 - **R7 — Không bịa.** Số liệu, tên/số/ngày văn bản chưa xác minh thì để trống có dấu
   hiệu `……` và nhắc người dùng bổ sung, **không** điền số giả.
+- **R23 — Số liệu cấp cho bài phát biểu: chỉ số liên quan trực tiếp, nêu gọn** (Bạn chốt
+  05/12/2026). Khi được hỏi số liệu để đưa vào bài phát biểu (của lãnh đạo Sở hoặc lãnh
+  đạo tỉnh), trả lời mỗi ý một dòng: (1) thuế, nộp ngân sách của lĩnh vực; (2) đóng góp
+  vào tăng trưởng của ngành (điểm % và % mức tăng); (3) tỷ trọng (%) và giá trị (nghìn
+  tỷ đồng) trong giá trị sản xuất công nghiệp toàn tỉnh. Không kèm diễn giải, nguồn,
+  cách tính dài dòng trong câu trả lời; thiếu số chính thức thì tự tra nguồn chính thống
+  (Thống kê tỉnh, bảng giá tính thuế, Sở Tài chính) và ước hợp lý, ghi chú cách ước
+  trong file. Mẫu và nguồn: `references/so-lieu-cung-cap-bpb-lanh-dao-tinh-apatit-12-2026.md`.
 
 ### 5B. Checklist "bản duyệt" (chạy trước khi giao)
 
@@ -221,6 +229,8 @@ Luôn **render soi ảnh từng trang** trước khi trình.
 
 **Giám đốc phát biểu tại Hội nghị Ban Chấp hành Đảng bộ tỉnh về vướng mắc các dự án khu, cụm công nghiệp trọng điểm** (Bạn chốt 28/10/2026, 8 vòng Giám đốc duyệt qua Zalo): mẫu **`kho-bai-mau/bpb-bch-dang-bo-tinh-2026-10-28-khu-cum-cong-nghiep-gd-duyet.docx`** (bản Giám đốc duyệt 20h29, 5 trang) — đọc `references/bpb-bch-dang-bo-tinh-khu-cum-cong-nghiep-28-10-2026.md` (kết cấu, chuỗi 15 ý kiến Giám đốc, bản Giám đốc sửa tay, bản Giám đốc sửa cuối trên Zalo, quy tắc R8–R22). Tóm tắt: sau đoạn số liệu tăng trưởng là đoạn **việc lớn Tỉnh ủy, UBND tỉnh đã triển khai** (chỉ thị, ban chỉ đạo, kiểm tra thực địa, kết luận, hội nghị — số, ngày, tên người đứng đầu, một câu đánh giá đúng mức về chỉ thị mới) rồi mới vào vướng mắc; phần I, II **chỉ nêu hiện trạng và vướng mắc** (Giám đốc chốt "nêu vấn đề và giao việc luôn", không để khối "giải quyết ngay / cần chỉ đạo" lặp với phần III); phần III mở bằng câu **đề nghị Hội nghị phát động chiến dịch GPMB đến 31/12/2026**, 8 mục phân công viết **giọng ngang cấp** ("đề nghị Sở…", việc Chủ tịch đã giao thì dẫn "đã được Chủ tịch UBND tỉnh giao"), mục cuối "Về phần mình, Sở Công Thương nhận trách nhiệm…"; kết một đoạn, không lặp phần cam kết; **mốc thời gian soát theo ngày đọc** (bỏ mốc trong tháng soạn); "khoảng 5 trang" là tối đa 5 trang; tên, số lãnh đạo nhắn qua Zalo phải đối chiếu bản gốc (Chỉ thị "34" → 42-CT/TU; "tổ công tác" → Ban Chỉ đạo); **mỗi việc phải có chủ thể** (Giám đốc đánh "Ai?" vào câu không có cơ quan chủ trì); bỏ câu "Thay mặt…" mở đầu, vào thẳng số liệu khi Giám đốc đã sửa tay như vậy; **an ninh, trật tự viết mềm**, không nêu đích danh khu, có "(nếu có)" (R18); Giám đốc sửa trên Zalo dán toàn văn cũng là bản duyệt — diff, chỉ sửa lỗi gõ và điền chỗ đánh dấu (R19); làm tròn số khi đọc, chức danh thay tên riêng lãnh đạo cấp trên, trích chỉ đạo của Chủ tịch nguyên văn trong ngoặc kép, dẫn quyết định nhiều dự án phải nêu tên từng dự án (R20); bản lãnh đạo sửa vẫn đối chiếu plugin (R21); **kết bài bằng một khẩu hiệu hành động hai vế có vần, riêng một đoạn đậm nghiêng căn giữa** — "Mặt bằng sạch đến đâu, dự án về đến đó; công nghiệp vươn xa, Lào Cai bứt phá!" (R22). Số liệu, mốc, bộ máy: plugin `kccn-sct-vn` ref 54.
 
+**Sở cung cấp thông tin, số liệu cho Văn phòng UBND tỉnh tổng hợp vào bài phát biểu của lãnh đạo tỉnh tại lễ khánh thành** (Bạn chốt 05/12/2026, Lễ khánh thành Nhà máy tuyển quặng apatit nghèo ngày 07/12/2026): sản phẩm là tài liệu "THÔNG TIN, SỐ LIỆU" (không phải bài phát biểu viết sẵn), mẫu `kho-bai-mau/so-lieu-apatit-2026-khanh-thanh-nha-may-anh-nhan.docx`: khái quát lĩnh vực - tình hình sản xuất năm - đóng góp của lĩnh vực (số ước có ghi chú) - thông tin nhà máy - quản lý nhà nước đối với dự án - ý nghĩa - "Đánh giá chung và đề xuất"; bảng số liệu có hàng Tổng cộng; số liệu nhà máy lấy theo văn bản cập nhật mới nhất của chủ đầu tư; dự án còn vướng thủ tục thì nêu rõ mốc hoàn thiện để đưa vào phần đề nghị. Câu trả lời số liệu theo R23. Chi tiết: `references/so-lieu-cung-cap-bpb-lanh-dao-tinh-apatit-12-2026.md`.
+
 Mặc định bài phát biểu do **Giám đốc Sở Hoàng Chí Hiền** trình bày ("thay mặt Sở
 Công Thương / thay mặt ngành Công Thương, tôi…"). Nếu Phó Giám đốc đọc, đổi cách
 xưng cho phù hợp lĩnh vực phụ trách. Tra phân công lãnh đạo Sở ở skill
@@ -242,6 +252,7 @@ xưng cho phù hợp lĩnh vực phụ trách. Tra phân công lãnh đạo Sở
   xuất). Mở khi soạn bài phát biểu trong tháng 8–9/2026 mà người dùng chưa đưa số
   liệu; số liệu người dùng cung cấp luôn được ưu tiên.
 - `references/bpb-bch-dang-bo-tinh-khu-cum-cong-nghiep-28-10-2026.md` — **bài phát biểu tại Hội nghị BCH Đảng bộ tỉnh về vướng mắc KCN, CCN (28/10/2026)**: chuỗi 15 ý kiến Giám đốc, kết cấu bản duyệt 5 trang, quy tắc R8–R22 (giọng ngang cấp ở phần phân công, việc lớn trước vướng mắc sau, mốc theo ngày đọc, độ dài là mệnh lệnh và thứ tự cắt, dễ đọc trên bục, đối chiếu tên số lãnh đạo nhắn Zalo, không chép chữ sai của báo, giữ chỗ Giám đốc đã sửa tay, mỗi việc phải có chủ thể, nêu vấn đề và giao việc luôn, an ninh trật tự viết mềm, bản Giám đốc sửa trên Zalo là bản duyệt, dẫn quyết định nhiều dự án nêu tên từng dự án), bản Giám đốc sửa tay và sửa cuối trên Zalo, cách dựng file python-docx.
+- `references/so-lieu-cung-cap-bpb-lanh-dao-tinh-apatit-12-2026.md` — **R23 và mẫu số liệu cấp cho bài phát biểu của lãnh đạo tỉnh** (Lễ khánh thành Nhà máy tuyển quặng apatit nghèo, 05/12/2026): bộ 3 số (thuế, đóng góp tăng trưởng, tỷ trọng và giá trị trong GTSXCN), câu trả lời mẫu, nguồn chính thống dùng được (Thống kê tỉnh, niên giám, bảng giá tính thuế QĐ 39/2025/QĐ-UBND, thuế suất apatit 8%), bảng số ước kèm cách tính, dữ kiện nhà máy đọc từ bản gốc.
 - `references/tra-loi-phong-van-bao-chi.md` — **11 quy tắc riêng cho TRẢ LỜI PHỎNG
   VẤN BÁO CHÍ** (đúc kết từ bản duyệt PGĐ Hoàng Văn Thuân 11/8/2026, vụ TTXVN): mở
   bài bằng số vĩ mô tầng bậc, khung "điểm nghẽn → năng lực sản xuất mới", giải pháp

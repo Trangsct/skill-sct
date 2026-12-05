@@ -45,7 +45,7 @@ plugin và MCP ở lượt kế tiếp. Nâng `tra_doanh_nghiep` chỉ khi muố
 
 Lịch Claude "Kiểm tra hệ thống hằng tuần" chạy 00:59 thứ Tư trên môi trường đám mây (không cần máy Bạn): script
 `scripts/kiem_tra_he_thong.py` của kho riêng kiểm Vercel (bản production READY của sct-mcp, web nội bộ), web thật trả 200, sct-mcp
-đủ 16 công cụ, plugin van-ban-sct-vn dựng ≤ 7 ngày, nhịp tim TAY; mục đỏ thì sửa và PR, báo cáo vào `theo-doi/kiem-tra-he-thong/`.
+đủ 17 công cụ (từ 03/12/2026 có `lay_tep_goc`), plugin van-ban-sct-vn dựng ≤ 7 ngày, nhịp tim TAY; mục đỏ thì sửa và PR, báo cáo vào `theo-doi/kiem-tra-he-thong/`.
 Lý do: 10/10–07/11/2026 web nội bộ đứng ở bản cũ 4 tuần vì lệnh bỏ qua lượt dựng của Vercel sai, không ai kiểm bản production.
 **Bài học cho mọi phiên: sửa web xong phải xem bản production trên Vercel READY và mở trang thật, không chỉ chạy thử tại chỗ.**
 

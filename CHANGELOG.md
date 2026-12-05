@@ -1,3 +1,8 @@
+## 05/12/2026 (lần 7) — tra-cuu-sct-vn 1.4.1, kccn-sct-vn 1.80.4: soát đến từng điều, khoản đã bị sửa đổi
+
+- **tra-cuu-sct-vn 1.4.1**: máy chủ sct-mcp 1.9.0 — `kiem_tra_du_kien` báo chỗ dự thảo dẫn một khoản đã bị văn bản khác sửa đổi, bổ sung, thay cụm từ, bãi bỏ (đọc bản `.txt` toàn văn của văn bản sửa đổi), kèm vị trí sửa, cách dẫn gợi ý, câu chữ mới; SKILL.md bước 4 quy trình soạn văn bản.
+- **kccn-sct-vn 1.80.4**: bản chữ Nghị định 303/2026/NĐ-CP sửa lỗi nhận dạng "Điêu 1§" → "Điều 18", "Hiệu 19" → "Điều 19" (đối chiếu ảnh bản gốc).
+
 ## 05/12/2026 (lần 6) — tra-cuu-sct-vn 1.4.0: đọc, tìm toàn văn văn bản đi, đến
 
 - **tra-cuu-sct-vn 1.4.0**: máy chủ sct-mcp 1.8.0 có 24 công cụ, thêm `doc_van_ban_den_di` (đọc toàn văn văn bản đi, đến) và `tim_toan_van` (tìm theo câu chữ trong ~7.650 văn bản khi không biết số; chỉ mục dựng 06:20, 17:20 ở kho văn bản); nhận số ký hiệu lệch hậu tố (10349/UBND-KT ↔ 10349/UBND-TH) và tự suy ngày từ câu chữ văn bản khác. SKILL.md thêm mục cách dùng.

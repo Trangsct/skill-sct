@@ -1,0 +1,56 @@
+name: Nap nhat ky ho so (hang cho _nhat-ky-cho)
+
+# Máy chủ tra cứu sct-mcp (công cụ ghi_nhat_ky_ho_so) thả tệp <ngày-giờ>-<slug>.json vào _nhat-ky-cho/.
+# Workflow này chạy scripts/nap_nhat_ky_cho.py: kiểm chặt từng tệp, nạp bằng ghi_nhat_ky.py --nap-tam (bộ lọc
+# thông tin riêng tư của script vẫn áp dụng), xóa tệp đã nạp, kiểm check_trang_thai.py rồi commit thẳng main.
+# Bạn đồng ý 05/12/2026. Chỉ ghi vào hồ sơ đã có trong trang-thai/.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_nhat-ky-cho/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nap-nhat-ky
+  cancel-in-progress: false
+
+jobs:
+  nap:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Nap cac tep dang cho
+        run: |
+          python3 scripts/nap_nhat_ky_cho.py --thu
+          python3 scripts/nap_nhat_ky_cho.py | tee /tmp/nap.txt
+          { echo '```'; cat /tmp/nap.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Kiem tep trang thai va ban chep plugin ho-so-sct-vn
+        run: |
+          python3 scripts/check_trang_thai.py
+          python3 scripts/build_ho_so_plugin.py --check
+
+      - name: Commit thang main
+        run: |
+          find . -name __pycache__ -not -path "./.git/*" -prune -exec rm -rf {} +
+          if [ -z "$(git status --porcelain)" ]; then echo "Khong co gi thay doi."; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A _nhat-ky-cho trang-thai ho-so-sct-vn
+          git commit -m "nhat-ky: nap hang cho _nhat-ky-cho [skip ci]"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1

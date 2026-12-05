@@ -1,3 +1,7 @@
+## 05/12/2026 (lần 3) — hàng chờ nhật ký `_nhat-ky-cho/` (không đổi bản plugin)
+
+- **Chung**: thư mục `_nhat-ky-cho/`, `scripts/nap_nhat_ky_cho.py` (kiểm chặt tệp, chỉ hồ sơ đã có, không nhận `tao_moi`, tệp hỏng không giữ nội dung) và workflow `nap-nhat-ky.yml` để máy chủ sct-mcp ghi nhật ký hồ sơ cho phiên không có quyền ghi kho; CLAUDE.md thêm mục hướng dẫn.
+
 ## 05/12/2026 (lần 2) — tra-cuu-sct-vn 1.1.1: kiem_tra_du_kien soát hiệu lực tại ngày ký
 
 - **tra-cuu-sct-vn 1.1.1**: máy chủ sct-mcp 1.4.0 thêm tham số `ngay_ky` cho `kiem_tra_du_kien` (hết hiệu lực, chưa có hiệu lực, sắp bị thay thế, đã hoặc sắp được sửa đổi tại ngày ký); SKILL.md bước 4 quy trình soạn văn bản ghi cách dùng và cách xử lý từng cảnh báo.

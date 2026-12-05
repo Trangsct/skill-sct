@@ -195,6 +195,19 @@ Khi Bạn nói xong, cảm ơn, chuyển sang việc khác, hoặc khi giao văn
 5. Dữ liệu nhật ký chỉ nằm trong kho này, không dùng dịch vụ ghi nhớ bên ngoài. Kho công khai: chỉ tên công ty và số giấy
    phép nhà nước cấp.
 
+## Hàng chờ nhật ký `_nhat-ky-cho/` — phiên không có quyền ghi kho vẫn ghi được nhật ký (Bạn đồng ý 05/12/2026)
+
+Công cụ `ghi_nhat_ky_ho_so` của máy chủ sct-tra-cuu (sct-mcp ≥ 1.5.0) thả một tệp `<ngày-giờ>-<slug>.json` (dạng nhật ký tạm) vào
+`_nhat-ky-cho/`; workflow `.github/workflows/nap-nhat-ky.yml` chạy `scripts/nap_nhat_ky_cho.py` → `ghi_nhat_ky.py --nap-tam`, xóa
+tệp, kiểm `check_trang_thai.py`, commit thẳng `main` (thường 1–2 phút). Thay cho việc ghi `--tam` rồi đưa Bạn dán ở phiên chat.
+
+- Chỉ ghi vào hồ sơ ĐÃ CÓ (`ho_so` là slug tệp); tạo hồ sơ mới vẫn làm ở phiên có quyền ghi kho bằng `--tao-moi`.
+- Máy chủ lọc thông tin riêng tư TRƯỚC khi ghi (cùng bảng `CAM` của `trang_thai_lib.py` — sửa bảng này thì sửa
+  `sct_mcp/tools/ghi_nhat_ky_ho_so.py` ở kho sct-mcp cùng lúc; kho đó có phép thử đối chiếu). Tệp bị script từ chối thì bị xóa,
+  chỉ còn `_nhat-ky-cho/loi/<tên>.txt` ghi lý do, không trích nội dung.
+- Phiên có quyền ghi kho vẫn dùng `ghi_nhat_ky.py` trực tiếp như mục "Kết thúc phiên". Thấy tệp trong `_nhat-ky-cho/loi/` thì
+  đọc lý do, ghi lại nhật ký đúng cách rồi xóa tệp `.txt`.
+
 ## Phiên Claude Code chạy trên máy Bạn (IDE Antigravity, VS Code…) — Bạn chốt 16/11/2026
 
 Cùng tài khoản nhưng **không chung lịch sử**: phiên trên máy chỉ lưu ở `%USERPROFILE%\.claude\projects\`, không lên claude.ai;

@@ -35,6 +35,11 @@ Plugin lĩnh vực vẫn là nơi hướng dẫn cách làm (thể thức, giọ
    xảy ra trước ngày bị thay thế hoặc theo điều khoản chuyển tiếp); "CHƯA CÓ HIỆU LỰC" thì không đưa vào căn cứ; "đã được sửa đổi"
    thì dẫn kèm văn bản sửa đổi; "SẼ bị thay thế", "SẼ được sửa đổi" thì báo Bạn một dòng khi văn bản ký sát ngày đó. Sổ không
    ghi ngày hiệu lực thì công cụ không kết luận: mở bản gốc bằng `doc_van_ban`.
+   **Từ máy chủ 1.9.0 soát đến từng điều, khoản:** chỗ dẫn "khoản K Điều M Nghị định số …" mà khoản đó đã bị văn bản khác sửa
+   đổi, bổ sung, thay cụm từ, bãi bỏ thì có mục `dieu_khoan_da_bi_sua` (vị trí sửa, `cach_dan_goi_y`, `noi_dung_moi`). Mức
+   "CẢNH BÁO" (dự thảo không nhắc văn bản sửa đổi ở đâu): đối chiếu câu chữ dự thảo với `noi_dung_moi`, viết lại theo nội dung mới
+   và dẫn theo `cach_dan_goi_y` (vụ L003 kccn-sct-vn). Mức "nhắc đối chiếu": dự thảo đã nêu văn bản sửa đổi ở chỗ khác — chỉ soát
+   câu chữ có khớp `noi_dung_moi` chưa, dẫn kèm "(được sửa đổi, bổ sung tại …)" ở lần dẫn đầu tiên của khoản đó.
 5. Rồi mới dựng file Word bằng `vbhc-vn` và chạy `kiem_tra_truoc_khi_giao.py`.
 
 ## Quy trình khi THẨM ĐỊNH HỒ SƠ

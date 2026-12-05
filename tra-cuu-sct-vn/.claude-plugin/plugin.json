@@ -1,6 +1,6 @@
 {
   "name": "tra-cuu-sct-vn",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Gắn máy chủ tra cứu MCP (sct-mcp trên Vercel) vào bộ plugin: 24 công cụ (21 chỉ đọc, 3 công cụ ghi) — tra văn bản gốc, trạng thái hồ sơ cụm, danh mục KCN/CCN; gói bối cảnh soạn thảo, người ký, kiểm tra dữ kiện; checklist thẩm định, số liệu báo cáo, thống kê, việc chờ xử lý, việc quá hạn trong Sổ nhiệm vụ, tra pháp luật; đọc, tìm toàn văn văn bản đi, đến; lấy tệp gốc; ghi yêu cầu cho bot tải văn bản; ghi nhật ký hồ sơ; báo xong việc. Máy chủ không kết nối thì dùng script, tài liệu plugin.",
   "author": {
     "name": "Sở Công Thương tỉnh Lào Cai - Phòng Quản lý Công nghiệp"

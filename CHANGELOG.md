@@ -1,3 +1,7 @@
+## 05/12/2026 — hnh-sct-vn 1.21.0: tuyến xe Trung Quốc và giấy phép loại D; nạp NĐ 218/2026/NĐ-CP, TT 26/2025/TT-BXD
+
+- **hnh-sct-vn 1.21.0**: nạp bản gốc Nghị định 218/2026/NĐ-CP ngày 19/6/2026 (sửa NĐ 158/2024, hiệu lực 10/8/2026) và Thông tư 26/2025/TT-BXD (sửa TT 37/2023, hiệu lực 20/11/2025) kèm .txt; reference 17 mục 6: tuyến Việt - Trung qua cửa khẩu Lào Cai theo Phụ lục VIII (nhóm I khu vực biên giới và nhóm II vào sâu Côn Minh - Lào Cai - Hà Nội - Hải Phòng), phạm vi địa lý Phụ lục XI, bảng đối chiếu Điều 22 NĐ 218 ↔ Điều 47 NĐ 158 (GP HHNH là thành phần hồ sơ loại D); Văn bản 7984/SXD-QLVT ngày 01/12/2026 của Sở Xây dựng chỉ trích nhóm I.
+
 ## 05/12/2026 — hc-sct-vn 1.18.1: sct-mcp đủ 17 công cụ
 
 - **hc-sct-vn 1.18.1**: ref 21 mục 3 ghi máy chủ tra cứu sct-mcp đủ 17 công cụ (có `lay_tep_goc` từ 03/12/2026), thay số 16 cũ. Bộ plugin không còn chỗ nào ghi 16 công cụ ngoài CHANGELOG lịch sử.

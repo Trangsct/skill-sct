@@ -7,7 +7,7 @@
 - Mỗi tệp gốc có bản trích chữ **cùng tên, đuôi `.txt`** đặt cạnh (cột *.txt*). Bản gốc ≥ 3 MB bị export-ignore, không vào gói claude.ai — khi đó **mở bản `.txt`**, không được trả lời "không mở được toàn văn".
 - Văn bản đã có ở đây thì **phải mở toàn văn để trích**; chỉ khi tra danh mục và chạy `tim_van_ban.py` đều không thấy mới được nói "chưa có bản gốc trong kho" và hướng dẫn Bạn nạp qua Hộp thư `_inbox/` trên GitHub.
 
-Thống kê: 413 văn bản gốc (413 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
+Thống kê: 415 văn bản gốc (415 có bản .txt) ở 20 plugin; 30 văn bản có số hiệu trong `vi-du-thuc-te/`. Sắp theo ngày ban hành giảm dần; không rõ ngày xếp cuối.
 
 ## Văn bản gốc (van-ban-goc/)
 
@@ -117,6 +117,7 @@ Thống kê: 413 văn bản gốc (413 có bản .txt) ở 20 plugin; 30 văn b�
 | 2167/QĐ-UBND | 23/06/2026 | cong bo dia ban uu dai dau tu cap xa | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/QD-2167-QD-UBND-23-6-2026-cong-bo-dia-ban-uu-dai-dau-tu-cap-xa.pdf` | có |
 | QĐ 2170/2026 | 23/06/2026 | CTDT KCN Ban Qua | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/QD-2170-2026-CTDT-KCN-Ban-Qua.pdf` | có |
 | 32/2026/TT-BXD | 22/06/2026 | Quy dinh chi tiet ND 207 2026 QLCL thi cong bao tri | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/2026.06.22-32.2026.TT.BXD-Quy-dinh-chi-tiet-ND-207-2026-QLCL-thi-cong-bao-tri.docx` | có |
+| 218/2026/NĐ-CP | 19/06/2026 | Sua doi ND 158 2024 hoat dong van tai duong bo | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/02-nghi-dinh/2026.06.19-218.2026.ND.CP-Sua-doi-ND-158-2024-hoat-dong-van-tai-duong-bo.docx` | có |
 | 8388/BTC-QLCS | 19/06/2026 | trien khai ND178 | kccn-sct-vn | `kccn-sct-vn/skills/kccn-sct-vn/van-ban-goc/CV-8388-BTC-QLCS-19-6-2026-trien-khai-ND178.pdf` | có (OCR) |
 | 217/2026/NĐ-CP | 19/06/2026 | quan ly hoat dong xay dung | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/ND-217-2026-quan-ly-hoat-dong-xay-dung.pdf` | có (OCR) |
 | 212/2026/NĐ-CP | 17/06/2026 | dieu kien nang luc HDXD CSDL quoc gia | xd-sct-vn | `xd-sct-vn/skills/xd-sct-vn/van-ban-goc/ND-212-2026-dieu-kien-nang-luc-HDXD-CSDL-quoc-gia.docx` | có |
@@ -235,6 +236,7 @@ Thống kê: 413 văn bản gốc (413 có bản .txt) ở 20 plugin; 30 văn b�
 | — | 06/11/2025 | QD uy quyen VLNCN du thao trinh TTr 2205 ban hanh QD 1883 UBND 6.11.2025 | hl-vlncn-sct-vn | `hl-vlncn-sct-vn/skills/hl-vlncn-sct-vn/van-ban-goc/QD-uy-quyen-VLNCN_du-thao-trinh-TTr-2205_ban-hanh-QD-1883-UBND-6.11.2025.docx` | có |
 | 282/2025/NĐ-CP | 30/10/2025 | Xu phat VPHC an ninh trat tu ATXH | xp-hc-vlncn-sct-vn | `xp-hc-vlncn-sct-vn/skills/xp-hc-vlncn-sct-vn/van-ban-goc/2025.10.30-282.2025.ND.CP-Xu-phat-VPHC-an-ninh-trat-tu-ATXH.docx` | có |
 | 282/2025/NĐ-CP | 30/10/2025 | Xu phat VPHC an ninh trat tu ATXH | xp-sct-vn | `xp-sct-vn/skills/xp-sct-vn/van-ban-goc/2025.10.30-282.2025.ND.CP-Xu-phat-VPHC-an-ninh-trat-tu-ATXH.docx` | có |
+| 26/2025/TT-BXD | 30/09/2025 | Sua doi TT 37 2023 van tai duong bo qua bien gioi | hnh-sct-vn | `hnh-sct-vn/skills/hnh-sct-vn/van-ban-goc/03-thong-tu/2025.09.30-26.2025.TT.BXD-Sua-doi-TT-37-2023-van-tai-duong-bo-qua-bien-gioi.docx` | có |
 | 2419/ĐCKS-PCKS | 19/09/2025 | tra loi 42 vuong mac dia chat khoang san | qlks-sct-vn | `qlks-sct-vn/skills/qlks-sct-vn/van-ban-goc/CV-2419-DCKS-PCKS-19-9-2025-tra-loi-42-vuong-mac-dia-chat-khoang-san.pdf` | có |
 | 66.3/2025/NQ-CP | 15/09/2025 | thao go quy hoach su dung dat | dat-dai-sct-vn | `dat-dai-sct-vn/skills/dat-dai-sct-vn/van-ban-goc/trung-uong/NQ-66.3-2025-NQ-CP-thao-go-quy-hoach-su-dung-dat.docx` | có |
 | — | 15/09/2025 | CV UBND KT giao SCT tham muu uy quyen truoc 15.9.2025 | hl-vlncn-sct-vn | `hl-vlncn-sct-vn/skills/hl-vlncn-sct-vn/van-ban-goc/CV-UBND-KT_giao-SCT-tham-muu-uy-quyen_truoc-15.9.2025.docx` | có |

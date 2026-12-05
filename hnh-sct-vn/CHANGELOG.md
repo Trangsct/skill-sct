@@ -1,5 +1,8 @@
 # CHANGELOG — hnh-sct-vn
 
+## [1.21.0] - 05/12/2026
+- Nạp bản gốc NĐ 218/2026/NĐ-CP, TT 26/2025/TT-BXD; tuyến xe Trung Quốc qua cửa khẩu Lào Cai (Phụ lục VIII TT 26/2025) và Giấy phép vận tải loại D (Điều 47 NĐ 158/2024 sửa đổi); Văn bản 7984/SXD-QLVT của Sở Xây dựng — chi tiết `skills/hnh-sct-vn/CHANGELOG-v2026.12.05.md`.
+
 ## [1.18.1] - 05/11/2026
 - Sổ lỗi L002 (mooc sàn ghi "container" trên bản dịch đăng ký xe Trung Quốc); kho Lô F19 có Kế hoạch phê duyệt tại QĐ 221/QĐ-HC ngày 25/8/2025 — chi tiết `skills/hnh-sct-vn/CHANGELOG-v2026.11.05.md`.
 

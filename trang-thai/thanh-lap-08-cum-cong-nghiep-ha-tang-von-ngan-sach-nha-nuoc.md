@@ -41,7 +41,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Bạn chốt các chữ tím (7562/CAT-ANKT, 5322/BCH-TM, tiến độ Âu Lâu, bổ sung Hưng Khánh, 50 năm, có thay thế 7936 hay không), trình Giám đốc ký
+- Trình Giám đốc ký Báo cáo gộp; bổ sung ý kiến sở, ngành theo 1978/VPUBND-KT; trình UBND tỉnh
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -58,6 +58,8 @@ Plugin liên quan: kccn-sct-vn
 - (24/11/2026) (24/11/2026) Âu Lâu: 699/BC-UBND ghi đất công nghiệp đã chấp thuận 29,15 ha (93,44%); 3460 và 7925 ghi 11 tổ chức 27,75 ha được giao, thuê đất — nêu rõ cách tính khi viện dẫn
 - (24/11/2026) (24/11/2026) Văn bản phát hành là Báo cáo riêng từng cụm + Tờ trình chung, khác chốt 21/11/2026 '1 Báo cáo thẩm định chung' — dẫn đúng số Báo cáo từng cụm
 - (01/12/2026) Thịnh Hưng: đất công nghiệp đề xuất 73,28% vượt ≤ 70% QCVN 01:2021/BXD; tiến độ 24 tháng và 20 tháng lệch nhau; quỹ đất chưa cho thuê của xã khoảng 46,5 ha do xã tự rà soát
+- (05/12/2026) Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An)
+- (05/12/2026) Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư
 
 ## Quyết định của Bạn
 
@@ -69,6 +71,9 @@ Plugin liên quan: kccn-sct-vn
 - (21/11/2026) Việc giao Ban Quản lý dự án hay Trung tâm Dịch vụ tổng hợp tổ chức quản lý dự án do UBND xã quyết định sau (Bạn chốt 21/11/2026, thay chốt 16/11/2026 'không giao Trung tâm Dịch vụ tổng hợp')
 - (21/11/2026) Bỏ khoản dành 10% đất cho doanh nghiệp công nghệ cao, nhỏ và vừa, khởi nghiệp trong dự thảo QĐ: các cụm nhỏ ở vùng đặc biệt khó khăn (Bạn chốt 21/11/2026)
 - (21/11/2026) 1 Tờ trình chung, 1 Báo cáo thẩm định chung, dự thảo Quyết định riêng từng cụm; mỗi cụm một bộ hồ sơ nén (Bạn chốt 21/11/2026)
+- (03/12/2026) Gộp Tờ trình vào Báo cáo, Giám đốc Hoàng Chí Hiền ký một văn bản; Báo cáo thay thế Tờ trình số 7936/TTr-SCT (Bạn chốt 03/12/2026)
+- (03/12/2026) Báo cáo viết theo hướng phục vụ cuộc họp do Phó Chủ tịch UBND tỉnh chủ trì, có lợi cho Sở và các xã, dễ được thông qua; mục Đề nghị nêu nội dung đề nghị kết luận tại cuộc họp (Bạn chốt 03/12/2026)
+- (03/12/2026) Mở đầu Báo cáo chỉ dẫn Thông báo kết luận 181/TB-VPUBND, không dẫn 8854/UBND-KT (Bạn chốt 03/12/2026)
 
 ## Yêu cầu riêng một lần
 
@@ -107,3 +112,13 @@ Plugin liên quan: kccn-sct-vn
 ### 02/12/2026
 - Việc đã làm: Soạn Tờ trình chung trình UBND tỉnh thành lập 07 cụm sau Báo cáo bổ sung 8144/BC-SCT
 - Văn bản đã xuất: 2026.12.02. Tờ trình thành lập 07 cụm công nghiệp hạ tầng vốn ngân sách nhà nước.docx (bản 1)
+
+### 03/12/2026
+- Việc đã làm: Soạn Phụ lục tổng hợp tiếp thu, giải trình ý kiến 08 sở, ngành (32 nội dung); lập Báo cáo của Sở phục vụ cuộc họp UBND tỉnh; gộp Tờ trình vào Báo cáo theo yêu cầu (Giám đốc ký một văn bản); mở đầu chỉ dẫn Thông báo 181/TB-VPUBND, bỏ 8854/UBND-KT
+- Văn bản đã xuất: 2026.12.03. Báo cáo kết quả thẩm định, tiếp thu, giải trình và đề nghị thành lập 07 cụm công nghiệp hạ tầng vốn ngân sách nhà nước.docx (bản gộp, kho vlncn-laocai du-thao/08-CCN-von-ngan-sach/van-ban)
+- Quyết định của Bạn: Gộp Tờ trình vào Báo cáo, Giám đốc Hoàng Chí Hiền ký một văn bản; Báo cáo thay thế Tờ trình số 7936/TTr-SCT (Bạn chốt 03/12/2026); Báo cáo viết theo hướng phục vụ cuộc họp do Phó Chủ tịch UBND tỉnh chủ trì, có lợi cho Sở và các xã, dễ được thông qua; mục Đề nghị nêu nội dung đề nghị kết luận tại cuộc họp (Bạn chốt 03/12/2026); Mở đầu Báo cáo chỉ dẫn Thông báo kết luận 181/TB-VPUBND, không dẫn 8854/UBND-KT (Bạn chốt 03/12/2026)
+
+### 05/12/2026
+- Việc đã làm: Đẩy toàn bộ tệp của chat Rà soát hồ sơ lên kho: vlncn-laocai du-thao/08-CCN-von-ngan-sach (Báo cáo gộp, Tờ trình chung, 7 Báo cáo thẩm định, 7 Tờ trình, 7 dự thảo Quyết định có bản đồ và tọa độ, bảng tọa độ 144 điểm, script; PR #405 đã gộp); hồ sơ gốc xã, phường, văn bản chỉ đạo, ý kiến sở ngành (79 tệp) vào kho tệp gốc riêng tư (PR #1 đã gộp) kèm 15 dòng sổ mới, 12 dòng bổ sung
+- Việc còn dở: Đối chiếu 7 dự thảo Quyết định (mốc 23/11) với Báo cáo gộp 03/12 trước khi trình; Theo 1978/VPUBND-KT ngày 04/12/2026: tổng hợp ý kiến đồng ý/không đồng ý của sở, ngành; rà soát hiện trạng, sự cần thiết, tính khả thi theo điểm a khoản 4 Điều 35 NĐ 32/2024 — chưa đưa vào Báo cáo gộp
+- Câu hỏi chưa được trả lời: Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An); Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư

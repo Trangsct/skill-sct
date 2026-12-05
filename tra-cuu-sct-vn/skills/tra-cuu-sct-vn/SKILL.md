@@ -29,8 +29,12 @@ Plugin lĩnh vực vẫn là nơi hướng dẫn cách làm (thể thức, giọ
    riêng, văn bản bị cấm ở bậc hiện tại, mẫu gần nhất. Văn bản định soạn nằm trong mục "bị cấm" → không soạn, báo lại Bạn.
 2. Gọi `nguoi_ky_va_luong_trinh(linh_vuc, loai_van_ban, ngay_ky)` → người ký, khối ký, ký hiệu, dòng Lưu, kiểm duyệt.
 3. Viết văn bản theo GATE 0, 0b của `vbhc-vn` (kế hoạch soạn, dàn ý) và quy tắc plugin lĩnh vực.
-4. Viết xong gọi `kiem_tra_du_kien(noi_dung)` với toàn bộ phần căn cứ và các đoạn có số, ngày, tên → sửa mọi "SAI LỆCH",
-   bôi tím mọi "không tìm thấy".
+4. Viết xong gọi `kiem_tra_du_kien(noi_dung, ngay_ky)` với toàn bộ phần căn cứ và các đoạn có số, ngày, tên → sửa mọi "SAI LỆCH",
+   bôi tím mọi "không tìm thấy". `ngay_ky` là ngày dự kiến ký (dd/mm/yyyy, bỏ trống là hôm nay; từ 05/12/2026, máy chủ 1.4.0): mỗi
+   văn bản quy phạm có `hieu_luc_tai_ngay_ky` và `canh_bao` — "HẾT HIỆU LỰC" thì đổi sang văn bản thay thế (trừ khi đang nói về việc
+   xảy ra trước ngày bị thay thế hoặc theo điều khoản chuyển tiếp); "CHƯA CÓ HIỆU LỰC" thì không đưa vào căn cứ; "đã được sửa đổi"
+   thì dẫn kèm văn bản sửa đổi; "SẼ bị thay thế", "SẼ được sửa đổi" thì báo Bạn một dòng khi văn bản ký sát ngày đó. Sổ không
+   ghi ngày hiệu lực thì công cụ không kết luận: mở bản gốc bằng `doc_van_ban`.
 5. Rồi mới dựng file Word bằng `vbhc-vn` và chạy `kiem_tra_truoc_khi_giao.py`.
 
 ## Quy trình khi THẨM ĐỊNH HỒ SƠ

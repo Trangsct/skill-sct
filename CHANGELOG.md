@@ -1,3 +1,7 @@
+## 05/12/2026 (lần 2) — tra-cuu-sct-vn 1.1.1: kiem_tra_du_kien soát hiệu lực tại ngày ký
+
+- **tra-cuu-sct-vn 1.1.1**: máy chủ sct-mcp 1.4.0 thêm tham số `ngay_ky` cho `kiem_tra_du_kien` (hết hiệu lực, chưa có hiệu lực, sắp bị thay thế, đã hoặc sắp được sửa đổi tại ngày ký); SKILL.md bước 4 quy trình soạn văn bản ghi cách dùng và cách xử lý từng cảnh báo.
+
 ## 05/12/2026 — tra-cuu-sct-vn 1.1.0, hc-sct-vn 1.18.2: máy chủ tra cứu 20 công cụ (so_nhiem_vu, yeu_cau_bot_lay)
 
 - **tra-cuu-sct-vn 1.1.0**: máy chủ sct-mcp bản 1.3.0 thêm `so_nhiem_vu` (việc quá hạn, đến hạn trong Sổ nhiệm vụ của Phòng) và `yeu_cau_bot_lay` (công cụ ghi duy nhất: ghi yêu cầu cho bot tải toàn văn, tệp gốc văn bản kho chưa có, khóa ghi riêng); SKILL.md thêm hai mục cách dùng, bảng công cụ đủ 20; README `/mcp` thấy 20 công cụ.

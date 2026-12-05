@@ -1,3 +1,8 @@
+## 05/12/2026 (lần 5) — tra-cuu-sct-vn 1.3.0: bao_xong_viec
+
+- **tra-cuu-sct-vn 1.3.0**: máy chủ sct-mcp 1.6.0 có 22 công cụ, thêm `bao_xong_viec` (báo xong việc trong Sổ nhiệm vụ của Phòng, hai bước, Bạn đồng ý mới ghi); SKILL.md thêm mục cách dùng.
+- **hc-sct-vn 1.18.4**: reference 21 ghi 22 công cụ.
+
 ## 05/12/2026 (lần 4) — tra-cuu-sct-vn 1.2.0: ghi_nhat_ky_ho_so
 
 - **tra-cuu-sct-vn 1.2.0**: máy chủ sct-mcp 1.5.0 có 21 công cụ, thêm `ghi_nhat_ky_ho_so` (ghi nhật ký hồ sơ qua hàng chờ `_nhat-ky-cho/`); SKILL.md thêm mục cách dùng.

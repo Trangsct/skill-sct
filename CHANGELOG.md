@@ -1,6 +1,6 @@
-## 05/12/2026 — hnh-sct-vn 1.21.0: tuyến xe Trung Quốc và giấy phép loại D
+## 05/12/2026 — hnh-sct-vn 1.21.0: tuyến xe Trung Quốc và giấy phép loại D; nạp NĐ 218/2026/NĐ-CP, TT 26/2025/TT-BXD
 
-- **hnh-sct-vn 1.21.0**: reference 17 mục 6 theo Văn bản 7984/SXD-QLVT ngày 01/12/2026 của Sở Xây dựng — 04 tuyến vận tải hàng hóa giữa khu vực biên giới Việt - Trung (khoản 1 Điều 20 TT 37/2023 sửa đổi bởi TT 26/2025/TT-BXD), điểm đến hồ sơ HHNH thường gặp (Tằng Loỏng, Đông Phố Mới, Bát Xát) không có trong danh mục; giấy phép loại D theo Điều 47 NĐ 158/2024 sửa đổi bởi NĐ 218/2026, nộp Trạm Quản lý vận tải cửa khẩu quốc tế Lào Cai.
+- **hnh-sct-vn 1.21.0**: nạp bản gốc Nghị định 218/2026/NĐ-CP ngày 19/6/2026 (sửa NĐ 158/2024, hiệu lực 10/8/2026) và Thông tư 26/2025/TT-BXD (sửa TT 37/2023, hiệu lực 20/11/2025) kèm .txt; reference 17 mục 6: tuyến Việt - Trung qua cửa khẩu Lào Cai theo Phụ lục VIII (nhóm I khu vực biên giới và nhóm II vào sâu Côn Minh - Lào Cai - Hà Nội - Hải Phòng), phạm vi địa lý Phụ lục XI, bảng đối chiếu Điều 22 NĐ 218 ↔ Điều 47 NĐ 158 (GP HHNH là thành phần hồ sơ loại D); Văn bản 7984/SXD-QLVT ngày 01/12/2026 của Sở Xây dựng chỉ trích nhóm I.
 
 ## 04/12/2026 (lần 3) — vbhc-vn 2.47.0: bộ biểu thanh toán kinh phí xây dựng VBQPPL; nạp Nghị quyết 01/2026/NQ-HĐND
 

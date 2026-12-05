@@ -1,3 +1,10 @@
+# CHANGELOG — tra-cuu-sct-vn v1.2.0 (05/12/2026)
+
+- Máy chủ tra cứu lên 21 công cụ (bản 1.5.0): thêm `ghi_nhat_ky_ho_so`, công cụ ghi thứ hai — ghi nhật ký hồ sơ qua hàng chờ
+  `_nhat-ky-cho/` của kho tri thức cho phiên không có quyền ghi kho. `SKILL.md`: mục cách dùng (chỉ hồ sơ đã có, `tiep_theo` thay
+  toàn bộ mục "Bước tiếp theo", lọc thông tin riêng tư), mô tả, bảng công cụ. `README.md`: `/mcp` thấy 21 công cụ.
+- Bỏ chữ "công cụ ghi duy nhất" ở mục `yeu_cau_bot_lay`.
+
 # CHANGELOG — tra-cuu-sct-vn v1.1.1 (05/12/2026)
 
 - Quy trình soạn văn bản bước 4: `kiem_tra_du_kien` có thêm `ngay_ky` (máy chủ 1.4.0), soát hiệu lực văn bản quy phạm tại ngày ký; cách xử lý từng loại cảnh báo.

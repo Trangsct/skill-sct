@@ -1,3 +1,10 @@
+## 05/12/2026 (lần 4) — tra-cuu-sct-vn 1.2.0: ghi_nhat_ky_ho_so
+
+- **tra-cuu-sct-vn 1.2.0**: máy chủ sct-mcp 1.5.0 có 21 công cụ, thêm `ghi_nhat_ky_ho_so` (ghi nhật ký hồ sơ qua hàng chờ `_nhat-ky-cho/`); SKILL.md thêm mục cách dùng.
+- **ho-so-sct-vn 1.0.13**: mục "Kết thúc phiên" ưu tiên `ghi_nhat_ky_ho_so` khi phiên không có quyền ghi kho; `--tam` chỉ còn là đường dự phòng.
+- **hc-sct-vn 1.18.3**: reference 21 ghi 21 công cụ.
+- Đã thử quy trình `nap-nhat-ky.yml` trên kho: tệp sai hồ sơ bị từ chối và xóa đúng thiết kế.
+
 ## 05/12/2026 (lần 3) — hàng chờ nhật ký `_nhat-ky-cho/` (không đổi bản plugin)
 
 - **Chung**: thư mục `_nhat-ky-cho/`, `scripts/nap_nhat_ky_cho.py` (kiểm chặt tệp, chỉ hồ sơ đã có, không nhận `tao_moi`, tệp hỏng không giữ nội dung) và workflow `nap-nhat-ky.yml` để máy chủ sct-mcp ghi nhật ký hồ sơ cho phiên không có quyền ghi kho; CLAUDE.md thêm mục hướng dẫn.

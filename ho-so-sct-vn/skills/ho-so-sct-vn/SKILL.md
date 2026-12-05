@@ -30,7 +30,9 @@ Hồ sơ CCN/KCN: `kccn-sct-vn/scripts/trang_thai_cum.py` vẫn dùng như cũ �
 
 Khi Bạn nói xong, cảm ơn, chuyển việc khác, hoặc khi giao văn bản cuối của phiên:
 
-- Trong gói claude.ai, thư mục skill **chỉ đọc** → chạy với `--tam` ở thư mục làm việc:
+- Phiên không có quyền ghi kho mà có máy chủ `sct-tra-cuu`: gọi công cụ `ghi_nhat_ky_ho_so` (từ 05/12/2026; cách dùng ở plugin
+  `tra-cuu-sct-vn`) — mục nhật ký tự vào kho sau 1-2 phút, Bạn không phải dán. Chỉ ghi được hồ sơ đã có tệp.
+- Không có máy chủ, hoặc hồ sơ chưa có tệp: thư mục skill trong gói claude.ai **chỉ đọc** → chạy với `--tam` ở thư mục làm việc:
   `python3 <thư mục skill>/scripts/ghi_nhat_ky.py "<slug/bí danh>" --viec "…" --van-ban "<tên tệp> (bản N)"
   --quyet-dinh "…" --viec-do "…" --cau-hoi "…" --xong "…" --tiep-theo "…" --tam`
   → sinh `nhat-ky-tam.json`; đưa Bạn tệp này (hoặc dán nội dung JSON) kèm câu: "Dán vào kho: tại gốc skill-sct chạy

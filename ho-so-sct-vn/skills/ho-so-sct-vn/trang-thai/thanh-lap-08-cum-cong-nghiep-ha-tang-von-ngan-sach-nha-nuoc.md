@@ -42,7 +42,7 @@ Plugin liên quan: kccn-sct-vn
 
 ## Bước tiếp theo
 
-- Tổng hợp ý kiến đồng ý/không đồng ý của 7 sở, ngành (hạn 05/12) vào Báo cáo gộp, trình UBND tỉnh trước 06/12/2026
+- Tổng hợp ý kiến đồng ý/không đồng ý của 7 sở, ngành theo 1978/VPUBND-KT vào Báo cáo gộp; trình Giám đốc ký
 
 ## Vướng mắc, câu hỏi còn mở
 
@@ -62,6 +62,7 @@ Plugin liên quan: kccn-sct-vn
 - (05/12/2026) Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An)
 - (05/12/2026) Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư
 - (05/12/2026) Bắc Văn Yên: QĐ 1637 giao tiểu dự án GPMB cho UBND xã Mậu A, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần chốt
+- (05/12/2026) Phụ lục Biểu 01 QĐ 1637 ghi mọi dự án của xã Đông Cuông (kể cả trụ sở xã, GPMB CCN Bắc Văn Yên giai đoạn 1) chuyển cho UBND xã Mậu A — nghi sai sót của phụ lục; Báo cáo giữ chủ đầu tư CCN Bắc Văn Yên là UBND xã Đông Cuông, không nêu dòng Bắc Văn Yên của QĐ 1637 — chờ Bạn xác nhận
 
 ## Quyết định của Bạn
 
@@ -123,8 +124,8 @@ Plugin liên quan: kccn-sct-vn
 - Quyết định của Bạn: Gộp Tờ trình vào Báo cáo, Giám đốc Hoàng Chí Hiền ký một văn bản; Báo cáo thay thế Tờ trình số 7936/TTr-SCT (Bạn chốt 03/12/2026); Báo cáo viết theo hướng phục vụ cuộc họp do Phó Chủ tịch UBND tỉnh chủ trì, có lợi cho Sở và các xã, dễ được thông qua; mục Đề nghị nêu nội dung đề nghị kết luận tại cuộc họp (Bạn chốt 03/12/2026); Mở đầu Báo cáo chỉ dẫn Thông báo kết luận 181/TB-VPUBND, không dẫn 8854/UBND-KT (Bạn chốt 03/12/2026)
 
 ### 05/12/2026
-- Việc đã làm: Đẩy toàn bộ tệp của chat Rà soát hồ sơ lên kho: vlncn-laocai du-thao/08-CCN-von-ngan-sach (Báo cáo gộp, Tờ trình chung, 7 Báo cáo thẩm định, 7 Tờ trình, 7 dự thảo Quyết định có bản đồ và tọa độ, bảng tọa độ 144 điểm, script; PR #405 đã gộp); hồ sơ gốc xã, phường, văn bản chỉ đạo, ý kiến sở ngành (79 tệp) vào kho tệp gốc riêng tư (PR #1 đã gộp) kèm 15 dòng sổ mới, 12 dòng bổ sung; Chat 8 cụm: CV đề nghị 7 sở, ngành bổ sung ý kiến đồng ý/không đồng ý theo 1978/VPUBND-KT (04/12); trả lời PGĐ Chiến về thời hạn 50 năm và lý do xã làm chủ đầu tư (05/12); đẩy bản gốc lên kho
+- Việc đã làm: Đẩy toàn bộ tệp của chat Rà soát hồ sơ lên kho: vlncn-laocai du-thao/08-CCN-von-ngan-sach (Báo cáo gộp, Tờ trình chung, 7 Báo cáo thẩm định, 7 Tờ trình, 7 dự thảo Quyết định có bản đồ và tọa độ, bảng tọa độ 144 điểm, script; PR #405 đã gộp); hồ sơ gốc xã, phường, văn bản chỉ đạo, ý kiến sở ngành (79 tệp) vào kho tệp gốc riêng tư (PR #1 đã gộp) kèm 15 dòng sổ mới, 12 dòng bổ sung; Chat 8 cụm: CV đề nghị 7 sở, ngành bổ sung ý kiến đồng ý/không đồng ý theo 1978/VPUBND-KT (04/12); trả lời PGĐ Chiến về thời hạn 50 năm và lý do xã làm chủ đầu tư (05/12); đẩy bản gốc lên kho; Đưa nội dung trao đổi với PGĐ Chiến vào Báo cáo gộp: điểm 3 mục III dẫn QĐ 1637/QĐ-UBND ngày 12/5/2026 (chủ đầu tư xã); mục IV giải trình thời hạn 50 năm (điểm h k1 Đ12 NĐ 32 sửa tại k6 Đ1 NĐ 303; điểm đ k3 Đ9, điểm c k1 Đ172 Luật Đất đai 31/2024/QH15; báo cáo đầu tư xã Đông Cuông, Trấn Yên, Văn Chấn); Phụ lục điểm 3.2
 - Việc còn dở: Đối chiếu 7 dự thảo Quyết định (mốc 23/11) với Báo cáo gộp 03/12 trước khi trình; Theo 1978/VPUBND-KT ngày 04/12/2026: tổng hợp ý kiến đồng ý/không đồng ý của sở, ngành; rà soát hiện trạng, sự cần thiết, tính khả thi theo điểm a khoản 4 Điều 35 NĐ 32/2024 — chưa đưa vào Báo cáo gộp
-- Câu hỏi chưa được trả lời: Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An); Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư
-- Văn bản đã xuất: 2026.12.04. CV đề nghị các sở, ngành tham gia ý kiến thành lập 07 cụm công nghiệp.docx (bản cuối)
+- Câu hỏi chưa được trả lời: Giữ hay bỏ dẫn 8854/UBND-KT ở điểm 2 mục III và Phụ lục dòng 1.2 (căn cứ thủ tục Âu Lâu, Đông An); Bắc Văn Yên: QĐ 1637 giao UBND xã Mậu A dự án GPMB giai đoạn 1, dự thảo QĐ thành lập ghi chủ đầu tư UBND xã Đông Cuông — cần thống nhất xã làm chủ đầu tư; Phụ lục Biểu 01 QĐ 1637 ghi mọi dự án của xã Đông Cuông (kể cả trụ sở xã, GPMB CCN Bắc Văn Yên giai đoạn 1) chuyển cho UBND xã Mậu A — nghi sai sót của phụ lục; Báo cáo giữ chủ đầu tư CCN Bắc Văn Yên là UBND xã Đông Cuông, không nêu dòng Bắc Văn Yên của QĐ 1637 — chờ Bạn xác nhận
+- Văn bản đã xuất: 2026.12.04. CV đề nghị các sở, ngành tham gia ý kiến thành lập 07 cụm công nghiệp.docx (bản cuối); 2026.12.05. Báo cáo kết quả thẩm định, tiếp thu, giải trình và đề nghị thành lập 07 cụm công nghiệp hạ tầng vốn ngân sách nhà nước.docx (thay bản 03/12; kho vlncn-laocai PR #408)
 - Quyết định của Bạn: Giữ thời hạn hoạt động dự án hạ tầng 50 năm kể từ ngày Quyết định có hiệu lực (PGĐ Chiến đồng ý 05/12/2026, chuẩn bị giải trình: điểm h k1 Đ12 NĐ 32; đất CCN là đất SXKD phi nông nghiệp, điểm c k1 Đ172 Luật Đất đai; báo cáo đầu tư các xã dự kiến 50 năm); Căn cứ dự phòng nếu Sở Tư pháp không đồng ý xã làm chủ đầu tư: QĐ 1637/QĐ-UBND ngày 12/5/2026 (NQ 395-NQ/ĐU ngày 11/5/2026) đã chuyển chủ đầu tư dự án hạ tầng CCN Yên Thế, Âu Lâu, GPMB Bắc Văn Yên về xã, phường

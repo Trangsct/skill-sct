@@ -1,3 +1,7 @@
+## 05/12/2026 — hnh-sct-vn 1.21.0: tuyến xe Trung Quốc và giấy phép loại D
+
+- **hnh-sct-vn 1.21.0**: reference 17 mục 6 theo Văn bản 7984/SXD-QLVT ngày 01/12/2026 của Sở Xây dựng — 04 tuyến vận tải hàng hóa giữa khu vực biên giới Việt - Trung (khoản 1 Điều 20 TT 37/2023 sửa đổi bởi TT 26/2025/TT-BXD), điểm đến hồ sơ HHNH thường gặp (Tằng Loỏng, Đông Phố Mới, Bát Xát) không có trong danh mục; giấy phép loại D theo Điều 47 NĐ 158/2024 sửa đổi bởi NĐ 218/2026, nộp Trạm Quản lý vận tải cửa khẩu quốc tế Lào Cai.
+
 ## 04/12/2026 (lần 3) — vbhc-vn 2.47.0: bộ biểu thanh toán kinh phí xây dựng VBQPPL; nạp Nghị quyết 01/2026/NQ-HĐND
 
 - **vbhc-vn 2.47.0**: reference `thanh-toan-kinh-phi-vbqppl.md` (mức khoán chi Nghị quyết 01/2026/NQ-HĐND, chuyển tiếp Nghị quyết 03/2023, cấu trúc bộ biểu, cách chia, người ký, lỗi đã gặp); script `build_thanh_toan_vbqppl.py` + cấu hình mẫu; bản gốc Nghị quyết 01/2026/NQ-HĐND ngày 09/02/2026 vào `van-ban-goc/` (Word, PDF, .txt).

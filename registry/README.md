@@ -1,6 +1,6 @@
 # Sổ đăng ký văn bản pháp luật dùng chung (tự sinh — không sửa tay file này)
 
-- Tổng số văn bản được trích dẫn trong 20 plugin: **1091** (Luật 42, NĐ 275, TT 146, QĐ 522, NQ 58, khác 48).
+- Tổng số văn bản được trích dẫn trong 20 plugin: **1092** (Luật 42, NĐ 276, TT 146, QĐ 522, NQ 58, khác 48).
 - Có trạng thái do người duy trì ghi (`trang-thai.csv`): **241**.
 - Dựng lại: `python3 scripts/build_registry.py`; kiểm dẫn chiếu văn bản đã bị thay thế: `--check`.
 
@@ -107,6 +107,7 @@
 - TT 55/2026 (4 plugin: dacn-sct-vn, ho-so-sct-vn, kccn-sct-vn, quy-hoach-ct-vn)
 - TT 9/2026 (4 plugin: attp-sct-vn, bvmt-sct-vn, hl-vlncn-sct-vn, sd-vlncn-sct-vn)
 - TT 2/2025 (4 plugin: bvmt-sct-vn, kho-vlncn-sct-vn, tkm-sct-vn, xd-sct-vn)
+- TT 26/2025 (3 plugin: hnh-sct-vn, qlks-sct-vn, quy-hoach-ct-vn)
 - TT 31/2025 (3 plugin: qlks-sct-vn, tkm-sct-vn, xp-sct-vn)
 - TT 37/2025 (5 plugin: attp-sct-vn, kccn-sct-vn, pccc-sct-vn, qlks-sct-vn, sct-laocai-org-vn)
 - TT 38/2025 (11 plugin: attp-sct-vn, hl-vlncn-sct-vn, hnh-sct-vn, kccn-sct-vn, kho-vlncn-sct-vn, mau-dgrr-khuc-vlncn, pccc-sct-vn, qlks-sct-vn, sct-laocai-org-vn, sd-vlncn-sct-vn, vbhc-vn)

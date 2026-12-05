@@ -1,5 +1,8 @@
 # CHANGELOG — hnh-sct-vn
 
+## [1.21.0] - 05/12/2026
+- Tuyến xe Trung Quốc được chạy và giấy phép loại D theo Văn bản 7984/SXD-QLVT ngày 01/12/2026 của Sở Xây dựng; căn cứ TT 26/2025/TT-BXD, NĐ 218/2026/NĐ-CP — chi tiết `skills/hnh-sct-vn/CHANGELOG-v2026.12.05.md`.
+
 ## [1.18.1] - 05/11/2026
 - Sổ lỗi L002 (mooc sàn ghi "container" trên bản dịch đăng ký xe Trung Quốc); kho Lô F19 có Kế hoạch phê duyệt tại QĐ 221/QĐ-HC ngày 25/8/2025 — chi tiết `skills/hnh-sct-vn/CHANGELOG-v2026.11.05.md`.
 

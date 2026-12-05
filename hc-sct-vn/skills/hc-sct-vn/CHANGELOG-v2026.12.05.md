@@ -1,3 +1,7 @@
+# CHANGELOG — hc-sct-vn v1.18.5 (05/12/2026)
+
+- Reference 21: máy chủ tra cứu có 24 công cụ (thêm `doc_van_ban_den_di`, `tim_toan_van`).
+
 # CHANGELOG — hc-sct-vn v1.18.4 (05/12/2026)
 
 - Reference 21: máy chủ tra cứu có 22 công cụ (thêm `bao_xong_viec`).

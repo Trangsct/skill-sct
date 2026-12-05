@@ -1,3 +1,10 @@
+# CHANGELOG — tra-cuu-sct-vn v1.4.0 (05/12/2026)
+
+- Máy chủ tra cứu lên 24 công cụ (bản 1.7.0 và 1.8.0): `doc_van_ban_den_di` (đọc toàn văn văn bản đi, đến, chia đoạn, tệp đính kèm
+  có bản chữ) và `tim_toan_van` (tìm trong toàn văn ~7.650 văn bản đi, đến khi không biết số ký hiệu; không dấu, mở rộng viết tắt,
+  cụm nguyên văn trong ngoặc kép). Số ký hiệu lệch hậu tố: `bien_the_trong_so`, `dinh_kem_mang_so`, `duoc_dan_trong_toan_van`,
+  `ngay_suy_tu_trich_dan`. `SKILL.md`: mục cách dùng, mô tả, bảng công cụ. `README.md`: `/mcp` thấy 24 công cụ.
+
 # CHANGELOG — tra-cuu-sct-vn v1.3.0 (05/12/2026)
 
 - Máy chủ tra cứu lên 22 công cụ (bản 1.6.0): thêm `bao_xong_viec`, công cụ ghi thứ ba, hai bước — Bạn nói một việc đã xong thì

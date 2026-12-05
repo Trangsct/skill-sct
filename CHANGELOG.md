@@ -1,3 +1,8 @@
+## 05/12/2026 (lần 6) — tra-cuu-sct-vn 1.4.0: đọc, tìm toàn văn văn bản đi, đến
+
+- **tra-cuu-sct-vn 1.4.0**: máy chủ sct-mcp 1.8.0 có 24 công cụ, thêm `doc_van_ban_den_di` (đọc toàn văn văn bản đi, đến) và `tim_toan_van` (tìm theo câu chữ trong ~7.650 văn bản khi không biết số; chỉ mục dựng 06:20, 17:20 ở kho văn bản); nhận số ký hiệu lệch hậu tố (10349/UBND-KT ↔ 10349/UBND-TH) và tự suy ngày từ câu chữ văn bản khác. SKILL.md thêm mục cách dùng.
+- **hc-sct-vn 1.18.5**: reference 21 ghi 24 công cụ.
+
 ## 05/12/2026 (lần 5) — tra-cuu-sct-vn 1.3.0: bao_xong_viec
 
 - **tra-cuu-sct-vn 1.3.0**: máy chủ sct-mcp 1.6.0 có 22 công cụ, thêm `bao_xong_viec` (báo xong việc trong Sổ nhiệm vụ của Phòng, hai bước, Bạn đồng ý mới ghi); SKILL.md thêm mục cách dùng.

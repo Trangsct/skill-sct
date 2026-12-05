@@ -1,3 +1,8 @@
+## 05/12/2026 — tra-cuu-sct-vn 1.1.0, hc-sct-vn 1.18.2: máy chủ tra cứu 20 công cụ (so_nhiem_vu, yeu_cau_bot_lay)
+
+- **tra-cuu-sct-vn 1.1.0**: máy chủ sct-mcp bản 1.3.0 thêm `so_nhiem_vu` (việc quá hạn, đến hạn trong Sổ nhiệm vụ của Phòng) và `yeu_cau_bot_lay` (công cụ ghi duy nhất: ghi yêu cầu cho bot tải toàn văn, tệp gốc văn bản kho chưa có, khóa ghi riêng); SKILL.md thêm hai mục cách dùng, bảng công cụ đủ 20; README `/mcp` thấy 20 công cụ.
+- **hc-sct-vn 1.18.2**: ref 21 mục 3 ghi 20 công cụ, thay số 17 cũ.
+
 ## 05/12/2026 — hnh-sct-vn 1.21.0: tuyến xe Trung Quốc và giấy phép loại D; nạp NĐ 218/2026/NĐ-CP, TT 26/2025/TT-BXD
 
 - **hnh-sct-vn 1.21.0**: nạp bản gốc Nghị định 218/2026/NĐ-CP ngày 19/6/2026 (sửa NĐ 158/2024, hiệu lực 10/8/2026) và Thông tư 26/2025/TT-BXD (sửa TT 37/2023, hiệu lực 20/11/2025) kèm .txt; reference 17 mục 6: tuyến Việt - Trung qua cửa khẩu Lào Cai theo Phụ lục VIII (nhóm I khu vực biên giới và nhóm II vào sâu Côn Minh - Lào Cai - Hà Nội - Hải Phòng), phạm vi địa lý Phụ lục XI, bảng đối chiếu Điều 22 NĐ 218 ↔ Điều 47 NĐ 158 (GP HHNH là thành phần hồ sơ loại D); Văn bản 7984/SXD-QLVT ngày 01/12/2026 của Sở Xây dựng chỉ trích nhóm I.

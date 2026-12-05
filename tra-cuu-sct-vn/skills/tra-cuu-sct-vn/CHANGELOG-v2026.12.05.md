@@ -1,3 +1,8 @@
+# CHANGELOG — tra-cuu-sct-vn v1.3.0 (05/12/2026)
+
+- Máy chủ tra cứu lên 22 công cụ (bản 1.6.0): thêm `bao_xong_viec`, công cụ ghi thứ ba, hai bước — Bạn nói một việc đã xong thì
+  đóng việc trong Sổ nhiệm vụ của Phòng. `SKILL.md`: mục cách dùng (đọc lại tên việc và hệ quả, Bạn đồng ý mới ghi), mô tả, bảng công cụ.
+
 # CHANGELOG — tra-cuu-sct-vn v1.2.0 (05/12/2026)
 
 - Máy chủ tra cứu lên 21 công cụ (bản 1.5.0): thêm `ghi_nhat_ky_ho_so`, công cụ ghi thứ hai — ghi nhật ký hồ sơ qua hàng chờ

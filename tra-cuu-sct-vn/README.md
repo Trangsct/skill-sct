@@ -31,7 +31,7 @@ Sau `setx`: **tắt hẳn** Antigravity hoặc Claude Code rồi mở lại (bi�
 ## Cài và kiểm tra
 
 1. Cài plugin từ marketplace của kho: `/plugin install tra-cuu-sct-vn@skill-sct` (hoặc bật trong danh sách plugin).
-2. Gõ `/mcp` → phải thấy máy chủ `sct-tra-cuu` trạng thái kết nối, 21 công cụ.
+2. Gõ `/mcp` → phải thấy máy chủ `sct-tra-cuu` trạng thái kết nối, 22 công cụ.
 3. Hỏi thử: "CCN Xuân Ái đang ở bậc thủ tục nào" → Claude gọi `trang_thai_cum` và trả bậc kèm nguồn.
 
 Không thấy máy chủ trong `/mcp`: kiểm tra biến đã có (`echo %SCT_MCP_URL%` trên cmd), đã mở lại ứng dụng chưa, và

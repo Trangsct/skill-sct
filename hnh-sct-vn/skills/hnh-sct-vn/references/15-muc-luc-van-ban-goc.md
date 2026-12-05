@@ -16,6 +16,7 @@ Skill này **kèm sẵn bộ văn bản gốc** trong thư mục `van-ban-goc/` 
 | `ND-161-2024-HHNH-text.doc` | **NĐ 161/2024/NĐ-CP (bản text)** - văn bản nghiệp vụ cốt lõi: phân loại, điều kiện, hồ sơ (Đ15), trình tự, thu hồi (Đ17), miễn cấp (Đ14.8), cấm hầm/phà (Đ11) | ref 02, 03, 04, 06, 10, 11 |
 | `ND-105-2025-PCCC-CNCH.pdf` | NĐ 105/2025/NĐ-CP - chuyển thẩm quyền cấp phép sang Bộ Công Thương; Điều 44 phân cấp | SKILL II.5, III; ref 01, 09 |
 | `ND-158-2024-van-tai-duong-bo.docx` | NĐ 158/2024/NĐ-CP về hoạt động vận tải đường bộ (điều kiện kinh doanh vận tải - bối cảnh) | ref 07; tham chiếu khi DN hỏi về GP kinh doanh vận tải |
+| `2026.06.19-218.2026.ND.CP-Sua-doi-ND-158-2024-hoat-dong-van-tai-duong-bo.pdf` / `.docx` / `.txt` | NĐ 218/2026/NĐ-CP ngày 19/6/2026 sửa đổi NĐ 158/2024 (hiệu lực 10/8/2026); Điều 22 sửa Điều 47 - hồ sơ, thẩm quyền, trình tự cấp Giấy phép vận tải loại D cho xe Trung Quốc. PDF quét 3,7 MB chỉ có trên GitHub, đọc bản .docx/.txt | ref 17 mục 6.3 |
 | `Nghi-dinh-thu-Viet-Trung.pdf` | Nghị định thư Việt - Trung thực hiện Hiệp định vận tải đường bộ (Điều 13: giấy phép đặc biệt loại D cho HHNH xuyên biên giới) | SKILL II.16; ref 07 |
 | `NQ-19-2026-NQ-CP.pdf` | NQ 19/2026/NQ-CP - cắt giảm, phân cấp TTHC Bộ Công Thương (căn cứ ban hành TT 26/2026) | SKILL II.11 |
 | `NQ-66-18-2026-NQ-CP.docx` | NQ 66.18/2026/NQ-CP - phân quyền, đơn giản hóa TTHC (hiệu lực 01/7/2026 - 28/02/2027) | SKILL II.12 |
@@ -26,6 +27,7 @@ Skill này **kèm sẵn bộ văn bản gốc** trong thư mục `van-ban-goc/` 
 | `TT-26-2026-BCT-text.doc` | **TT 26/2026/TT-BCT (bản text, hiệu lực 29/5/2026)** - Điều 25 sửa Điều 8 TT 38/2025: loại 5, 8 về UBND cấp tỉnh; Điều 26 bãi bỏ Điều 3 TT 15/2026. **Bản phân cấp hiện hành** | SKILL II.9, III; ref 01, 09 |
 | `TT-15-2026-BCT-text.doc` | TT 15/2026/TT-BCT (bản text) - bản sửa Điều 8 trước đó (phần phân cấp HHNH đã bị TT 26/2026 thay) | SKILL II.10 |
 | `TT-37-2020-BCT-taphuan.docx` | TT 37/2020/TT-BCT - tập huấn an toàn HHNH (lưu ý phép thử "khối lượng > cột 7" KHÔNG áp cho khung NĐ 161) | ref 04, 10; SKILL VI.9 |
+| `2025.09.30-26.2025.TT.BXD-Sua-doi-TT-37-2023-van-tai-duong-bo-qua-bien-gioi.pdf` / `.docx` / `.txt` | TT 26/2025/TT-BXD sửa đổi TT 37/2023 (hiệu lực 20/11/2025; bản tải về để trống số, ngày): Phụ lục VII cặp cửa khẩu, Phụ lục VIII tuyến Việt - Trung, Phụ lục XI phạm vi địa lý sau sắp xếp | ref 17 mục 6.2 |
 | `TT-37-BGTVT.pdf` | TT của Bộ GTVT liên quan vận chuyển/kiểm định (tham chiếu kỹ thuật) | ref 04 |
 | `TT-23-2024-BCT-tienchat.pdf` | TT 23/2024/TT-BCT - tiền chất thuốc nổ (thủ tục kinh doanh, sử dụng tiền chất; vận chuyển tiền chất loại 5.1 VẪN cần Giấy phép HHNH - nguyên tắc 30) | SKILL VII; ref 01 |
 | `TT-16-2018-BCA-tienchat.doc` | TT 16/2018/TT-BCA - vận chuyển tiền chất thuốc nổ (phân biệt đầu mối: giấy phép vận chuyển tiền chất của Công an cấp song song, không thay Giấy phép HHNH - nguyên tắc 30) | ref 01 |

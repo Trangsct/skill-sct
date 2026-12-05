@@ -1,3 +1,7 @@
+## 05/12/2026 — hc-sct-vn 1.18.1: sct-mcp đủ 17 công cụ
+
+- **hc-sct-vn 1.18.1**: ref 21 mục 3 ghi máy chủ tra cứu sct-mcp đủ 17 công cụ (có `lay_tep_goc` từ 03/12/2026), thay số 16 cũ. Bộ plugin không còn chỗ nào ghi 16 công cụ ngoài CHANGELOG lịch sử.
+
 ## 04/12/2026 (lần 3) — vbhc-vn 2.47.0: bộ biểu thanh toán kinh phí xây dựng VBQPPL; nạp Nghị quyết 01/2026/NQ-HĐND
 
 - **vbhc-vn 2.47.0**: reference `thanh-toan-kinh-phi-vbqppl.md` (mức khoán chi Nghị quyết 01/2026/NQ-HĐND, chuyển tiếp Nghị quyết 03/2023, cấu trúc bộ biểu, cách chia, người ký, lỗi đã gặp); script `build_thanh_toan_vbqppl.py` + cấu hình mẫu; bản gốc Nghị quyết 01/2026/NQ-HĐND ngày 09/02/2026 vào `van-ban-goc/` (Word, PDF, .txt).

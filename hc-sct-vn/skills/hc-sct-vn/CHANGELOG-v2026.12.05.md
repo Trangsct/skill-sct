@@ -1,3 +1,7 @@
+# CHANGELOG — hc-sct-vn v1.18.3 (05/12/2026)
+
+- Reference 21: máy chủ tra cứu có 21 công cụ (thêm `ghi_nhat_ky_ho_so`).
+
 # CHANGELOG — hc-sct-vn v1.18.2 (05/12/2026)
 
 - ref 21 mục 3: máy chủ tra cứu sct-mcp đủ 20 công cụ (từ 05/12/2026 có `so_nhiem_vu`, `yeu_cau_bot_lay`), thay số 17 cũ.
